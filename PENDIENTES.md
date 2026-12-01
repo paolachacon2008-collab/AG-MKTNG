@@ -24,6 +24,9 @@ Ordenado por prioridad. Lo marcado ✅ ya está resuelto.
 13. **Nombre de la ficha de Google.** Ahora es «11N Brasserie | Cafetería & Matcha en Teatinos». Meter palabras clave en el nombre va contra las directrices de Google y puede llevar a la suspensión de la ficha. Recomendar dejarlo en «11N Brasserie».
 14. **Pequeñas incoherencias del briefing** (aplicadas en la carta): «espuma de chocolate» del Latte Dubai Chocolate (la de la carta), «Cappuccino» (no «Capuccino») y «Chocolate blanco» en ES (no «White Chocolate»).
 
+15b. **Vaso de capas (matcha bar).** La ilustración pone el puré de mango abajo, la leche de coco en medio y el matcha arriba, como se ve en la foto de la terraza. Confirmar que ese es el Matcha Coco & Mango y el orden de las capas.
+15c. **Quiz «¿Qué pido hoy?».** Los enlaces usan categorías y etiquetas provisionales (`matcha-bar`, `cafes`, `brunch-salado`, `dulces`, `frio`, `caliente`). Se ajustarán a la carta del briefing en la fase 3. Solo recomienda un producto concreto (Matcha Coco & Mango); con la carta completa podrá recomendar más.
+
 ## 🟡 Datos para legal y SEO
 
 15. **Datos fiscales del titular** (razón social, NIF, domicilio) para el Aviso Legal.

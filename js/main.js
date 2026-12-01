@@ -191,6 +191,165 @@
     animables.forEach(function (el) { el.classList.add("visible"); });
   }
 
-  /* ---------- 5. AÑO EN EL PIE ---------- */
+  var movimientoOK = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var limitar = function (v, min, max) { return Math.min(max, Math.max(min, v)); };
+
+  /* ---------- 5. PARALAJE Y VASO DE CAPAS (un solo bucle de scroll) ---------- */
+  var piezas = Array.prototype.slice.call(document.querySelectorAll("[data-paralaje]"));
+  var columnas = Array.prototype.slice.call(document.querySelectorAll("[data-paralaje-col]"));
+  var VEL_COL = [0, -0.1, 0.06];
+  var escritorio = window.matchMedia("(min-width: 48em)");
+
+  var vasoSec = document.querySelector(".vaso-seccion");
+  var pista = vasoSec && vasoSec.querySelector(".vaso-pista");
+  var capas = vasoSec ? vasoSec.querySelectorAll(".vaso__capa") : [];
+  var pasos = vasoSec ? vasoSec.querySelectorAll(".capas__paso") : [];
+  var hielo = vasoSec && vasoSec.querySelector(".vaso__hielo");
+  if (pista && movimientoOK) document.documentElement.classList.add("js-vaso");
+
+  function moverPieza(el, vel) {
+    var ref = el.parentElement.getBoundingClientRect(); /* el padre no se mueve: sin bucles de medida */
+    var centro = ref.top + ref.height / 2 - window.innerHeight / 2;
+    el.style.setProperty("--py", limitar(-centro * vel, -70, 70).toFixed(1) + "px");
+  }
+
+  function pintarVaso() {
+    if (!pista) return;
+    var cab = document.querySelector(".cabecera");
+    var alto = cab ? cab.offsetHeight : 0;
+    var r = pista.getBoundingClientRect();
+    var recorrido = pista.offsetHeight - (window.innerHeight - alto);
+    var p = recorrido > 0 ? limitar((alto - r.top) / recorrido, 0, 1) : 1;
+    for (var i = 0; i < capas.length; i++) {
+      var c = limitar((p - i * 0.26) / 0.26, 0, 1);
+      capas[i].style.transform = "scaleY(" + c.toFixed(3) + ")";
+    }
+    for (var j = 0; j < pasos.length; j++) pasos[j].classList.toggle("activa", p >= j * 0.26 + 0.04);
+    if (hielo) hielo.style.opacity = p > 0.82 ? "1" : "0";
+  }
+
+  var pendienteDeFrame = false;
+  function alHacerScroll() {
+    if (pendienteDeFrame) return;
+    pendienteDeFrame = true;
+    requestAnimationFrame(function () {
+      pendienteDeFrame = false;
+      piezas.forEach(function (el) { moverPieza(el, parseFloat(el.getAttribute("data-paralaje")) || 0); });
+      columnas.forEach(function (el) {
+        if (escritorio.matches) moverPieza(el, VEL_COL[+el.getAttribute("data-paralaje-col")] || 0);
+        else el.style.removeProperty("--py");
+      });
+      if (document.documentElement.classList.contains("js-vaso")) pintarVaso();
+    });
+  }
+  if (movimientoOK) {
+    alHacerScroll();
+    window.addEventListener("scroll", alHacerScroll, { passive: true });
+    window.addEventListener("resize", alHacerScroll);
+  }
+
+  /* ---------- 6. QUIZ «¿QUÉ PIDO HOY?» ----------
+     Las categorías y etiquetas de los enlaces deben coincidir con data/carta.json (fase 3). */
+  var quiz = document.querySelector("[data-quiz]");
+  if (quiz) {
+    var Q = {
+      es: {
+        pregunta: "Pregunta {n} de {t}",
+        anuncio: "Tu pedido de hoy está listo.",
+        nada: { titulo: "Échale un vistazo a la carta", texto: "Matchas, cafés, brunch dulce y salado.", enlace: "Ver la carta", url: "carta.html" },
+        matcha_frio: { titulo: "Matcha Coco & Mango", texto: "El best seller: leche de coco, puré de mango y matcha · 7,50 €", enlace: "Ver matchas fríos", url: "carta.html?cat=matcha-bar&tag=frio" },
+        matcha_caliente: { titulo: "Un matcha caliente", texto: "Mira los matchas calientes de la carta.", enlace: "Ver matchas calientes", url: "carta.html?cat=matcha-bar&tag=caliente" },
+        cafe_frio: { titulo: "Un café frío", texto: "Café illy. Leche vegetal +0,50 €.", enlace: "Ver cafés fríos", url: "carta.html?cat=cafes&tag=frio" },
+        cafe_caliente: { titulo: "Un café caliente", texto: "Café illy. Leche vegetal +0,50 €.", enlace: "Ver cafés calientes", url: "carta.html?cat=cafes&tag=caliente" },
+        salado: { titulo: "Brunch salado", texto: "Tostadas, croissants y más.", enlace: "Ver brunch salado", url: "carta.html?cat=brunch-salado" },
+        dulce: { titulo: "Algo dulce", texto: "Waffles, pancakes, galletas y más.", enlace: "Ver dulces", url: "carta.html?cat=dulces" }
+      },
+      en: {
+        pregunta: "Question {n} of {t}",
+        anuncio: "Your order for today is ready.",
+        nada: { titulo: "Have a look at the menu", texto: "Matcha, coffee, sweet and savoury brunch.", enlace: "See the menu", url: "menu.html" },
+        matcha_frio: { titulo: "Coconut & Mango Matcha", texto: "Our best seller: coconut milk, mango purée and matcha · €7.50", enlace: "See iced matcha", url: "menu.html?cat=matcha-bar&tag=frio" },
+        matcha_caliente: { titulo: "A hot matcha", texto: "See the hot matcha drinks on the menu.", enlace: "See hot matcha", url: "menu.html?cat=matcha-bar&tag=caliente" },
+        cafe_frio: { titulo: "An iced coffee", texto: "illy coffee. Plant-based milk +€0.50.", enlace: "See iced coffee", url: "menu.html?cat=cafes&tag=frio" },
+        cafe_caliente: { titulo: "A hot coffee", texto: "illy coffee. Plant-based milk +€0.50.", enlace: "See hot coffee", url: "menu.html?cat=cafes&tag=caliente" },
+        salado: { titulo: "Savoury brunch", texto: "Toasts, croissants and more.", enlace: "See savoury brunch", url: "menu.html?cat=brunch-salado" },
+        dulce: { titulo: "Something sweet", texto: "Waffles, pancakes, cookies and more.", enlace: "See sweets", url: "menu.html?cat=dulces" }
+      }
+    }[lang];
+
+    var preguntas = quiz.querySelectorAll(".quiz__pregunta");
+    var progreso = quiz.querySelector("[data-quiz-progreso]");
+    var barra = quiz.querySelector("[data-quiz-barra]");
+    var atras = quiz.querySelector("[data-quiz-atras]");
+    var resultado = quiz.querySelector("[data-quiz-resultado]");
+    var lista = quiz.querySelector("[data-quiz-lista]");
+    var anuncio = quiz.querySelector("[data-quiz-anuncio]");
+    var respuestas = {};
+    var historial = [];
+
+    var orden = function () {
+      return respuestas.bebida === "nada" ? ["bebida", "comida"] : ["bebida", "temperatura", "comida"];
+    };
+    var mostrar = function (nombre) {
+      var ord = orden();
+      preguntas.forEach(function (f) { f.hidden = f.getAttribute("data-pregunta") !== nombre; });
+      resultado.hidden = nombre !== "resultado";
+      atras.hidden = historial.length === 0;
+      var n = nombre === "resultado" ? ord.length : ord.indexOf(nombre) + 1;
+      progreso.textContent = nombre === "resultado" ? "✓" : rellenar(Q.pregunta, { n: n, t: ord.length });
+      barra.style.width = (nombre === "resultado" ? 100 : (n / ord.length) * 100) + "%";
+      quiz.setAttribute("data-tono", respuestas.bebida === "matcha" ? "matcha" : respuestas.bebida === "cafe" ? "cafe" : respuestas.bebida === "nada" ? "comida" : "");
+    };
+    var item = function (d) {
+      var li = document.createElement("li");
+      var s = document.createElement("strong"); s.textContent = d.titulo;
+      var p = document.createElement("p"); p.textContent = d.texto;
+      var a = document.createElement("a"); a.className = "enlace-flecha"; a.href = d.url;
+      var sp = document.createElement("span"); sp.textContent = d.enlace; a.appendChild(sp);
+      li.appendChild(s); li.appendChild(p); li.appendChild(a);
+      return li;
+    };
+    var resolver = function () {
+      lista.textContent = "";
+      var r = respuestas;
+      if (r.bebida && r.bebida !== "nada") lista.appendChild(item(Q[r.bebida + "_" + r.temperatura]));
+      if (r.comida === "salado" || r.comida === "dulce") lista.appendChild(item(Q[r.comida]));
+      if (!lista.children.length) lista.appendChild(item(Q.nada));
+      mostrar("resultado");
+      anuncio.textContent = Q.anuncio;
+      resultado.focus({ preventScroll: true });
+    };
+
+    quiz.addEventListener("click", function (ev) {
+      var chip = ev.target.closest(".chip");
+      if (!chip) return;
+      var f = chip.closest(".quiz__pregunta");
+      var nombre = f.getAttribute("data-pregunta");
+      f.querySelectorAll(".chip").forEach(function (c) { c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+      respuestas[nombre] = chip.getAttribute("data-valor");
+      if (nombre === "bebida" && respuestas.bebida === "nada") delete respuestas.temperatura;
+      historial.push(nombre);
+      var ord = orden();
+      var sig = ord[ord.indexOf(nombre) + 1];
+      setTimeout(function () {
+        if (sig) { mostrar(sig); var primero = quiz.querySelector('.quiz__pregunta:not([hidden]) .chip'); if (primero) primero.focus({ preventScroll: true }); }
+        else resolver();
+      }, 220);
+    });
+    atras.addEventListener("click", function () {
+      var anterior = historial.pop();
+      if (anterior) mostrar(anterior);
+    });
+    quiz.querySelector("[data-quiz-reiniciar]").addEventListener("click", function () {
+      respuestas = {}; historial = [];
+      quiz.querySelectorAll(".chip").forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+      mostrar("bebida");
+      var primero = quiz.querySelector(".chip"); if (primero) primero.focus({ preventScroll: true });
+    });
+    quiz.querySelectorAll(".chip").forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+    mostrar("bebida");
+  }
+
+  /* ---------- 7. AÑO EN EL PIE ---------- */
   document.querySelectorAll("[data-anio]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();
