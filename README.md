@@ -3,7 +3,7 @@
 Web de muestra de **11N Brasserie**, cafetería, matcha bar y brunch en Teatinos (Málaga).
 HTML, CSS y JavaScript sin frameworks ni paso de compilación: se sube tal cual a cualquier hosting.
 
-> Estado: **fase 2 de 7** (base del diseño + página de inicio en español). Ver `PENDIENTES.md`.
+> Estado: páginas en español hechas (inicio, carta provisional, el espacio, visítanos y legales). Falta la carta completa, la versión en inglés y el SEO. Ver `PENDIENTES.md`.
 
 ## Qué hay en cada carpeta
 

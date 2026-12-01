@@ -350,6 +350,23 @@
     mostrar("bebida");
   }
 
-  /* ---------- 7. AÑO EN EL PIE ---------- */
+  /* ---------- 7. MAPA: solo se carga al pulsar (Google instala cookies) ---------- */
+  document.querySelectorAll("[data-mapa]").forEach(function (caja) {
+    var boton = caja.querySelector("[data-mapa-cargar]");
+    if (!boton) return;
+    boton.addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = "https://www.google.com/maps?q=11N%20Brasserie%2C%20Avenida%20del%20Doctor%20Manuel%20Dom%C3%ADnguez%2012%2C%2029010%20M%C3%A1laga&output=embed";
+      f.title = lang === "en" ? "Google map showing 11N Brasserie" : "Mapa de Google con la ubicación de 11N Brasserie";
+      f.loading = "lazy";
+      f.referrerPolicy = "no-referrer-when-downgrade";
+      f.setAttribute("allowfullscreen", "");
+      caja.appendChild(f);
+      var aviso = caja.querySelector(".mapa__aviso");
+      if (aviso) aviso.hidden = true;
+    });
+  });
+
+  /* ---------- 8. AÑO EN EL PIE ---------- */
   document.querySelectorAll("[data-anio]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();

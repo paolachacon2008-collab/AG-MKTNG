@@ -4,9 +4,14 @@ Ordenado por prioridad. Lo marcado ✅ ya está resuelto.
 
 ## 🔴 Bloqueante (sin esto no se puede terminar)
 
-1. **Falta el briefing (`docs/briefing-11n.md`).** Es la única fuente de los textos (secciones 1.1–1.7), la carta completa con precios, las 4 reseñas y los textos de El Espacio y Visítanos. Hasta tenerlo, la web muestra recuadros `PENDIENTE`.
-   - Textos provisionales escritos sin briefing, para sustituir: el titular del hero («Matcha bar y brunch en Teatinos»), la entradilla del hero, los títulos de sección («El matcha bar», «Brunch dulce y salado», «Arcos, luz cálida y calma», «Lo que dicen de 11N», «Te esperamos en Teatinos») y la frase del pie.
-   - El «Matcha Coco & Mango · 7,50 €» sale del ejemplo del prompt: comprobarlo con el briefing.
+1. **Fotos de la carta.** No hay briefing: la carta completa con precios se pasará a limpio a partir de las fotos de la carta que mande Paola. Hasta entonces, `carta.html` es provisional y solo muestra el Matcha Coco & Mango (7,50 €).
+2. **Textos provisionales escritos sin briefing (revisar con el dueño).** Solo usan datos confirmados o lo que se ve en las fotos:
+   - Inicio: titular, entradilla del hero, títulos de sección, texto del brunch («Tostadas, croissants, bowls y algo dulce…»), del espacio y del cierre («Si vienes en grupo, escríbenos por WhatsApp…»).
+   - El espacio: textos del salón, la terraza («con sombra de árboles y plantas alrededor») y la vajilla.
+   - Visítanos: «Mañanas y tardes, de martes a domingo».
+   - El «Matcha Coco & Mango · 7,50 €» sale del ejemplo del prompt: comprobarlo con la carta.
+3. **Reseñas.** No se muestra ninguna reseña: hay una banda que enlaza a la ficha de Google. Si el dueño elige 3 o 4 reseñas, se ponen con nombre de pila + inicial y la etiqueta «Reseña en Google».
+4. **Versión en inglés.** El enlace EN aún no lleva a ninguna página (fase 5). Se traducirá cuando los textos en español estén revisados.
 
 ## 🟠 Confirmar con el dueño antes de publicar
 
