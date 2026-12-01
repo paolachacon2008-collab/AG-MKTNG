@@ -259,10 +259,10 @@
         nada: { titulo: "Échale un vistazo a la carta", texto: "Matchas, cafés, brunch dulce y salado.", enlace: "Ver la carta", url: "carta.html" },
         matcha_frio: { titulo: "Matcha Coco & Mango", texto: "El best seller: leche de coco, puré de mango y matcha · 7,50 €", enlace: "Ver matchas fríos", url: "carta.html?cat=matcha-bar&tag=frio" },
         matcha_caliente: { titulo: "Un matcha caliente", texto: "Mira los matchas calientes de la carta.", enlace: "Ver matchas calientes", url: "carta.html?cat=matcha-bar&tag=caliente" },
-        cafe_frio: { titulo: "Un café frío", texto: "Café illy. Leche vegetal +0,50 €.", enlace: "Ver cafés fríos", url: "carta.html?cat=cafes&tag=frio" },
-        cafe_caliente: { titulo: "Un café caliente", texto: "Café illy. Leche vegetal +0,50 €.", enlace: "Ver cafés calientes", url: "carta.html?cat=cafes&tag=caliente" },
-        salado: { titulo: "Brunch salado", texto: "Tostadas, croissants y más.", enlace: "Ver brunch salado", url: "carta.html?cat=brunch-salado" },
-        dulce: { titulo: "Algo dulce", texto: "Waffles, pancakes, galletas y más.", enlace: "Ver dulces", url: "carta.html?cat=dulces" }
+        cafe_frio: { titulo: "Un café frío", texto: "Café illy. Leche vegetal +0,50 €.", enlace: "Ver cafés fríos", url: "carta.html?cat=cafes-te&tag=frio" },
+        cafe_caliente: { titulo: "Un café caliente", texto: "Café illy. Leche vegetal +0,50 €.", enlace: "Ver bebidas calientes", url: "carta.html?cat=cafes-te&tag=caliente" },
+        salado: { titulo: "Algo salado", texto: "Tostadas, huevos, pancakes marroquíes y crêpes.", enlace: "Ver todo lo salado", url: "carta.html?tag=salado" },
+        dulce: { titulo: "Algo dulce", texto: "Crêpes, waffles, pancakes y churros.", enlace: "Ver todo lo dulce", url: "carta.html?tag=dulce" }
       },
       en: {
         pregunta: "Question {n} of {t}",
@@ -270,10 +270,10 @@
         nada: { titulo: "Have a look at the menu", texto: "Matcha, coffee, sweet and savoury brunch.", enlace: "See the menu", url: "menu.html" },
         matcha_frio: { titulo: "Coconut & Mango Matcha", texto: "Our best seller: coconut milk, mango purée and matcha · €7.50", enlace: "See iced matcha", url: "menu.html?cat=matcha-bar&tag=frio" },
         matcha_caliente: { titulo: "A hot matcha", texto: "See the hot matcha drinks on the menu.", enlace: "See hot matcha", url: "menu.html?cat=matcha-bar&tag=caliente" },
-        cafe_frio: { titulo: "An iced coffee", texto: "illy coffee. Plant-based milk +€0.50.", enlace: "See iced coffee", url: "menu.html?cat=cafes&tag=frio" },
-        cafe_caliente: { titulo: "A hot coffee", texto: "illy coffee. Plant-based milk +€0.50.", enlace: "See hot coffee", url: "menu.html?cat=cafes&tag=caliente" },
-        salado: { titulo: "Savoury brunch", texto: "Toasts, croissants and more.", enlace: "See savoury brunch", url: "menu.html?cat=brunch-salado" },
-        dulce: { titulo: "Something sweet", texto: "Waffles, pancakes, cookies and more.", enlace: "See sweets", url: "menu.html?cat=dulces" }
+        cafe_frio: { titulo: "An iced coffee", texto: "illy coffee. Plant-based milk +€0.50.", enlace: "See iced coffee", url: "menu.html?cat=cafes-te&tag=frio" },
+        cafe_caliente: { titulo: "A hot coffee", texto: "illy coffee. Plant-based milk +€0.50.", enlace: "See hot coffee", url: "menu.html?cat=cafes-te&tag=caliente" },
+        salado: { titulo: "Something savoury", texto: "Toasts, eggs, Moroccan pancakes and crêpes.", enlace: "See savoury brunch", url: "menu.html?tag=salado" },
+        dulce: { titulo: "Something sweet", texto: "Crêpes, waffles, pancakes and churros.", enlace: "See sweets", url: "menu.html?tag=dulce" }
       }
     }[lang];
 
@@ -304,16 +304,41 @@
       var li = document.createElement("li");
       var s = document.createElement("strong"); s.textContent = d.titulo;
       var p = document.createElement("p"); p.textContent = d.texto;
+      if (d !== Q.nada && d.titulo !== Q.matcha_frio.titulo) { var idea = document.createElement("span"); idea.className = "quiz__idea"; idea.textContent = lang === "en" ? "An idea for today" : "Una idea para hoy"; li.appendChild(idea); }
       var a = document.createElement("a"); a.className = "enlace-flecha"; a.href = d.url;
       var sp = document.createElement("span"); sp.textContent = d.enlace; a.appendChild(sp);
       li.appendChild(s); li.appendChild(p); li.appendChild(a);
       return li;
     };
+    /* Productos reales de la carta (si no carga, el quiz enlaza solo a secciones) */
+    var productos = [];
+    fetch(quiz.getAttribute("data-fuente") || "data/carta.json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { if (j) productos = j.productos; })
+      .catch(function () {});
+    var euros = new Intl.NumberFormat(lang === "en" ? "en-IE" : "es-ES", { style: "currency", currency: "EUR" });
+    var tx = function (o) { return o ? (o[lang] || o.es || "") : ""; };
+    var unaIdea = function (cat, tag) {
+      var c = productos.filter(function (p) { return (!cat || p.categoria === cat) && p.etiquetas.indexOf(tag) > -1 && !p.precio_texto; });
+      var best = c.filter(function (p) { return p.etiquetas.indexOf("best-seller") > -1; });
+      var pool = best.length ? best : c;
+      return pool.length ? pool[Math.floor(Math.random() * pool.length)] : null;
+    };
+    var conProducto = function (base, prod) {
+      if (!prod) return base;
+      var extra = prod.etiquetas.indexOf("best-seller") > -1 ? " · Best seller" : "";
+      return { titulo: tx(prod.nombre), texto: tx(prod.subcategoria) + " · " + (prod.descripcion ? tx(prod.descripcion) + " · " : "") + euros.format(prod.precio) + extra,
+               enlace: base.enlace, url: base.url };
+    };
     var resolver = function () {
       lista.textContent = "";
       var r = respuestas;
-      if (r.bebida && r.bebida !== "nada") lista.appendChild(item(Q[r.bebida + "_" + r.temperatura]));
-      if (r.comida === "salado" || r.comida === "dulce") lista.appendChild(item(Q[r.comida]));
+      if (r.bebida && r.bebida !== "nada") {
+        var clave = r.bebida + "_" + r.temperatura;
+        var cat = r.bebida === "matcha" ? "matcha-bar" : "cafes-te";
+        lista.appendChild(item(conProducto(Q[clave], unaIdea(cat, r.temperatura))));
+      }
+      if (r.comida === "salado" || r.comida === "dulce") lista.appendChild(item(conProducto(Q[r.comida], unaIdea("", r.comida))));
       if (!lista.children.length) lista.appendChild(item(Q.nada));
       mostrar("resultado");
       anuncio.textContent = Q.anuncio;
@@ -367,6 +392,19 @@
     });
   });
 
-  /* ---------- 8. AÑO EN EL PIE ---------- */
+  /* ---------- 8. WHATSAPP EN MÓVIL: se aparta al bajar para no tapar texto ---------- */
+  var wa = document.querySelector(".whatsapp");
+  if (wa) {
+    var ultimoY = window.scrollY;
+    window.addEventListener("scroll", function () {
+      var y = window.scrollY;
+      var movil = window.innerWidth < 768;
+      wa.classList.toggle("oculto", movil && y > ultimoY + 4 && y > 240);
+      if (!movil || y < ultimoY - 4) wa.classList.remove("oculto");
+      ultimoY = y;
+    }, { passive: true });
+  }
+
+  /* ---------- 9. AÑO EN EL PIE ---------- */
   document.querySelectorAll("[data-anio]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();

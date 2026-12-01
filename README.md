@@ -3,7 +3,7 @@
 Web de muestra de **11N Brasserie**, cafetería, matcha bar y brunch en Teatinos (Málaga).
 HTML, CSS y JavaScript sin frameworks ni paso de compilación: se sube tal cual a cualquier hosting.
 
-> Estado: páginas en español hechas (inicio, carta provisional, el espacio, visítanos y legales). Falta la carta completa, la versión en inglés y el SEO. Ver `PENDIENTES.md`.
+> Estado: páginas en español hechas (inicio, carta con filtros, el espacio, visítanos y legales). Falta la versión en inglés y el SEO. Ver `PENDIENTES.md`.
 
 ## Qué hay en cada carpeta
 
@@ -12,7 +12,7 @@ HTML, CSS y JavaScript sin frameworks ni paso de compilación: se sube tal cual 
 | `index.html` y demás `.html` | Las páginas (ES en la raíz, EN en `/en`) | Sí |
 | `css/styles.css` | Todo el diseño. Colores y tipografías arriba del todo | Sí |
 | `js/main.js` | Horario de hoy, cierres por vacaciones, menú móvil | Sí |
-| `data/carta.json` | La carta (fase 3) | Sí |
+| `data/carta.json` | La carta: 127 productos con precios, etiquetas y extras | Sí |
 | `fonts/` | Tipografías autoalojadas (sin Google Fonts) | Sí |
 | `img/` | Fotos ya optimizadas | Sí |
 | `favicon.svg` | Icono de la pestaña | Sí |
@@ -39,7 +39,7 @@ Cambia también el horario escrito en el HTML (tabla de Visítanos y pie), que e
 
 ## Cambiar un precio
 
-*(Disponible en la fase 3.)* Abre `data/carta.json`, busca el producto por su nombre y cambia `"precio": 7.50`. Usa punto para los decimales. La web lo muestra como «7,50 €» en español y «€7.50» en inglés.
+Abre `data/carta.json`, busca el producto por su nombre y cambia `"precio": 7.50`. Usa punto para los decimales. La web lo muestra como «7,50 €» en español y «€7.50» en inglés.
 
 ## Subirla a Hostinger
 

@@ -1,0 +1,3353 @@
+{
+ "_leeme": "Carta de 11N Brasserie. Para cambiar un precio, busca el producto y cambia \"precio\" (punto para decimales). Fuente: fotos 2.jpg–6.jpg de la carta en la ficha de Google, consultadas el 1-12-2026. Las traducciones al inglés (\"en\") están pendientes.",
+ "moneda": "EUR",
+ "actualizado": "2026-12-01",
+ "categorias": [
+  {
+   "id": "matcha-bar",
+   "nombre": {
+    "es": "Matcha bar",
+    "en": null
+   }
+  },
+  {
+   "id": "cafes-te",
+   "nombre": {
+    "es": "Cafés y té",
+    "en": null
+   }
+  },
+  {
+   "id": "desayunos",
+   "nombre": {
+    "es": "Desayunos",
+    "en": null
+   }
+  },
+  {
+   "id": "pancakes-crepes",
+   "nombre": {
+    "es": "Pancakes, crêpes y croissants",
+    "en": null
+   }
+  },
+  {
+   "id": "limonadas-smoothies",
+   "nombre": {
+    "es": "Limonadas y smoothies",
+    "en": null
+   }
+  },
+  {
+   "id": "bebidas",
+   "nombre": {
+    "es": "Bebidas",
+    "en": null
+   }
+  }
+ ],
+ "subcategorias": [
+  {
+   "id": "matchas-clasicos",
+   "categoria": "matcha-bar",
+   "nombre": {
+    "es": "Matchas clásicos",
+    "en": null
+   },
+   "aviso": {
+    "es": "Disponible caliente o frío",
+    "en": null
+   },
+   "notas": [
+    {
+     "es": "Leches vegetales disponibles: soja, avena, coco y almendra.",
+     "en": null
+    }
+   ]
+  },
+  {
+   "id": "matchas-signature",
+   "categoria": "matcha-bar",
+   "nombre": {
+    "es": "Matchas signature",
+    "en": null
+   },
+   "aviso": {
+    "es": "Disponible caliente o frío",
+    "en": null
+   },
+   "notas": [
+    {
+     "es": "Leches vegetales disponibles: soja, avena, coco y almendra.",
+     "en": null
+    }
+   ]
+  },
+  {
+   "id": "matchas-frutales",
+   "categoria": "matcha-bar",
+   "nombre": {
+    "es": "Matchas frutales",
+    "en": null
+   },
+   "aviso": {
+    "es": "Recomendado frío",
+    "en": null
+   },
+   "notas": [
+    {
+     "es": "Leches vegetales disponibles: soja, avena, coco y almendra.",
+     "en": null
+    }
+   ]
+  },
+  {
+   "id": "cafes-frios",
+   "categoria": "cafes-te",
+   "nombre": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "aviso": null,
+   "notas": [
+    {
+     "es": "Leches vegetales disponibles: soja, avena, coco y almendra (+0,50 €).",
+     "en": null
+    }
+   ]
+  },
+  {
+   "id": "bebidas-calientes",
+   "categoria": "cafes-te",
+   "nombre": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "aviso": null,
+   "notas": [
+    {
+     "es": "Leches vegetales disponibles: soja, avena, coco y almendra (+0,50 €).",
+     "en": null
+    }
+   ]
+  },
+  {
+   "id": "te",
+   "categoria": "cafes-te",
+   "nombre": {
+    "es": "Té",
+    "en": null
+   },
+   "aviso": null,
+   "notas": [
+    {
+     "es": "Leche en lugar de agua: +0,50 €.",
+     "en": null
+    }
+   ]
+  },
+  {
+   "id": "desayunos",
+   "categoria": "desayunos",
+   "nombre": {
+    "es": "Tostadas, bowls y pancakes",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "desayunos-del-mundo",
+   "categoria": "desayunos",
+   "nombre": {
+    "es": "Desayunos del mundo",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "huevos",
+   "categoria": "desayunos",
+   "nombre": {
+    "es": "Huevos",
+    "en": null
+   },
+   "aviso": null,
+   "notas": [
+    {
+     "es": "Extras: salmón ahumado +1,20 € · pavo +1,00 €.",
+     "en": null
+    }
+   ]
+  },
+  {
+   "id": "pitufos",
+   "categoria": "desayunos",
+   "nombre": {
+    "es": "Pitufos",
+    "en": null
+   },
+   "aviso": {
+    "es": "Pan blanco o integral (+0,20 €)",
+    "en": null
+   },
+   "notas": [
+    {
+     "es": "Adicionales: aguacate +1,00 € · salmón ahumado +1,20 €.",
+     "en": null
+    }
+   ]
+  },
+  {
+   "id": "churros",
+   "categoria": "desayunos",
+   "nombre": {
+    "es": "Churros",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "pancakes-marroquies",
+   "categoria": "pancakes-crepes",
+   "nombre": {
+    "es": "Pancakes marroquíes crujientes",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "croissants",
+   "categoria": "pancakes-crepes",
+   "nombre": {
+    "es": "Croissants",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "crepes-salados",
+   "categoria": "pancakes-crepes",
+   "nombre": {
+    "es": "Crêpes salados",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "crepes-dulces",
+   "categoria": "pancakes-crepes",
+   "nombre": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "waffles",
+   "categoria": "pancakes-crepes",
+   "nombre": {
+    "es": "Waffles",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "limonadas",
+   "categoria": "limonadas-smoothies",
+   "nombre": {
+    "es": "Limonadas caseras",
+    "en": null
+   },
+   "aviso": {
+    "es": "Con agua con gas o sin gas",
+    "en": null
+   },
+   "notas": []
+  },
+  {
+   "id": "smoothies-zumos",
+   "categoria": "limonadas-smoothies",
+   "nombre": {
+    "es": "Smoothies y zumos",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "batidos",
+   "categoria": "limonadas-smoothies",
+   "nombre": {
+    "es": "Batidos",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "zumos-botella",
+   "categoria": "limonadas-smoothies",
+   "nombre": {
+    "es": "Zumos de botella",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "refrescos",
+   "categoria": "bebidas",
+   "nombre": {
+    "es": "Agua y refrescos",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  },
+  {
+   "id": "cero",
+   "categoria": "bebidas",
+   "nombre": {
+    "es": "Sin alcohol 0,0",
+    "en": null
+   },
+   "aviso": null,
+   "notas": []
+  }
+ ],
+ "etiquetas": [
+  {
+   "id": "frio",
+   "nombre": {
+    "es": "Frío",
+    "en": null
+   }
+  },
+  {
+   "id": "caliente",
+   "nombre": {
+    "es": "Caliente",
+    "en": null
+   }
+  },
+  {
+   "id": "best-seller",
+   "nombre": {
+    "es": "Best seller",
+    "en": null
+   }
+  },
+  {
+   "id": "leche-vegetal",
+   "nombre": {
+    "es": "Con leche vegetal",
+    "en": null
+   }
+  },
+  {
+   "id": "dulce",
+   "nombre": {
+    "es": "Dulce",
+    "en": null
+   }
+  },
+  {
+   "id": "salado",
+   "nombre": {
+    "es": "Salado",
+    "en": null
+   }
+  }
+ ],
+ "productos": [
+  {
+   "id": "matcha-latte-clasico",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-clasicos",
+   "subcategoria": {
+    "es": "Matchas clásicos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Matcha Latte Clásico",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche y matcha",
+    "en": null
+   },
+   "precio": 5.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "matcha-latte-de-vainilla",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-clasicos",
+   "subcategoria": {
+    "es": "Matchas clásicos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Matcha Latte de Vainilla",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche, vainilla y matcha",
+    "en": null
+   },
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "iced-matcha-avena-vainilla",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-clasicos",
+   "subcategoria": {
+    "es": "Matchas clásicos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Iced Matcha Avena & Vainilla",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche de avena, vainilla y matcha (frío)",
+    "en": null
+   },
+   "precio": 7.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "best-seller",
+    "leche-vegetal"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "chai-matcha-latte",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-clasicos",
+   "subcategoria": {
+    "es": "Matchas clásicos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Chai Matcha Latte",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Chai latte, matcha y espuma de chai",
+    "en": null
+   },
+   "precio": 7.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "matcha-latte-de-caramelo-salado",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-clasicos",
+   "subcategoria": {
+    "es": "Matchas clásicos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Matcha Latte de Caramelo Salado",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche, matcha y espuma de caramelo salado",
+    "en": null
+   },
+   "precio": 7.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "pink-matcha",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-signature",
+   "subcategoria": {
+    "es": "Matchas signature",
+    "en": null
+   },
+   "nombre": {
+    "es": "Pink Matcha",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche, puré de fresa, matcha y espuma pink",
+    "en": null
+   },
+   "precio": 7.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "caliente",
+    "best-seller"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "rose-matcha",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-signature",
+   "subcategoria": {
+    "es": "Matchas signature",
+    "en": null
+   },
+   "nombre": {
+    "es": "Rose Matcha",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche, agua de rosas, matcha y espuma de rosa",
+    "en": null
+   },
+   "precio": 8.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "matcha-de-platano",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-signature",
+   "subcategoria": {
+    "es": "Matchas signature",
+    "en": null
+   },
+   "nombre": {
+    "es": "Matcha de Plátano",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche, puré de plátano, matcha y espuma de plátano",
+    "en": null
+   },
+   "precio": 8.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "caliente",
+    "best-seller"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "matcha-arandanos",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-signature",
+   "subcategoria": {
+    "es": "Matchas signature",
+    "en": null
+   },
+   "nombre": {
+    "es": "Matcha Arándanos",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche, matcha y foam de arándanos (frío)",
+    "en": null
+   },
+   "precio": 8.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "matcha-coco-mango",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-frutales",
+   "subcategoria": {
+    "es": "Matchas frutales",
+    "en": null
+   },
+   "nombre": {
+    "es": "Matcha Coco & Mango",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche de coco, puré de mango y matcha",
+    "en": null
+   },
+   "precio": 7.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "best-seller",
+    "leche-vegetal"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "pina-colada-matcha",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-frutales",
+   "subcategoria": {
+    "es": "Matchas frutales",
+    "en": null
+   },
+   "nombre": {
+    "es": "Piña Colada Matcha",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche de coco, piña colada y matcha",
+    "en": null
+   },
+   "precio": 7.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "leche-vegetal"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "matcha-melocoton",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-frutales",
+   "subcategoria": {
+    "es": "Matchas frutales",
+    "en": null
+   },
+   "nombre": {
+    "es": "Matcha Melocotón",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche de avena, puré de melocotón y matcha",
+    "en": null
+   },
+   "precio": 8.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "leche-vegetal"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "matcha-frutos-rojos",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-frutales",
+   "subcategoria": {
+    "es": "Matchas frutales",
+    "en": null
+   },
+   "nombre": {
+    "es": "Matcha Frutos Rojos",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche, frutos rojos y matcha",
+    "en": null
+   },
+   "precio": 7.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "matcha-cherry",
+   "categoria": "matcha-bar",
+   "subcategoria_id": "matchas-frutales",
+   "subcategoria": {
+    "es": "Matchas frutales",
+    "en": null
+   },
+   "nombre": {
+    "es": "Matcha Cherry",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Puré de cereza, leche de soja, matcha y espuma de cereza",
+    "en": null
+   },
+   "precio": 8.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "leche-vegetal"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "frappuccino-de-chocolate",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Frappuccino de Chocolate",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Espresso, leche, chocolate y nata montada",
+    "en": null
+   },
+   "precio": 5.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "frappuccino-de-caramelo",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Frappuccino de Caramelo",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Espresso, leche, caramelo y nata montada",
+    "en": null
+   },
+   "precio": 5.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "affogato",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Affogato",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Helado de vainilla y espresso",
+    "en": null
+   },
+   "precio": 5.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "cafe-latte-espanol",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Café Latte Español",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche y espresso",
+    "en": null
+   },
+   "precio": 4.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "latte-de-caramelo",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Latte de Caramelo",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche, espresso y espuma de caramelo",
+    "en": null
+   },
+   "precio": 5.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "latte-dubai-chocolate",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Latte Dubai Chocolate",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche de chocolate, espresso, crema de pistacho y espuma de chocolate",
+    "en": null
+   },
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "latte-vainilla",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Latte Vainilla",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche, espresso y espuma de vainilla",
+    "en": null
+   },
+   "precio": 5.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "latte-tiramisu",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Latte Tiramisú",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche, café, espuma de mascarpone, cacao y galleta savoiardi",
+    "en": null
+   },
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "latte-cinnamon-roll",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Latte Cinnamon Roll",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Espresso infusionado con canela, leche y espuma cinnamon roll",
+    "en": null
+   },
+   "precio": 5.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "latte-biscoff-lotus",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Latte Biscoff Lotus",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche Lotus, doble espresso y espuma Lotus",
+    "en": null
+   },
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "latte-arandanos",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Latte Arándanos",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche, espresso y foam de arándanos",
+    "en": null
+   },
+   "precio": 7.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "latte-bounty",
+   "categoria": "cafes-te",
+   "subcategoria_id": "cafes-frios",
+   "subcategoria": {
+    "es": "Cafés fríos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Latte Bounty",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Leche de coco, chocolate, espresso y espuma de coco",
+    "en": null
+   },
+   "precio": 7.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "frio",
+    "leche-vegetal"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "espresso",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Espresso",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.1,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "americano",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Americano",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.2,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "cafe-con-leche",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Café con Leche",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "cappuccino",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Cappuccino",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.6,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "latte",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Latte",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "cafe-bombon",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Café Bombón",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.7,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "flat-white",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Flat White",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "cafe-cortado",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Café Cortado",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.3,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "cafe-manchado",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Café Manchado",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.3,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "macchiato",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Macchiato",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "chai-latte",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Chai Latte",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "latte-caramelo",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Latte Caramelo",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "latte-pumpkin-spice",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Latte Pumpkin Spice",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "chocolate-caliente",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Chocolate Caliente",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "churros-chocolate",
+   "categoria": "cafes-te",
+   "subcategoria_id": "bebidas-calientes",
+   "subcategoria": {
+    "es": "Bebidas calientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Churros Chocolate",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "rooibos",
+   "categoria": "cafes-te",
+   "subcategoria_id": "te",
+   "subcategoria": {
+    "es": "Té",
+    "en": null
+   },
+   "nombre": {
+    "es": "Rooibos",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "te-verde",
+   "categoria": "cafes-te",
+   "subcategoria_id": "te",
+   "subcategoria": {
+    "es": "Té",
+    "en": null
+   },
+   "nombre": {
+    "es": "Té Verde",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "te-rojo",
+   "categoria": "cafes-te",
+   "subcategoria_id": "te",
+   "subcategoria": {
+    "es": "Té",
+    "en": null
+   },
+   "nombre": {
+    "es": "Té Rojo",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "te-negro",
+   "categoria": "cafes-te",
+   "subcategoria_id": "te",
+   "subcategoria": {
+    "es": "Té",
+    "en": null
+   },
+   "nombre": {
+    "es": "Té Negro",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "te-de-manzanilla",
+   "categoria": "cafes-te",
+   "subcategoria_id": "te",
+   "subcategoria": {
+    "es": "Té",
+    "en": null
+   },
+   "nombre": {
+    "es": "Té de Manzanilla",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "te-de-poleo-y-menta",
+   "categoria": "cafes-te",
+   "subcategoria_id": "te",
+   "subcategoria": {
+    "es": "Té",
+    "en": null
+   },
+   "nombre": {
+    "es": "Té de Poleo y Menta",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "te-marroqui",
+   "categoria": "cafes-te",
+   "subcategoria_id": "te",
+   "subcategoria": {
+    "es": "Té",
+    "en": null
+   },
+   "nombre": {
+    "es": "Té Marroquí",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "te-karak",
+   "categoria": "cafes-te",
+   "subcategoria_id": "te",
+   "subcategoria": {
+    "es": "Té",
+    "en": null
+   },
+   "nombre": {
+    "es": "Té Karak",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "caliente"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "bowl-de-acai",
+   "categoria": "desayunos",
+   "subcategoria_id": "desayunos",
+   "subcategoria": {
+    "es": "Tostadas, bowls y pancakes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Bowl de Açaí",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Açaí, granola, arándanos, plátano, frambuesas, mantequilla de almendras y coco",
+    "en": null
+   },
+   "precio": 14.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "tostada-de-aguacate-con-bruschetta",
+   "categoria": "desayunos",
+   "subcategoria_id": "desayunos",
+   "subcategoria": {
+    "es": "Tostadas, bowls y pancakes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Tostada de Aguacate con Bruschetta",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Tostada de masa madre, aguacate y tomate estilo bruschetta",
+    "en": null
+   },
+   "precio": 7.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [
+    {
+     "nombre": {
+      "es": "Huevos",
+      "en": null
+     },
+     "precio": 1.0
+    },
+    {
+     "nombre": {
+      "es": "Salmón",
+      "en": null
+     },
+     "precio": 1.2
+    }
+   ],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "tostada-11n",
+   "categoria": "desayunos",
+   "subcategoria_id": "desayunos",
+   "subcategoria": {
+    "es": "Tostadas, bowls y pancakes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Tostada 11N",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Tostada de masa madre con calabaza, aguacate, salmón ahumado, rúcula y aderezo balsámico de mango",
+    "en": null
+   },
+   "precio": 9.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "tostada-de-pesto",
+   "categoria": "desayunos",
+   "subcategoria_id": "desayunos",
+   "subcategoria": {
+    "es": "Tostadas, bowls y pancakes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Tostada de Pesto",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Tostada, mozzarella, pesto, tomate y rúcula",
+    "en": null
+   },
+   "precio": 7.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "pancakes-americanos",
+   "categoria": "desayunos",
+   "subcategoria_id": "desayunos",
+   "subcategoria": {
+    "es": "Tostadas, bowls y pancakes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Pancakes Americanos",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Con sirope de arce, mantequilla y arándanos",
+    "en": null
+   },
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "french-toast-brioche-de-canela",
+   "categoria": "desayunos",
+   "subcategoria_id": "desayunos",
+   "subcategoria": {
+    "es": "Tostadas, bowls y pancakes",
+    "en": null
+   },
+   "nombre": {
+    "es": "French Toast Brioche de Canela",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Tostada francesa, miel y frutas",
+    "en": null
+   },
+   "precio": 6.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "istanbul",
+   "categoria": "desayunos",
+   "subcategoria_id": "desayunos-del-mundo",
+   "subcategoria": {
+    "es": "Desayunos del mundo",
+    "en": null
+   },
+   "nombre": {
+    "es": "Istanbul",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Huevos shakshuka, salchichas al grill, pan y té turco",
+    "en": null
+   },
+   "precio": 12.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "eua",
+   "categoria": "desayunos",
+   "subcategoria_id": "desayunos-del-mundo",
+   "subcategoria": {
+    "es": "Desayunos del mundo",
+    "en": null
+   },
+   "nombre": {
+    "es": "EUA",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Pancakes americanos, huevos revueltos y beicon de pavo",
+    "en": null
+   },
+   "precio": 10.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "mini-churros-individuales",
+   "categoria": "desayunos",
+   "subcategoria_id": "churros",
+   "subcategoria": {
+    "es": "Churros",
+    "en": null
+   },
+   "nombre": {
+    "es": "Mini Churros Individuales",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 0.4,
+   "precio_texto": {
+    "es": "0,40 € / ud. (mín. 6)",
+    "en": null
+   },
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "fritos",
+   "categoria": "desayunos",
+   "subcategoria_id": "huevos",
+   "subcategoria": {
+    "es": "Huevos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Fritos",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Huevos fritos, ensalada y pan",
+    "en": null
+   },
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "fritos-al-ajillo",
+   "categoria": "desayunos",
+   "subcategoria_id": "huevos",
+   "subcategoria": {
+    "es": "Huevos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Fritos al Ajillo",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Huevos fritos con aceite de ajo, ensalada y pan",
+    "en": null
+   },
+   "precio": 6.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "huevos-revueltos",
+   "categoria": "desayunos",
+   "subcategoria_id": "huevos",
+   "subcategoria": {
+    "es": "Huevos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Huevos Revueltos",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Huevos revueltos cremosos, ensalada y patatas waffle",
+    "en": null
+   },
+   "precio": 6.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "huevos-revueltos-11n",
+   "categoria": "desayunos",
+   "subcategoria_id": "huevos",
+   "subcategoria": {
+    "es": "Huevos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Huevos Revueltos 11N",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Huevos revueltos cremosos con champiñones salteados y parmesano, ensalada y patatas waffle",
+    "en": null
+   },
+   "precio": 8.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "omelette",
+   "categoria": "desayunos",
+   "subcategoria_id": "huevos",
+   "subcategoria": {
+    "es": "Huevos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Omelette",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Omelette clásica, tostada brioche y ensalada",
+    "en": null
+   },
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "tomate-pitufo",
+   "categoria": "desayunos",
+   "subcategoria_id": "pitufos",
+   "subcategoria": {
+    "es": "Pitufos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Tomate",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "tomate-atun-lechuga-mayonesa-pitufo",
+   "categoria": "desayunos",
+   "subcategoria_id": "pitufos",
+   "subcategoria": {
+    "es": "Pitufos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Tomate, Atún, Lechuga & Mayonesa",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 5.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "queso-pitufo",
+   "categoria": "desayunos",
+   "subcategoria_id": "pitufos",
+   "subcategoria": {
+    "es": "Pitufos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Queso",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "tortilla-francesa-pitufo",
+   "categoria": "desayunos",
+   "subcategoria_id": "pitufos",
+   "subcategoria": {
+    "es": "Pitufos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Tortilla Francesa",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "mixto-pitufo",
+   "categoria": "desayunos",
+   "subcategoria_id": "pitufos",
+   "subcategoria": {
+    "es": "Pitufos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Mixto",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "pollo-pancake",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "pancakes-marroquies",
+   "subcategoria": {
+    "es": "Pancakes marroquíes crujientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Pollo",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Con pimientos, cebolla y zanahoria, ensalada y patatas fritas",
+    "en": null
+   },
+   "precio": 9.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "mixto-pancake",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "pancakes-marroquies",
+   "subcategoria": {
+    "es": "Pancakes marroquíes crujientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Mixto",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Con queso y tocino de pavo",
+    "en": null
+   },
+   "precio": 4.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "carne-picada-pancake",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "pancakes-marroquies",
+   "subcategoria": {
+    "es": "Pancakes marroquíes crujientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Carne Picada",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Con pimientos, cebolla y zanahoria, ensalada y patatas fritas",
+    "en": null
+   },
+   "precio": 10.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "miel-y-almendras-laminadas-pancake",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "pancakes-marroquies",
+   "subcategoria": {
+    "es": "Pancakes marroquíes crujientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Miel y Almendras Laminadas",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "veggie-pancake",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "pancakes-marroquies",
+   "subcategoria": {
+    "es": "Pancakes marroquíes crujientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Veggie",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Con pimientos, cebolla y zanahoria, ensalada y patatas fritas",
+    "en": null
+   },
+   "precio": 7.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "sabor-pastilla-de-pollo-pancake",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "pancakes-marroquies",
+   "subcategoria": {
+    "es": "Pancakes marroquíes crujientes",
+    "en": null
+   },
+   "nombre": {
+    "es": "Sabor Pastilla de Pollo",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Relleno dulce y salado, ensalada y patatas fritas",
+    "en": null
+   },
+   "precio": 12.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "chocolate-croissant",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "croissants",
+   "subcategoria": {
+    "es": "Croissants",
+    "en": null
+   },
+   "nombre": {
+    "es": "Chocolate",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "mixto-croissant",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "croissants",
+   "subcategoria": {
+    "es": "Croissants",
+    "en": null
+   },
+   "nombre": {
+    "es": "Mixto",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "omelette-croissant",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "croissants",
+   "subcategoria": {
+    "es": "Croissants",
+    "en": null
+   },
+   "nombre": {
+    "es": "Omelette",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 5.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "aguacate-y-salmon-croissant",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "croissants",
+   "subcategoria": {
+    "es": "Croissants",
+    "en": null
+   },
+   "nombre": {
+    "es": "Aguacate y Salmón",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 5.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "mermelada-y-mantequilla-croissant",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "croissants",
+   "subcategoria": {
+    "es": "Croissants",
+    "en": null
+   },
+   "nombre": {
+    "es": "Mermelada y Mantequilla",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "crepes-11n",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-salados",
+   "subcategoria": {
+    "es": "Crêpes salados",
+    "en": null
+   },
+   "nombre": {
+    "es": "Crêpes 11N",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Pavo, champiñones y mozzarella",
+    "en": null
+   },
+   "precio": 7.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "mixto-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-salados",
+   "subcategoria": {
+    "es": "Crêpes salados",
+    "en": null
+   },
+   "nombre": {
+    "es": "Mixto",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "salmon-ahumado-espinacas-mozzarella-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-salados",
+   "subcategoria": {
+    "es": "Crêpes salados",
+    "en": null
+   },
+   "nombre": {
+    "es": "Salmón Ahumado, Espinacas & Mozzarella",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 7.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "atun-cebolla-caramelizada-tomate-mozzarella-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-salados",
+   "subcategoria": {
+    "es": "Crêpes salados",
+    "en": null
+   },
+   "nombre": {
+    "es": "Atún, Cebolla Caramelizada, Tomate & Mozzarella",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 7.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "mozzarella-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-salados",
+   "subcategoria": {
+    "es": "Crêpes salados",
+    "en": null
+   },
+   "nombre": {
+    "es": "Mozzarella",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "salado"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "nutella-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-dulces",
+   "subcategoria": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "nombre": {
+    "es": "Nutella",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "nutella-fresas-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-dulces",
+   "subcategoria": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "nombre": {
+    "es": "Nutella & Fresas",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 5.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "nutella-banana-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-dulces",
+   "subcategoria": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "nombre": {
+    "es": "Nutella & Banana",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "dulce-de-leche-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-dulces",
+   "subcategoria": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "nombre": {
+    "es": "Dulce de Leche",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "chocolate-blanco-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-dulces",
+   "subcategoria": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "nombre": {
+    "es": "Chocolate Blanco",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 4.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "oreo-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-dulces",
+   "subcategoria": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "nombre": {
+    "es": "Oreo",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "biscoff-lotus-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-dulces",
+   "subcategoria": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "nombre": {
+    "es": "Biscoff Lotus",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "chocolate-dubai-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-dulces",
+   "subcategoria": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "nombre": {
+    "es": "Chocolate Dubai",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "kinder-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-dulces",
+   "subcategoria": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "nombre": {
+    "es": "Kinder",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "filipinos-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-dulces",
+   "subcategoria": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "nombre": {
+    "es": "Filipinos",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "kit-kat-crepe",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "crepes-dulces",
+   "subcategoria": {
+    "es": "Crêpes dulces",
+    "en": null
+   },
+   "nombre": {
+    "es": "Kit Kat",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "waffle-unidad",
+   "categoria": "pancakes-crepes",
+   "subcategoria_id": "waffles",
+   "subcategoria": {
+    "es": "Waffles",
+    "en": null
+   },
+   "nombre": {
+    "es": "Waffle (unidad)",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "dulce"
+   ],
+   "extras": [
+    {
+     "nombre": {
+      "es": "Nutella",
+      "en": null
+     },
+     "precio": 0.5
+    },
+    {
+     "nombre": {
+      "es": "Nata montada",
+      "en": null
+     },
+     "precio": 0.5
+    },
+    {
+     "nombre": {
+      "es": "Frutos rojos",
+      "en": null
+     },
+     "precio": 2.0
+    },
+    {
+     "nombre": {
+      "es": "Pistacho",
+      "en": null
+     },
+     "precio": 1.5
+    },
+    {
+     "nombre": {
+      "es": "Banana",
+      "en": null
+     },
+     "precio": 1.0
+    },
+    {
+     "nombre": {
+      "es": "Dulce de leche",
+      "en": null
+     },
+     "precio": 0.5
+    },
+    {
+     "nombre": {
+      "es": "Chocolate blanco",
+      "en": null
+     },
+     "precio": 0.5
+    },
+    {
+     "nombre": {
+      "es": "Lotus",
+      "en": null
+     },
+     "precio": 1.0
+    }
+   ],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "limonada-de-limon-y-menta-estilo-alec",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "limonadas",
+   "subcategoria": {
+    "es": "Limonadas caseras",
+    "en": null
+   },
+   "nombre": {
+    "es": "Limonada de Limón y Menta Estilo Alec",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 5.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "limonada-de-limon-y-menta-pina-colada",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "limonadas",
+   "subcategoria": {
+    "es": "Limonadas caseras",
+    "en": null
+   },
+   "nombre": {
+    "es": "Limonada de Limón y Menta Piña Colada",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 5.5,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "limonada-de-limon-menta-maracuya",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "limonadas",
+   "subcategoria": {
+    "es": "Limonadas caseras",
+    "en": null
+   },
+   "nombre": {
+    "es": "Limonada de Limón, Menta & Maracuyá",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "limonada-de-melocoton",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "limonadas",
+   "subcategoria": {
+    "es": "Limonadas caseras",
+    "en": null
+   },
+   "nombre": {
+    "es": "Limonada de Melocotón",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "limonada-de-lichi",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "limonadas",
+   "subcategoria": {
+    "es": "Limonadas caseras",
+    "en": null
+   },
+   "nombre": {
+    "es": "Limonada de Lichi",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 7.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "limonada-de-granada",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "limonadas",
+   "subcategoria": {
+    "es": "Limonadas caseras",
+    "en": null
+   },
+   "nombre": {
+    "es": "Limonada de Granada",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 7.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "limonada-de-sandia",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "limonadas",
+   "subcategoria": {
+    "es": "Limonadas caseras",
+    "en": null
+   },
+   "nombre": {
+    "es": "Limonada de Sandía",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 6.5,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "summer-smoothie",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "smoothies-zumos",
+   "subcategoria": {
+    "es": "Smoothies y zumos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Summer",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Melocotón, leche de coco y mango",
+    "en": null
+   },
+   "precio": 7.0,
+   "precio_texto": null,
+   "etiquetas": [
+    "leche-vegetal"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "dulce-smoothie",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "smoothies-zumos",
+   "subcategoria": {
+    "es": "Smoothies y zumos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Dulce",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Naranja, fresa y plátano",
+    "en": null
+   },
+   "precio": 6.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "tropical-smoothie",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "smoothies-zumos",
+   "subcategoria": {
+    "es": "Smoothies y zumos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Tropical",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Piña, mango y naranja",
+    "en": null
+   },
+   "precio": 7.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "berry-blush-smoothie",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "smoothies-zumos",
+   "subcategoria": {
+    "es": "Smoothies y zumos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Berry Blush",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Naranja y frutos rojos",
+    "en": null
+   },
+   "precio": 7.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "11n-smoothie",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "smoothies-zumos",
+   "subcategoria": {
+    "es": "Smoothies y zumos",
+    "en": null
+   },
+   "nombre": {
+    "es": "11N Smoothie",
+    "en": null
+   },
+   "descripcion": {
+    "es": "Fresa, plátano, leche de coco y vainilla",
+    "en": null
+   },
+   "precio": 7.5,
+   "precio_texto": null,
+   "etiquetas": [
+    "leche-vegetal"
+   ],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "zumo-de-naranja-natural",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "smoothies-zumos",
+   "subcategoria": {
+    "es": "Smoothies y zumos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Zumo de Naranja Natural",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.5,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "batido-de-fresa",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "batidos",
+   "subcategoria": {
+    "es": "Batidos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Batido de Fresa",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "batido-de-chocolate",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "batidos",
+   "subcategoria": {
+    "es": "Batidos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Batido de Chocolate",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "batido-de-vainilla",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "batidos",
+   "subcategoria": {
+    "es": "Batidos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Batido de Vainilla",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "zumo-de-melocoton-botella",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "zumos-botella",
+   "subcategoria": {
+    "es": "Zumos de botella",
+    "en": null
+   },
+   "nombre": {
+    "es": "Zumo de Melocotón",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "zumo-de-naranja-botella",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "zumos-botella",
+   "subcategoria": {
+    "es": "Zumos de botella",
+    "en": null
+   },
+   "nombre": {
+    "es": "Zumo de Naranja",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "zumo-de-pina-botella",
+   "categoria": "limonadas-smoothies",
+   "subcategoria_id": "zumos-botella",
+   "subcategoria": {
+    "es": "Zumos de botella",
+    "en": null
+   },
+   "nombre": {
+    "es": "Zumo de Piña",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "agua",
+   "categoria": "bebidas",
+   "subcategoria_id": "refrescos",
+   "subcategoria": {
+    "es": "Agua y refrescos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Agua",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 2.0,
+   "precio_texto": {
+    "es": "Pequeña 2,00 € · Mediana 2,50 € · Grande 3,50 €",
+    "en": null
+   },
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "agua-con-gas",
+   "categoria": "bebidas",
+   "subcategoria_id": "refrescos",
+   "subcategoria": {
+    "es": "Agua y refrescos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Agua con Gas",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "coca-cola-normal-o-zero",
+   "categoria": "bebidas",
+   "subcategoria_id": "refrescos",
+   "subcategoria": {
+    "es": "Agua y refrescos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Coca-Cola (normal o Zero)",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "fanta-naranja-o-limon",
+   "categoria": "bebidas",
+   "subcategoria_id": "refrescos",
+   "subcategoria": {
+    "es": "Agua y refrescos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Fanta Naranja o Limón",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "sprite",
+   "categoria": "bebidas",
+   "subcategoria_id": "refrescos",
+   "subcategoria": {
+    "es": "Agua y refrescos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Sprite",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "tonica-schweppes",
+   "categoria": "bebidas",
+   "subcategoria_id": "refrescos",
+   "subcategoria": {
+    "es": "Agua y refrescos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Tónica Schweppes",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "aquarius-naranja-o-limon",
+   "categoria": "bebidas",
+   "subcategoria_id": "refrescos",
+   "subcategoria": {
+    "es": "Agua y refrescos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Aquarius Naranja o Limón",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "fuze-tea-maracuya-o-limon",
+   "categoria": "bebidas",
+   "subcategoria_id": "refrescos",
+   "subcategoria": {
+    "es": "Agua y refrescos",
+    "en": null
+   },
+   "nombre": {
+    "es": "Fuze Tea Maracuyá o Limón",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.0,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "tinto-de-verano-limon-0-0",
+   "categoria": "bebidas",
+   "subcategoria_id": "cero",
+   "subcategoria": {
+    "es": "Sin alcohol 0,0",
+    "en": null
+   },
+   "nombre": {
+    "es": "Tinto de Verano Limón 0,0",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.5,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "corona-cero",
+   "categoria": "bebidas",
+   "subcategoria_id": "cero",
+   "subcategoria": {
+    "es": "Sin alcohol 0,0",
+    "en": null
+   },
+   "nombre": {
+    "es": "Corona Cero",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.5,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "san-miguel-0-0",
+   "categoria": "bebidas",
+   "subcategoria_id": "cero",
+   "subcategoria": {
+    "es": "Sin alcohol 0,0",
+    "en": null
+   },
+   "nombre": {
+    "es": "San Miguel 0,0",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.5,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  },
+  {
+   "id": "san-miguel-0-0-tostada",
+   "categoria": "bebidas",
+   "subcategoria_id": "cero",
+   "subcategoria": {
+    "es": "Sin alcohol 0,0",
+    "en": null
+   },
+   "nombre": {
+    "es": "San Miguel 0,0 Tostada",
+    "en": null
+   },
+   "descripcion": null,
+   "precio": 3.5,
+   "precio_texto": null,
+   "etiquetas": [],
+   "extras": [],
+   "alergenos": [],
+   "en_revisar": true
+  }
+ ]
+}
