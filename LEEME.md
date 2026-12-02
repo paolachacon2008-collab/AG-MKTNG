@@ -105,7 +105,7 @@ Este archivo alimenta la tabla de horario, el pie de página **y los datos que l
    - `css/`, `js/`, `datos/`, `img/`, `fuentes/`
    - `favicon.ico`, `favicon-32.png`, `favicon-512.png`, `apple-touch-icon.png`
    - `robots.txt`, `sitemap.xml`
-4. **No subas** `fotos-originales/`, `herramientas/`, `LEEME.md` ni `PENDIENTES.md`.
+4. **No subas** `fotos-originales/`, `herramientas/`, `.claude/`, `LEEME.md` ni `PENDIENTES.md`.
 5. Activa el **certificado SSL** (https). En Hostinger es gratis y está en el panel.
 6. Abre la web en el móvil y comprueba que se ve bien.
 
