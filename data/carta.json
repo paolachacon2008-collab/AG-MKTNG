@@ -1,5 +1,5 @@
 {
- "_leeme": "Carta de 11N Brasserie. Para cambiar un precio, busca el producto y cambia \"precio\" (punto para decimales). Fuente: fotos 2.jpg–6.jpg de la carta en la ficha de Google, consultadas el 1-12-2026. Las traducciones al inglés (\"en\") están pendientes.",
+ "_leeme": "Carta de 11N Brasserie. Para cambiar un precio, busca el producto y cambia \"precio\" (punto para decimales). Fuente: fotos 2.jpg–6.jpg de la carta en la ficha de Google, consultadas el 1-12-2026. Las traducciones al inglés (\"en\") son de Claude y están pendientes de revisión (\"en_revisar\": true).",
  "moneda": "EUR",
  "actualizado": "2026-12-01",
  "categorias": [
@@ -7,42 +7,42 @@
    "id": "matcha-bar",
    "nombre": {
     "es": "Matcha bar",
-    "en": null
+    "en": "Matcha bar"
    }
   },
   {
    "id": "cafes-te",
    "nombre": {
     "es": "Cafés y té",
-    "en": null
+    "en": "Coffee & tea"
    }
   },
   {
    "id": "desayunos",
    "nombre": {
     "es": "Desayunos",
-    "en": null
+    "en": "Breakfast"
    }
   },
   {
    "id": "pancakes-crepes",
    "nombre": {
     "es": "Pancakes, crêpes y croissants",
-    "en": null
+    "en": "Pancakes, crêpes & croissants"
    }
   },
   {
    "id": "limonadas-smoothies",
    "nombre": {
     "es": "Limonadas y smoothies",
-    "en": null
+    "en": "Lemonades & smoothies"
    }
   },
   {
    "id": "bebidas",
    "nombre": {
     "es": "Bebidas",
-    "en": null
+    "en": "Drinks"
    }
   }
  ],
@@ -52,16 +52,16 @@
    "categoria": "matcha-bar",
    "nombre": {
     "es": "Matchas clásicos",
-    "en": null
+    "en": "Classic matchas"
    },
    "aviso": {
     "es": "Disponible caliente o frío",
-    "en": null
+    "en": "Available hot or iced"
    },
    "notas": [
     {
      "es": "Leches vegetales disponibles: soja, avena, coco y almendra.",
-     "en": null
+     "en": "Plant-based milks available: soy, oat, coconut and almond."
     }
    ]
   },
@@ -70,16 +70,16 @@
    "categoria": "matcha-bar",
    "nombre": {
     "es": "Matchas signature",
-    "en": null
+    "en": "Signature matchas"
    },
    "aviso": {
     "es": "Disponible caliente o frío",
-    "en": null
+    "en": "Available hot or iced"
    },
    "notas": [
     {
      "es": "Leches vegetales disponibles: soja, avena, coco y almendra.",
-     "en": null
+     "en": "Plant-based milks available: soy, oat, coconut and almond."
     }
    ]
   },
@@ -88,16 +88,16 @@
    "categoria": "matcha-bar",
    "nombre": {
     "es": "Matchas frutales",
-    "en": null
+    "en": "Fruity matchas"
    },
    "aviso": {
     "es": "Recomendado frío",
-    "en": null
+    "en": "Best served iced"
    },
    "notas": [
     {
      "es": "Leches vegetales disponibles: soja, avena, coco y almendra.",
-     "en": null
+     "en": "Plant-based milks available: soy, oat, coconut and almond."
     }
    ]
   },
@@ -106,13 +106,13 @@
    "categoria": "cafes-te",
    "nombre": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "aviso": null,
    "notas": [
     {
      "es": "Leches vegetales disponibles: soja, avena, coco y almendra (+0,50 €).",
-     "en": null
+     "en": "Plant-based milks available: soy, oat, coconut and almond (+€0.50)."
     }
    ]
   },
@@ -121,13 +121,13 @@
    "categoria": "cafes-te",
    "nombre": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "aviso": null,
    "notas": [
     {
      "es": "Leches vegetales disponibles: soja, avena, coco y almendra (+0,50 €).",
-     "en": null
+     "en": "Plant-based milks available: soy, oat, coconut and almond (+€0.50)."
     }
    ]
   },
@@ -136,13 +136,13 @@
    "categoria": "cafes-te",
    "nombre": {
     "es": "Té",
-    "en": null
+    "en": "Tea"
    },
    "aviso": null,
    "notas": [
     {
      "es": "Leche en lugar de agua: +0,50 €.",
-     "en": null
+     "en": "Milk instead of water: +€0.50."
     }
    ]
   },
@@ -151,7 +151,7 @@
    "categoria": "desayunos",
    "nombre": {
     "es": "Tostadas, bowls y pancakes",
-    "en": null
+    "en": "Toasts, bowls & pancakes"
    },
    "aviso": null,
    "notas": []
@@ -161,7 +161,7 @@
    "categoria": "desayunos",
    "nombre": {
     "es": "Desayunos del mundo",
-    "en": null
+    "en": "Breakfasts of the world"
    },
    "aviso": null,
    "notas": []
@@ -171,13 +171,13 @@
    "categoria": "desayunos",
    "nombre": {
     "es": "Huevos",
-    "en": null
+    "en": "Eggs"
    },
    "aviso": null,
    "notas": [
     {
      "es": "Extras: salmón ahumado +1,20 € · pavo +1,00 €.",
-     "en": null
+     "en": "Extras: smoked salmon +€1.20 · turkey +€1.00."
     }
    ]
   },
@@ -186,16 +186,16 @@
    "categoria": "desayunos",
    "nombre": {
     "es": "Pitufos",
-    "en": null
+    "en": "Pitufos (Málaga bread rolls)"
    },
    "aviso": {
     "es": "Pan blanco o integral (+0,20 €)",
-    "en": null
+    "en": "White or wholemeal bread (+€0.20)"
    },
    "notas": [
     {
      "es": "Adicionales: aguacate +1,00 € · salmón ahumado +1,20 €.",
-     "en": null
+     "en": "Add-ons: avocado +€1.00 · smoked salmon +€1.20."
     }
    ]
   },
@@ -204,7 +204,7 @@
    "categoria": "desayunos",
    "nombre": {
     "es": "Churros",
-    "en": null
+    "en": "Churros"
    },
    "aviso": null,
    "notas": []
@@ -214,7 +214,7 @@
    "categoria": "pancakes-crepes",
    "nombre": {
     "es": "Pancakes marroquíes crujientes",
-    "en": null
+    "en": "Crispy Moroccan pancakes"
    },
    "aviso": null,
    "notas": []
@@ -224,7 +224,7 @@
    "categoria": "pancakes-crepes",
    "nombre": {
     "es": "Croissants",
-    "en": null
+    "en": "Croissants"
    },
    "aviso": null,
    "notas": []
@@ -234,7 +234,7 @@
    "categoria": "pancakes-crepes",
    "nombre": {
     "es": "Crêpes salados",
-    "en": null
+    "en": "Savoury crêpes"
    },
    "aviso": null,
    "notas": []
@@ -244,7 +244,7 @@
    "categoria": "pancakes-crepes",
    "nombre": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "aviso": null,
    "notas": []
@@ -254,7 +254,7 @@
    "categoria": "pancakes-crepes",
    "nombre": {
     "es": "Waffles",
-    "en": null
+    "en": "Waffles"
    },
    "aviso": null,
    "notas": []
@@ -264,11 +264,11 @@
    "categoria": "limonadas-smoothies",
    "nombre": {
     "es": "Limonadas caseras",
-    "en": null
+    "en": "Homemade lemonades"
    },
    "aviso": {
     "es": "Con agua con gas o sin gas",
-    "en": null
+    "en": "With still or sparkling water"
    },
    "notas": []
   },
@@ -277,7 +277,7 @@
    "categoria": "limonadas-smoothies",
    "nombre": {
     "es": "Smoothies y zumos",
-    "en": null
+    "en": "Smoothies & juices"
    },
    "aviso": null,
    "notas": []
@@ -287,7 +287,7 @@
    "categoria": "limonadas-smoothies",
    "nombre": {
     "es": "Batidos",
-    "en": null
+    "en": "Milkshakes"
    },
    "aviso": null,
    "notas": []
@@ -297,7 +297,7 @@
    "categoria": "limonadas-smoothies",
    "nombre": {
     "es": "Zumos de botella",
-    "en": null
+    "en": "Bottled juices"
    },
    "aviso": null,
    "notas": []
@@ -307,7 +307,7 @@
    "categoria": "bebidas",
    "nombre": {
     "es": "Agua y refrescos",
-    "en": null
+    "en": "Water & soft drinks"
    },
    "aviso": null,
    "notas": []
@@ -317,7 +317,7 @@
    "categoria": "bebidas",
    "nombre": {
     "es": "Sin alcohol 0,0",
-    "en": null
+    "en": "Alcohol-free 0.0"
    },
    "aviso": null,
    "notas": []
@@ -328,42 +328,42 @@
    "id": "frio",
    "nombre": {
     "es": "Frío",
-    "en": null
+    "en": "Iced"
    }
   },
   {
    "id": "caliente",
    "nombre": {
     "es": "Caliente",
-    "en": null
+    "en": "Hot"
    }
   },
   {
    "id": "best-seller",
    "nombre": {
     "es": "Best seller",
-    "en": null
+    "en": "Best seller"
    }
   },
   {
    "id": "leche-vegetal",
    "nombre": {
     "es": "Con leche vegetal",
-    "en": null
+    "en": "With plant milk"
    }
   },
   {
    "id": "dulce",
    "nombre": {
     "es": "Dulce",
-    "en": null
+    "en": "Sweet"
    }
   },
   {
    "id": "salado",
    "nombre": {
     "es": "Salado",
-    "en": null
+    "en": "Savoury"
    }
   }
  ],
@@ -374,15 +374,15 @@
    "subcategoria_id": "matchas-clasicos",
    "subcategoria": {
     "es": "Matchas clásicos",
-    "en": null
+    "en": "Classic matchas"
    },
    "nombre": {
     "es": "Matcha Latte Clásico",
-    "en": null
+    "en": "Classic Matcha Latte"
    },
    "descripcion": {
     "es": "Leche y matcha",
-    "en": null
+    "en": "Milk and matcha"
    },
    "precio": 5.5,
    "precio_texto": null,
@@ -400,15 +400,15 @@
    "subcategoria_id": "matchas-clasicos",
    "subcategoria": {
     "es": "Matchas clásicos",
-    "en": null
+    "en": "Classic matchas"
    },
    "nombre": {
     "es": "Matcha Latte de Vainilla",
-    "en": null
+    "en": "Vanilla Matcha Latte"
    },
    "descripcion": {
     "es": "Leche, vainilla y matcha",
-    "en": null
+    "en": "Milk, vanilla and matcha"
    },
    "precio": 6.0,
    "precio_texto": null,
@@ -426,15 +426,15 @@
    "subcategoria_id": "matchas-clasicos",
    "subcategoria": {
     "es": "Matchas clásicos",
-    "en": null
+    "en": "Classic matchas"
    },
    "nombre": {
     "es": "Iced Matcha Avena & Vainilla",
-    "en": null
+    "en": "Iced Oat & Vanilla Matcha"
    },
    "descripcion": {
     "es": "Leche de avena, vainilla y matcha (frío)",
-    "en": null
+    "en": "Oat milk, vanilla and matcha (iced)"
    },
    "precio": 7.0,
    "precio_texto": null,
@@ -453,15 +453,15 @@
    "subcategoria_id": "matchas-clasicos",
    "subcategoria": {
     "es": "Matchas clásicos",
-    "en": null
+    "en": "Classic matchas"
    },
    "nombre": {
     "es": "Chai Matcha Latte",
-    "en": null
+    "en": "Chai Matcha Latte"
    },
    "descripcion": {
     "es": "Chai latte, matcha y espuma de chai",
-    "en": null
+    "en": "Chai latte, matcha and chai foam"
    },
    "precio": 7.0,
    "precio_texto": null,
@@ -479,15 +479,15 @@
    "subcategoria_id": "matchas-clasicos",
    "subcategoria": {
     "es": "Matchas clásicos",
-    "en": null
+    "en": "Classic matchas"
    },
    "nombre": {
     "es": "Matcha Latte de Caramelo Salado",
-    "en": null
+    "en": "Salted Caramel Matcha Latte"
    },
    "descripcion": {
     "es": "Leche, matcha y espuma de caramelo salado",
-    "en": null
+    "en": "Milk, matcha and salted caramel foam"
    },
    "precio": 7.5,
    "precio_texto": null,
@@ -505,15 +505,15 @@
    "subcategoria_id": "matchas-signature",
    "subcategoria": {
     "es": "Matchas signature",
-    "en": null
+    "en": "Signature matchas"
    },
    "nombre": {
     "es": "Pink Matcha",
-    "en": null
+    "en": "Pink Matcha"
    },
    "descripcion": {
     "es": "Leche, puré de fresa, matcha y espuma pink",
-    "en": null
+    "en": "Milk, strawberry purée, matcha and pink foam"
    },
    "precio": 7.5,
    "precio_texto": null,
@@ -532,15 +532,15 @@
    "subcategoria_id": "matchas-signature",
    "subcategoria": {
     "es": "Matchas signature",
-    "en": null
+    "en": "Signature matchas"
    },
    "nombre": {
     "es": "Rose Matcha",
-    "en": null
+    "en": "Rose Matcha"
    },
    "descripcion": {
     "es": "Leche, agua de rosas, matcha y espuma de rosa",
-    "en": null
+    "en": "Milk, rose water, matcha and rose foam"
    },
    "precio": 8.0,
    "precio_texto": null,
@@ -558,15 +558,15 @@
    "subcategoria_id": "matchas-signature",
    "subcategoria": {
     "es": "Matchas signature",
-    "en": null
+    "en": "Signature matchas"
    },
    "nombre": {
     "es": "Matcha de Plátano",
-    "en": null
+    "en": "Banana Matcha"
    },
    "descripcion": {
     "es": "Leche, puré de plátano, matcha y espuma de plátano",
-    "en": null
+    "en": "Milk, banana purée, matcha and banana foam"
    },
    "precio": 8.0,
    "precio_texto": null,
@@ -585,15 +585,15 @@
    "subcategoria_id": "matchas-signature",
    "subcategoria": {
     "es": "Matchas signature",
-    "en": null
+    "en": "Signature matchas"
    },
    "nombre": {
     "es": "Matcha Arándanos",
-    "en": null
+    "en": "Blueberry Matcha"
    },
    "descripcion": {
     "es": "Leche, matcha y foam de arándanos (frío)",
-    "en": null
+    "en": "Milk, matcha and blueberry foam (iced)"
    },
    "precio": 8.5,
    "precio_texto": null,
@@ -610,15 +610,15 @@
    "subcategoria_id": "matchas-frutales",
    "subcategoria": {
     "es": "Matchas frutales",
-    "en": null
+    "en": "Fruity matchas"
    },
    "nombre": {
     "es": "Matcha Coco & Mango",
-    "en": null
+    "en": "Coconut & Mango Matcha"
    },
    "descripcion": {
     "es": "Leche de coco, puré de mango y matcha",
-    "en": null
+    "en": "Coconut milk, mango purée and matcha"
    },
    "precio": 7.5,
    "precio_texto": null,
@@ -637,15 +637,15 @@
    "subcategoria_id": "matchas-frutales",
    "subcategoria": {
     "es": "Matchas frutales",
-    "en": null
+    "en": "Fruity matchas"
    },
    "nombre": {
     "es": "Piña Colada Matcha",
-    "en": null
+    "en": "Piña Colada Matcha"
    },
    "descripcion": {
     "es": "Leche de coco, piña colada y matcha",
-    "en": null
+    "en": "Coconut milk, piña colada and matcha"
    },
    "precio": 7.5,
    "precio_texto": null,
@@ -663,15 +663,15 @@
    "subcategoria_id": "matchas-frutales",
    "subcategoria": {
     "es": "Matchas frutales",
-    "en": null
+    "en": "Fruity matchas"
    },
    "nombre": {
     "es": "Matcha Melocotón",
-    "en": null
+    "en": "Peach Matcha"
    },
    "descripcion": {
     "es": "Leche de avena, puré de melocotón y matcha",
-    "en": null
+    "en": "Oat milk, peach purée and matcha"
    },
    "precio": 8.0,
    "precio_texto": null,
@@ -689,15 +689,15 @@
    "subcategoria_id": "matchas-frutales",
    "subcategoria": {
     "es": "Matchas frutales",
-    "en": null
+    "en": "Fruity matchas"
    },
    "nombre": {
     "es": "Matcha Frutos Rojos",
-    "en": null
+    "en": "Berry Matcha"
    },
    "descripcion": {
     "es": "Leche, frutos rojos y matcha",
-    "en": null
+    "en": "Milk, red berries and matcha"
    },
    "precio": 7.5,
    "precio_texto": null,
@@ -714,15 +714,15 @@
    "subcategoria_id": "matchas-frutales",
    "subcategoria": {
     "es": "Matchas frutales",
-    "en": null
+    "en": "Fruity matchas"
    },
    "nombre": {
     "es": "Matcha Cherry",
-    "en": null
+    "en": "Cherry Matcha"
    },
    "descripcion": {
     "es": "Puré de cereza, leche de soja, matcha y espuma de cereza",
-    "en": null
+    "en": "Cherry purée, soy milk, matcha and cherry foam"
    },
    "precio": 8.5,
    "precio_texto": null,
@@ -740,15 +740,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Frappuccino de Chocolate",
-    "en": null
+    "en": "Chocolate Frappuccino"
    },
    "descripcion": {
     "es": "Espresso, leche, chocolate y nata montada",
-    "en": null
+    "en": "Espresso, milk, chocolate and whipped cream"
    },
    "precio": 5.5,
    "precio_texto": null,
@@ -765,15 +765,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Frappuccino de Caramelo",
-    "en": null
+    "en": "Caramel Frappuccino"
    },
    "descripcion": {
     "es": "Espresso, leche, caramelo y nata montada",
-    "en": null
+    "en": "Espresso, milk, caramel and whipped cream"
    },
    "precio": 5.5,
    "precio_texto": null,
@@ -790,15 +790,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Affogato",
-    "en": null
+    "en": "Affogato"
    },
    "descripcion": {
     "es": "Helado de vainilla y espresso",
-    "en": null
+    "en": "Vanilla ice cream and espresso"
    },
    "precio": 5.0,
    "precio_texto": null,
@@ -815,15 +815,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Café Latte Español",
-    "en": null
+    "en": "Spanish Latte"
    },
    "descripcion": {
     "es": "Leche y espresso",
-    "en": null
+    "en": "Milk and espresso"
    },
    "precio": 4.0,
    "precio_texto": null,
@@ -840,15 +840,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Latte de Caramelo",
-    "en": null
+    "en": "Caramel Latte"
    },
    "descripcion": {
     "es": "Leche, espresso y espuma de caramelo",
-    "en": null
+    "en": "Milk, espresso and caramel foam"
    },
    "precio": 5.0,
    "precio_texto": null,
@@ -865,15 +865,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Latte Dubai Chocolate",
-    "en": null
+    "en": "Dubai Chocolate Latte"
    },
    "descripcion": {
     "es": "Leche de chocolate, espresso, crema de pistacho y espuma de chocolate",
-    "en": null
+    "en": "Chocolate milk, espresso, pistachio cream and chocolate foam"
    },
    "precio": 6.0,
    "precio_texto": null,
@@ -890,15 +890,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Latte Vainilla",
-    "en": null
+    "en": "Vanilla Latte"
    },
    "descripcion": {
     "es": "Leche, espresso y espuma de vainilla",
-    "en": null
+    "en": "Milk, espresso and vanilla foam"
    },
    "precio": 5.0,
    "precio_texto": null,
@@ -915,15 +915,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Latte Tiramisú",
-    "en": null
+    "en": "Tiramisu Latte"
    },
    "descripcion": {
     "es": "Leche, café, espuma de mascarpone, cacao y galleta savoiardi",
-    "en": null
+    "en": "Milk, coffee, mascarpone foam, cocoa and savoiardi biscuit"
    },
    "precio": 6.0,
    "precio_texto": null,
@@ -940,15 +940,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Latte Cinnamon Roll",
-    "en": null
+    "en": "Cinnamon Roll Latte"
    },
    "descripcion": {
     "es": "Espresso infusionado con canela, leche y espuma cinnamon roll",
-    "en": null
+    "en": "Cinnamon-infused espresso, milk and cinnamon roll foam"
    },
    "precio": 5.5,
    "precio_texto": null,
@@ -965,15 +965,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Latte Biscoff Lotus",
-    "en": null
+    "en": "Biscoff Lotus Latte"
    },
    "descripcion": {
     "es": "Leche Lotus, doble espresso y espuma Lotus",
-    "en": null
+    "en": "Lotus milk, double espresso and Lotus foam"
    },
    "precio": 6.0,
    "precio_texto": null,
@@ -990,15 +990,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Latte Arándanos",
-    "en": null
+    "en": "Blueberry Latte"
    },
    "descripcion": {
     "es": "Leche, espresso y foam de arándanos",
-    "en": null
+    "en": "Milk, espresso and blueberry foam"
    },
    "precio": 7.0,
    "precio_texto": null,
@@ -1015,15 +1015,15 @@
    "subcategoria_id": "cafes-frios",
    "subcategoria": {
     "es": "Cafés fríos",
-    "en": null
+    "en": "Iced coffees"
    },
    "nombre": {
     "es": "Latte Bounty",
-    "en": null
+    "en": "Bounty Latte"
    },
    "descripcion": {
     "es": "Leche de coco, chocolate, espresso y espuma de coco",
-    "en": null
+    "en": "Coconut milk, chocolate, espresso and coconut foam"
    },
    "precio": 7.5,
    "precio_texto": null,
@@ -1041,11 +1041,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Espresso",
-    "en": null
+    "en": "Espresso"
    },
    "descripcion": null,
    "precio": 2.1,
@@ -1063,11 +1063,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Americano",
-    "en": null
+    "en": "Americano"
    },
    "descripcion": null,
    "precio": 2.2,
@@ -1085,11 +1085,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Café con Leche",
-    "en": null
+    "en": "Café con Leche (coffee with milk)"
    },
    "descripcion": null,
    "precio": 2.5,
@@ -1107,11 +1107,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Cappuccino",
-    "en": null
+    "en": "Cappuccino"
    },
    "descripcion": null,
    "precio": 2.6,
@@ -1129,11 +1129,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Latte",
-    "en": null
+    "en": "Latte"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -1151,11 +1151,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Café Bombón",
-    "en": null
+    "en": "Café Bombón (espresso with condensed milk)"
    },
    "descripcion": null,
    "precio": 2.7,
@@ -1173,11 +1173,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Flat White",
-    "en": null
+    "en": "Flat White"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -1195,11 +1195,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Café Cortado",
-    "en": null
+    "en": "Cortado"
    },
    "descripcion": null,
    "precio": 2.3,
@@ -1217,11 +1217,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Café Manchado",
-    "en": null
+    "en": "Café Manchado"
    },
    "descripcion": null,
    "precio": 2.3,
@@ -1239,11 +1239,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Macchiato",
-    "en": null
+    "en": "Macchiato"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -1261,11 +1261,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Chai Latte",
-    "en": null
+    "en": "Chai Latte"
    },
    "descripcion": null,
    "precio": 4.0,
@@ -1283,11 +1283,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Latte Caramelo",
-    "en": null
+    "en": "Caramel Latte"
    },
    "descripcion": null,
    "precio": 4.0,
@@ -1305,11 +1305,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Latte Pumpkin Spice",
-    "en": null
+    "en": "Pumpkin Spice Latte"
    },
    "descripcion": null,
    "precio": 4.5,
@@ -1327,11 +1327,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Chocolate Caliente",
-    "en": null
+    "en": "Hot Chocolate"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -1349,11 +1349,11 @@
    "subcategoria_id": "bebidas-calientes",
    "subcategoria": {
     "es": "Bebidas calientes",
-    "en": null
+    "en": "Hot drinks"
    },
    "nombre": {
     "es": "Churros Chocolate",
-    "en": null
+    "en": "Churros Chocolate"
    },
    "descripcion": null,
    "precio": 3.5,
@@ -1371,11 +1371,11 @@
    "subcategoria_id": "te",
    "subcategoria": {
     "es": "Té",
-    "en": null
+    "en": "Tea"
    },
    "nombre": {
     "es": "Rooibos",
-    "en": null
+    "en": "Rooibos"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -1393,11 +1393,11 @@
    "subcategoria_id": "te",
    "subcategoria": {
     "es": "Té",
-    "en": null
+    "en": "Tea"
    },
    "nombre": {
     "es": "Té Verde",
-    "en": null
+    "en": "Green Tea"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -1415,11 +1415,11 @@
    "subcategoria_id": "te",
    "subcategoria": {
     "es": "Té",
-    "en": null
+    "en": "Tea"
    },
    "nombre": {
     "es": "Té Rojo",
-    "en": null
+    "en": "Red Tea"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -1437,11 +1437,11 @@
    "subcategoria_id": "te",
    "subcategoria": {
     "es": "Té",
-    "en": null
+    "en": "Tea"
    },
    "nombre": {
     "es": "Té Negro",
-    "en": null
+    "en": "Black Tea"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -1459,11 +1459,11 @@
    "subcategoria_id": "te",
    "subcategoria": {
     "es": "Té",
-    "en": null
+    "en": "Tea"
    },
    "nombre": {
     "es": "Té de Manzanilla",
-    "en": null
+    "en": "Chamomile Tea"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -1481,11 +1481,11 @@
    "subcategoria_id": "te",
    "subcategoria": {
     "es": "Té",
-    "en": null
+    "en": "Tea"
    },
    "nombre": {
     "es": "Té de Poleo y Menta",
-    "en": null
+    "en": "Pennyroyal & Mint Tea"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -1503,11 +1503,11 @@
    "subcategoria_id": "te",
    "subcategoria": {
     "es": "Té",
-    "en": null
+    "en": "Tea"
    },
    "nombre": {
     "es": "Té Marroquí",
-    "en": null
+    "en": "Moroccan Tea"
    },
    "descripcion": null,
    "precio": 4.5,
@@ -1525,11 +1525,11 @@
    "subcategoria_id": "te",
    "subcategoria": {
     "es": "Té",
-    "en": null
+    "en": "Tea"
    },
    "nombre": {
     "es": "Té Karak",
-    "en": null
+    "en": "Karak Tea"
    },
    "descripcion": null,
    "precio": 4.5,
@@ -1547,15 +1547,15 @@
    "subcategoria_id": "desayunos",
    "subcategoria": {
     "es": "Tostadas, bowls y pancakes",
-    "en": null
+    "en": "Toasts, bowls & pancakes"
    },
    "nombre": {
     "es": "Bowl de Açaí",
-    "en": null
+    "en": "Açaí Bowl"
    },
    "descripcion": {
     "es": "Açaí, granola, arándanos, plátano, frambuesas, mantequilla de almendras y coco",
-    "en": null
+    "en": "Açaí, granola, blueberries, banana, raspberries, almond butter and coconut"
    },
    "precio": 14.5,
    "precio_texto": null,
@@ -1572,15 +1572,15 @@
    "subcategoria_id": "desayunos",
    "subcategoria": {
     "es": "Tostadas, bowls y pancakes",
-    "en": null
+    "en": "Toasts, bowls & pancakes"
    },
    "nombre": {
     "es": "Tostada de Aguacate con Bruschetta",
-    "en": null
+    "en": "Avocado Bruschetta Toast"
    },
    "descripcion": {
     "es": "Tostada de masa madre, aguacate y tomate estilo bruschetta",
-    "en": null
+    "en": "Sourdough toast, avocado and bruschetta-style tomato"
    },
    "precio": 7.0,
    "precio_texto": null,
@@ -1591,14 +1591,14 @@
     {
      "nombre": {
       "es": "Huevos",
-      "en": null
+      "en": "Eggs"
      },
      "precio": 1.0
     },
     {
      "nombre": {
       "es": "Salmón",
-      "en": null
+      "en": "Salmon"
      },
      "precio": 1.2
     }
@@ -1612,15 +1612,15 @@
    "subcategoria_id": "desayunos",
    "subcategoria": {
     "es": "Tostadas, bowls y pancakes",
-    "en": null
+    "en": "Toasts, bowls & pancakes"
    },
    "nombre": {
     "es": "Tostada 11N",
-    "en": null
+    "en": "11N Toast"
    },
    "descripcion": {
     "es": "Tostada de masa madre con calabaza, aguacate, salmón ahumado, rúcula y aderezo balsámico de mango",
-    "en": null
+    "en": "Sourdough toast with pumpkin, avocado, smoked salmon, rocket and mango balsamic dressing"
    },
    "precio": 9.0,
    "precio_texto": null,
@@ -1637,15 +1637,15 @@
    "subcategoria_id": "desayunos",
    "subcategoria": {
     "es": "Tostadas, bowls y pancakes",
-    "en": null
+    "en": "Toasts, bowls & pancakes"
    },
    "nombre": {
     "es": "Tostada de Pesto",
-    "en": null
+    "en": "Pesto Toast"
    },
    "descripcion": {
     "es": "Tostada, mozzarella, pesto, tomate y rúcula",
-    "en": null
+    "en": "Toast, mozzarella, pesto, tomato and rocket"
    },
    "precio": 7.5,
    "precio_texto": null,
@@ -1662,15 +1662,15 @@
    "subcategoria_id": "desayunos",
    "subcategoria": {
     "es": "Tostadas, bowls y pancakes",
-    "en": null
+    "en": "Toasts, bowls & pancakes"
    },
    "nombre": {
     "es": "Pancakes Americanos",
-    "en": null
+    "en": "American Pancakes"
    },
    "descripcion": {
     "es": "Con sirope de arce, mantequilla y arándanos",
-    "en": null
+    "en": "With maple syrup, butter and blueberries"
    },
    "precio": 6.0,
    "precio_texto": null,
@@ -1687,15 +1687,15 @@
    "subcategoria_id": "desayunos",
    "subcategoria": {
     "es": "Tostadas, bowls y pancakes",
-    "en": null
+    "en": "Toasts, bowls & pancakes"
    },
    "nombre": {
     "es": "French Toast Brioche de Canela",
-    "en": null
+    "en": "Cinnamon Brioche French Toast"
    },
    "descripcion": {
     "es": "Tostada francesa, miel y frutas",
-    "en": null
+    "en": "French toast, honey and fruit"
    },
    "precio": 6.5,
    "precio_texto": null,
@@ -1712,15 +1712,15 @@
    "subcategoria_id": "desayunos-del-mundo",
    "subcategoria": {
     "es": "Desayunos del mundo",
-    "en": null
+    "en": "Breakfasts of the world"
    },
    "nombre": {
     "es": "Istanbul",
-    "en": null
+    "en": "Istanbul"
    },
    "descripcion": {
     "es": "Huevos shakshuka, salchichas al grill, pan y té turco",
-    "en": null
+    "en": "Shakshuka eggs, grilled sausages, bread and Turkish tea"
    },
    "precio": 12.0,
    "precio_texto": null,
@@ -1737,15 +1737,15 @@
    "subcategoria_id": "desayunos-del-mundo",
    "subcategoria": {
     "es": "Desayunos del mundo",
-    "en": null
+    "en": "Breakfasts of the world"
    },
    "nombre": {
     "es": "EUA",
-    "en": null
+    "en": "USA"
    },
    "descripcion": {
     "es": "Pancakes americanos, huevos revueltos y beicon de pavo",
-    "en": null
+    "en": "American pancakes, scrambled eggs and turkey bacon"
    },
    "precio": 10.5,
    "precio_texto": null,
@@ -1762,17 +1762,17 @@
    "subcategoria_id": "churros",
    "subcategoria": {
     "es": "Churros",
-    "en": null
+    "en": "Churros"
    },
    "nombre": {
     "es": "Mini Churros Individuales",
-    "en": null
+    "en": "Mini Churros"
    },
    "descripcion": null,
    "precio": 0.4,
    "precio_texto": {
     "es": "0,40 € / ud. (mín. 6)",
-    "en": null
+    "en": "€0.40 each (min. 6)"
    },
    "etiquetas": [
     "dulce"
@@ -1787,15 +1787,15 @@
    "subcategoria_id": "huevos",
    "subcategoria": {
     "es": "Huevos",
-    "en": null
+    "en": "Eggs"
    },
    "nombre": {
     "es": "Fritos",
-    "en": null
+    "en": "Fried Eggs"
    },
    "descripcion": {
     "es": "Huevos fritos, ensalada y pan",
-    "en": null
+    "en": "Fried eggs, salad and bread"
    },
    "precio": 6.0,
    "precio_texto": null,
@@ -1812,15 +1812,15 @@
    "subcategoria_id": "huevos",
    "subcategoria": {
     "es": "Huevos",
-    "en": null
+    "en": "Eggs"
    },
    "nombre": {
     "es": "Fritos al Ajillo",
-    "en": null
+    "en": "Garlic Fried Eggs"
    },
    "descripcion": {
     "es": "Huevos fritos con aceite de ajo, ensalada y pan",
-    "en": null
+    "en": "Fried eggs with garlic oil, salad and bread"
    },
    "precio": 6.5,
    "precio_texto": null,
@@ -1837,15 +1837,15 @@
    "subcategoria_id": "huevos",
    "subcategoria": {
     "es": "Huevos",
-    "en": null
+    "en": "Eggs"
    },
    "nombre": {
     "es": "Huevos Revueltos",
-    "en": null
+    "en": "Scrambled Eggs"
    },
    "descripcion": {
     "es": "Huevos revueltos cremosos, ensalada y patatas waffle",
-    "en": null
+    "en": "Creamy scrambled eggs, salad and waffle fries"
    },
    "precio": 6.5,
    "precio_texto": null,
@@ -1862,15 +1862,15 @@
    "subcategoria_id": "huevos",
    "subcategoria": {
     "es": "Huevos",
-    "en": null
+    "en": "Eggs"
    },
    "nombre": {
     "es": "Huevos Revueltos 11N",
-    "en": null
+    "en": "11N Scrambled Eggs"
    },
    "descripcion": {
     "es": "Huevos revueltos cremosos con champiñones salteados y parmesano, ensalada y patatas waffle",
-    "en": null
+    "en": "Creamy scrambled eggs with sautéed mushrooms and parmesan, salad and waffle fries"
    },
    "precio": 8.0,
    "precio_texto": null,
@@ -1887,15 +1887,15 @@
    "subcategoria_id": "huevos",
    "subcategoria": {
     "es": "Huevos",
-    "en": null
+    "en": "Eggs"
    },
    "nombre": {
     "es": "Omelette",
-    "en": null
+    "en": "Omelette"
    },
    "descripcion": {
     "es": "Omelette clásica, tostada brioche y ensalada",
-    "en": null
+    "en": "Classic omelette, brioche toast and salad"
    },
    "precio": 6.0,
    "precio_texto": null,
@@ -1912,11 +1912,11 @@
    "subcategoria_id": "pitufos",
    "subcategoria": {
     "es": "Pitufos",
-    "en": null
+    "en": "Pitufos (Málaga bread rolls)"
    },
    "nombre": {
     "es": "Tomate",
-    "en": null
+    "en": "Tomato"
    },
    "descripcion": null,
    "precio": 3.5,
@@ -1934,11 +1934,11 @@
    "subcategoria_id": "pitufos",
    "subcategoria": {
     "es": "Pitufos",
-    "en": null
+    "en": "Pitufos (Málaga bread rolls)"
    },
    "nombre": {
     "es": "Tomate, Atún, Lechuga & Mayonesa",
-    "en": null
+    "en": "Tomato, Tuna, Lettuce & Mayo"
    },
    "descripcion": null,
    "precio": 5.5,
@@ -1956,11 +1956,11 @@
    "subcategoria_id": "pitufos",
    "subcategoria": {
     "es": "Pitufos",
-    "en": null
+    "en": "Pitufos (Málaga bread rolls)"
    },
    "nombre": {
     "es": "Queso",
-    "en": null
+    "en": "Cheese"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -1978,11 +1978,11 @@
    "subcategoria_id": "pitufos",
    "subcategoria": {
     "es": "Pitufos",
-    "en": null
+    "en": "Pitufos (Málaga bread rolls)"
    },
    "nombre": {
     "es": "Tortilla Francesa",
-    "en": null
+    "en": "Plain Omelette"
    },
    "descripcion": null,
    "precio": 4.0,
@@ -2000,11 +2000,11 @@
    "subcategoria_id": "pitufos",
    "subcategoria": {
     "es": "Pitufos",
-    "en": null
+    "en": "Pitufos (Málaga bread rolls)"
    },
    "nombre": {
     "es": "Mixto",
-    "en": null
+    "en": "Mixto"
    },
    "descripcion": null,
    "precio": 3.5,
@@ -2022,15 +2022,15 @@
    "subcategoria_id": "pancakes-marroquies",
    "subcategoria": {
     "es": "Pancakes marroquíes crujientes",
-    "en": null
+    "en": "Crispy Moroccan pancakes"
    },
    "nombre": {
     "es": "Pollo",
-    "en": null
+    "en": "Chicken"
    },
    "descripcion": {
     "es": "Con pimientos, cebolla y zanahoria, ensalada y patatas fritas",
-    "en": null
+    "en": "With peppers, onion and carrot, salad and fries"
    },
    "precio": 9.5,
    "precio_texto": null,
@@ -2047,15 +2047,15 @@
    "subcategoria_id": "pancakes-marroquies",
    "subcategoria": {
     "es": "Pancakes marroquíes crujientes",
-    "en": null
+    "en": "Crispy Moroccan pancakes"
    },
    "nombre": {
     "es": "Mixto",
-    "en": null
+    "en": "Mixto"
    },
    "descripcion": {
     "es": "Con queso y tocino de pavo",
-    "en": null
+    "en": "With cheese and turkey bacon"
    },
    "precio": 4.5,
    "precio_texto": null,
@@ -2072,15 +2072,15 @@
    "subcategoria_id": "pancakes-marroquies",
    "subcategoria": {
     "es": "Pancakes marroquíes crujientes",
-    "en": null
+    "en": "Crispy Moroccan pancakes"
    },
    "nombre": {
     "es": "Carne Picada",
-    "en": null
+    "en": "Minced Meat"
    },
    "descripcion": {
     "es": "Con pimientos, cebolla y zanahoria, ensalada y patatas fritas",
-    "en": null
+    "en": "With peppers, onion and carrot, salad and fries"
    },
    "precio": 10.0,
    "precio_texto": null,
@@ -2097,11 +2097,11 @@
    "subcategoria_id": "pancakes-marroquies",
    "subcategoria": {
     "es": "Pancakes marroquíes crujientes",
-    "en": null
+    "en": "Crispy Moroccan pancakes"
    },
    "nombre": {
     "es": "Miel y Almendras Laminadas",
-    "en": null
+    "en": "Honey & Flaked Almonds"
    },
    "descripcion": null,
    "precio": 4.5,
@@ -2119,15 +2119,15 @@
    "subcategoria_id": "pancakes-marroquies",
    "subcategoria": {
     "es": "Pancakes marroquíes crujientes",
-    "en": null
+    "en": "Crispy Moroccan pancakes"
    },
    "nombre": {
     "es": "Veggie",
-    "en": null
+    "en": "Veggie"
    },
    "descripcion": {
     "es": "Con pimientos, cebolla y zanahoria, ensalada y patatas fritas",
-    "en": null
+    "en": "With peppers, onion and carrot, salad and fries"
    },
    "precio": 7.5,
    "precio_texto": null,
@@ -2144,15 +2144,15 @@
    "subcategoria_id": "pancakes-marroquies",
    "subcategoria": {
     "es": "Pancakes marroquíes crujientes",
-    "en": null
+    "en": "Crispy Moroccan pancakes"
    },
    "nombre": {
     "es": "Sabor Pastilla de Pollo",
-    "en": null
+    "en": "Chicken Pastilla Style"
    },
    "descripcion": {
     "es": "Relleno dulce y salado, ensalada y patatas fritas",
-    "en": null
+    "en": "Sweet and savoury filling, salad and fries"
    },
    "precio": 12.0,
    "precio_texto": null,
@@ -2169,11 +2169,11 @@
    "subcategoria_id": "croissants",
    "subcategoria": {
     "es": "Croissants",
-    "en": null
+    "en": "Croissants"
    },
    "nombre": {
     "es": "Chocolate",
-    "en": null
+    "en": "Chocolate"
    },
    "descripcion": null,
    "precio": 3.5,
@@ -2191,11 +2191,11 @@
    "subcategoria_id": "croissants",
    "subcategoria": {
     "es": "Croissants",
-    "en": null
+    "en": "Croissants"
    },
    "nombre": {
     "es": "Mixto",
-    "en": null
+    "en": "Mixto"
    },
    "descripcion": null,
    "precio": 4.0,
@@ -2213,11 +2213,11 @@
    "subcategoria_id": "croissants",
    "subcategoria": {
     "es": "Croissants",
-    "en": null
+    "en": "Croissants"
    },
    "nombre": {
     "es": "Omelette",
-    "en": null
+    "en": "Omelette"
    },
    "descripcion": null,
    "precio": 5.0,
@@ -2235,11 +2235,11 @@
    "subcategoria_id": "croissants",
    "subcategoria": {
     "es": "Croissants",
-    "en": null
+    "en": "Croissants"
    },
    "nombre": {
     "es": "Aguacate y Salmón",
-    "en": null
+    "en": "Avocado & Salmon"
    },
    "descripcion": null,
    "precio": 5.5,
@@ -2257,11 +2257,11 @@
    "subcategoria_id": "croissants",
    "subcategoria": {
     "es": "Croissants",
-    "en": null
+    "en": "Croissants"
    },
    "nombre": {
     "es": "Mermelada y Mantequilla",
-    "en": null
+    "en": "Jam & Butter"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -2279,15 +2279,15 @@
    "subcategoria_id": "crepes-salados",
    "subcategoria": {
     "es": "Crêpes salados",
-    "en": null
+    "en": "Savoury crêpes"
    },
    "nombre": {
     "es": "Crêpes 11N",
-    "en": null
+    "en": "11N Crêpe"
    },
    "descripcion": {
     "es": "Pavo, champiñones y mozzarella",
-    "en": null
+    "en": "Turkey, mushrooms and mozzarella"
    },
    "precio": 7.5,
    "precio_texto": null,
@@ -2304,11 +2304,11 @@
    "subcategoria_id": "crepes-salados",
    "subcategoria": {
     "es": "Crêpes salados",
-    "en": null
+    "en": "Savoury crêpes"
    },
    "nombre": {
     "es": "Mixto",
-    "en": null
+    "en": "Mixto"
    },
    "descripcion": null,
    "precio": 4.5,
@@ -2326,11 +2326,11 @@
    "subcategoria_id": "crepes-salados",
    "subcategoria": {
     "es": "Crêpes salados",
-    "en": null
+    "en": "Savoury crêpes"
    },
    "nombre": {
     "es": "Salmón Ahumado, Espinacas & Mozzarella",
-    "en": null
+    "en": "Smoked Salmon, Spinach & Mozzarella"
    },
    "descripcion": null,
    "precio": 7.5,
@@ -2348,11 +2348,11 @@
    "subcategoria_id": "crepes-salados",
    "subcategoria": {
     "es": "Crêpes salados",
-    "en": null
+    "en": "Savoury crêpes"
    },
    "nombre": {
     "es": "Atún, Cebolla Caramelizada, Tomate & Mozzarella",
-    "en": null
+    "en": "Tuna, Caramelised Onion, Tomato & Mozzarella"
    },
    "descripcion": null,
    "precio": 7.0,
@@ -2370,11 +2370,11 @@
    "subcategoria_id": "crepes-salados",
    "subcategoria": {
     "es": "Crêpes salados",
-    "en": null
+    "en": "Savoury crêpes"
    },
    "nombre": {
     "es": "Mozzarella",
-    "en": null
+    "en": "Mozzarella"
    },
    "descripcion": null,
    "precio": 4.0,
@@ -2392,11 +2392,11 @@
    "subcategoria_id": "crepes-dulces",
    "subcategoria": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "nombre": {
     "es": "Nutella",
-    "en": null
+    "en": "Nutella"
    },
    "descripcion": null,
    "precio": 4.5,
@@ -2414,11 +2414,11 @@
    "subcategoria_id": "crepes-dulces",
    "subcategoria": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "nombre": {
     "es": "Nutella & Fresas",
-    "en": null
+    "en": "Nutella & Strawberries"
    },
    "descripcion": null,
    "precio": 5.0,
@@ -2436,11 +2436,11 @@
    "subcategoria_id": "crepes-dulces",
    "subcategoria": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "nombre": {
     "es": "Nutella & Banana",
-    "en": null
+    "en": "Nutella & Banana"
    },
    "descripcion": null,
    "precio": 4.5,
@@ -2458,11 +2458,11 @@
    "subcategoria_id": "crepes-dulces",
    "subcategoria": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "nombre": {
     "es": "Dulce de Leche",
-    "en": null
+    "en": "Dulce de Leche"
    },
    "descripcion": null,
    "precio": 4.0,
@@ -2480,11 +2480,11 @@
    "subcategoria_id": "crepes-dulces",
    "subcategoria": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "nombre": {
     "es": "Chocolate Blanco",
-    "en": null
+    "en": "White Chocolate"
    },
    "descripcion": null,
    "precio": 4.5,
@@ -2502,11 +2502,11 @@
    "subcategoria_id": "crepes-dulces",
    "subcategoria": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "nombre": {
     "es": "Oreo",
-    "en": null
+    "en": "Oreo"
    },
    "descripcion": null,
    "precio": 6.0,
@@ -2524,11 +2524,11 @@
    "subcategoria_id": "crepes-dulces",
    "subcategoria": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "nombre": {
     "es": "Biscoff Lotus",
-    "en": null
+    "en": "Biscoff Lotus"
    },
    "descripcion": null,
    "precio": 6.0,
@@ -2546,11 +2546,11 @@
    "subcategoria_id": "crepes-dulces",
    "subcategoria": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "nombre": {
     "es": "Chocolate Dubai",
-    "en": null
+    "en": "Dubai Chocolate"
    },
    "descripcion": null,
    "precio": 6.0,
@@ -2568,11 +2568,11 @@
    "subcategoria_id": "crepes-dulces",
    "subcategoria": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "nombre": {
     "es": "Kinder",
-    "en": null
+    "en": "Kinder"
    },
    "descripcion": null,
    "precio": 6.0,
@@ -2590,11 +2590,11 @@
    "subcategoria_id": "crepes-dulces",
    "subcategoria": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "nombre": {
     "es": "Filipinos",
-    "en": null
+    "en": "Filipinos"
    },
    "descripcion": null,
    "precio": 6.0,
@@ -2612,11 +2612,11 @@
    "subcategoria_id": "crepes-dulces",
    "subcategoria": {
     "es": "Crêpes dulces",
-    "en": null
+    "en": "Sweet crêpes"
    },
    "nombre": {
     "es": "Kit Kat",
-    "en": null
+    "en": "Kit Kat"
    },
    "descripcion": null,
    "precio": 6.0,
@@ -2634,11 +2634,11 @@
    "subcategoria_id": "waffles",
    "subcategoria": {
     "es": "Waffles",
-    "en": null
+    "en": "Waffles"
    },
    "nombre": {
     "es": "Waffle (unidad)",
-    "en": null
+    "en": "Waffle (each)"
    },
    "descripcion": null,
    "precio": 3.5,
@@ -2650,56 +2650,56 @@
     {
      "nombre": {
       "es": "Nutella",
-      "en": null
+      "en": "Nutella"
      },
      "precio": 0.5
     },
     {
      "nombre": {
       "es": "Nata montada",
-      "en": null
+      "en": "Whipped cream"
      },
      "precio": 0.5
     },
     {
      "nombre": {
       "es": "Frutos rojos",
-      "en": null
+      "en": "Red berries"
      },
      "precio": 2.0
     },
     {
      "nombre": {
       "es": "Pistacho",
-      "en": null
+      "en": "Pistachio"
      },
      "precio": 1.5
     },
     {
      "nombre": {
       "es": "Banana",
-      "en": null
+      "en": "Banana"
      },
      "precio": 1.0
     },
     {
      "nombre": {
       "es": "Dulce de leche",
-      "en": null
+      "en": "Dulce de leche"
      },
      "precio": 0.5
     },
     {
      "nombre": {
       "es": "Chocolate blanco",
-      "en": null
+      "en": "White chocolate"
      },
      "precio": 0.5
     },
     {
      "nombre": {
       "es": "Lotus",
-      "en": null
+      "en": "Lotus"
      },
      "precio": 1.0
     }
@@ -2713,11 +2713,11 @@
    "subcategoria_id": "limonadas",
    "subcategoria": {
     "es": "Limonadas caseras",
-    "en": null
+    "en": "Homemade lemonades"
    },
    "nombre": {
     "es": "Limonada de Limón y Menta Estilo Alec",
-    "en": null
+    "en": "Lemon & Mint Lemonade «Estilo Alec»"
    },
    "descripcion": null,
    "precio": 5.0,
@@ -2733,11 +2733,11 @@
    "subcategoria_id": "limonadas",
    "subcategoria": {
     "es": "Limonadas caseras",
-    "en": null
+    "en": "Homemade lemonades"
    },
    "nombre": {
     "es": "Limonada de Limón y Menta Piña Colada",
-    "en": null
+    "en": "Piña Colada Lemon & Mint Lemonade"
    },
    "descripcion": null,
    "precio": 5.5,
@@ -2753,11 +2753,11 @@
    "subcategoria_id": "limonadas",
    "subcategoria": {
     "es": "Limonadas caseras",
-    "en": null
+    "en": "Homemade lemonades"
    },
    "nombre": {
     "es": "Limonada de Limón, Menta & Maracuyá",
-    "en": null
+    "en": "Lemon, Mint & Passion Fruit Lemonade"
    },
    "descripcion": null,
    "precio": 6.0,
@@ -2773,11 +2773,11 @@
    "subcategoria_id": "limonadas",
    "subcategoria": {
     "es": "Limonadas caseras",
-    "en": null
+    "en": "Homemade lemonades"
    },
    "nombre": {
     "es": "Limonada de Melocotón",
-    "en": null
+    "en": "Peach Lemonade"
    },
    "descripcion": null,
    "precio": 6.0,
@@ -2793,11 +2793,11 @@
    "subcategoria_id": "limonadas",
    "subcategoria": {
     "es": "Limonadas caseras",
-    "en": null
+    "en": "Homemade lemonades"
    },
    "nombre": {
     "es": "Limonada de Lichi",
-    "en": null
+    "en": "Lychee Lemonade"
    },
    "descripcion": null,
    "precio": 7.0,
@@ -2813,11 +2813,11 @@
    "subcategoria_id": "limonadas",
    "subcategoria": {
     "es": "Limonadas caseras",
-    "en": null
+    "en": "Homemade lemonades"
    },
    "nombre": {
     "es": "Limonada de Granada",
-    "en": null
+    "en": "Pomegranate Lemonade"
    },
    "descripcion": null,
    "precio": 7.0,
@@ -2833,11 +2833,11 @@
    "subcategoria_id": "limonadas",
    "subcategoria": {
     "es": "Limonadas caseras",
-    "en": null
+    "en": "Homemade lemonades"
    },
    "nombre": {
     "es": "Limonada de Sandía",
-    "en": null
+    "en": "Watermelon Lemonade"
    },
    "descripcion": null,
    "precio": 6.5,
@@ -2853,15 +2853,15 @@
    "subcategoria_id": "smoothies-zumos",
    "subcategoria": {
     "es": "Smoothies y zumos",
-    "en": null
+    "en": "Smoothies & juices"
    },
    "nombre": {
     "es": "Summer",
-    "en": null
+    "en": "Summer"
    },
    "descripcion": {
     "es": "Melocotón, leche de coco y mango",
-    "en": null
+    "en": "Peach, coconut milk and mango"
    },
    "precio": 7.0,
    "precio_texto": null,
@@ -2878,15 +2878,15 @@
    "subcategoria_id": "smoothies-zumos",
    "subcategoria": {
     "es": "Smoothies y zumos",
-    "en": null
+    "en": "Smoothies & juices"
    },
    "nombre": {
     "es": "Dulce",
-    "en": null
+    "en": "Dulce"
    },
    "descripcion": {
     "es": "Naranja, fresa y plátano",
-    "en": null
+    "en": "Orange, strawberry and banana"
    },
    "precio": 6.0,
    "precio_texto": null,
@@ -2901,15 +2901,15 @@
    "subcategoria_id": "smoothies-zumos",
    "subcategoria": {
     "es": "Smoothies y zumos",
-    "en": null
+    "en": "Smoothies & juices"
    },
    "nombre": {
     "es": "Tropical",
-    "en": null
+    "en": "Tropical"
    },
    "descripcion": {
     "es": "Piña, mango y naranja",
-    "en": null
+    "en": "Pineapple, mango and orange"
    },
    "precio": 7.0,
    "precio_texto": null,
@@ -2924,15 +2924,15 @@
    "subcategoria_id": "smoothies-zumos",
    "subcategoria": {
     "es": "Smoothies y zumos",
-    "en": null
+    "en": "Smoothies & juices"
    },
    "nombre": {
     "es": "Berry Blush",
-    "en": null
+    "en": "Berry Blush"
    },
    "descripcion": {
     "es": "Naranja y frutos rojos",
-    "en": null
+    "en": "Orange and red berries"
    },
    "precio": 7.0,
    "precio_texto": null,
@@ -2947,15 +2947,15 @@
    "subcategoria_id": "smoothies-zumos",
    "subcategoria": {
     "es": "Smoothies y zumos",
-    "en": null
+    "en": "Smoothies & juices"
    },
    "nombre": {
     "es": "11N Smoothie",
-    "en": null
+    "en": "11N Smoothie"
    },
    "descripcion": {
     "es": "Fresa, plátano, leche de coco y vainilla",
-    "en": null
+    "en": "Strawberry, banana, coconut milk and vanilla"
    },
    "precio": 7.5,
    "precio_texto": null,
@@ -2972,11 +2972,11 @@
    "subcategoria_id": "smoothies-zumos",
    "subcategoria": {
     "es": "Smoothies y zumos",
-    "en": null
+    "en": "Smoothies & juices"
    },
    "nombre": {
     "es": "Zumo de Naranja Natural",
-    "en": null
+    "en": "Fresh Orange Juice"
    },
    "descripcion": null,
    "precio": 3.5,
@@ -2992,11 +2992,11 @@
    "subcategoria_id": "batidos",
    "subcategoria": {
     "es": "Batidos",
-    "en": null
+    "en": "Milkshakes"
    },
    "nombre": {
     "es": "Batido de Fresa",
-    "en": null
+    "en": "Strawberry Milkshake"
    },
    "descripcion": null,
    "precio": 2.0,
@@ -3012,11 +3012,11 @@
    "subcategoria_id": "batidos",
    "subcategoria": {
     "es": "Batidos",
-    "en": null
+    "en": "Milkshakes"
    },
    "nombre": {
     "es": "Batido de Chocolate",
-    "en": null
+    "en": "Chocolate Milkshake"
    },
    "descripcion": null,
    "precio": 2.0,
@@ -3032,11 +3032,11 @@
    "subcategoria_id": "batidos",
    "subcategoria": {
     "es": "Batidos",
-    "en": null
+    "en": "Milkshakes"
    },
    "nombre": {
     "es": "Batido de Vainilla",
-    "en": null
+    "en": "Vanilla Milkshake"
    },
    "descripcion": null,
    "precio": 2.0,
@@ -3052,11 +3052,11 @@
    "subcategoria_id": "zumos-botella",
    "subcategoria": {
     "es": "Zumos de botella",
-    "en": null
+    "en": "Bottled juices"
    },
    "nombre": {
     "es": "Zumo de Melocotón",
-    "en": null
+    "en": "Peach Juice"
    },
    "descripcion": null,
    "precio": 2.0,
@@ -3072,11 +3072,11 @@
    "subcategoria_id": "zumos-botella",
    "subcategoria": {
     "es": "Zumos de botella",
-    "en": null
+    "en": "Bottled juices"
    },
    "nombre": {
     "es": "Zumo de Naranja",
-    "en": null
+    "en": "Orange Juice"
    },
    "descripcion": null,
    "precio": 2.0,
@@ -3092,11 +3092,11 @@
    "subcategoria_id": "zumos-botella",
    "subcategoria": {
     "es": "Zumos de botella",
-    "en": null
+    "en": "Bottled juices"
    },
    "nombre": {
     "es": "Zumo de Piña",
-    "en": null
+    "en": "Pineapple Juice"
    },
    "descripcion": null,
    "precio": 2.0,
@@ -3112,17 +3112,17 @@
    "subcategoria_id": "refrescos",
    "subcategoria": {
     "es": "Agua y refrescos",
-    "en": null
+    "en": "Water & soft drinks"
    },
    "nombre": {
     "es": "Agua",
-    "en": null
+    "en": "Water"
    },
    "descripcion": null,
    "precio": 2.0,
    "precio_texto": {
     "es": "Pequeña 2,00 € · Mediana 2,50 € · Grande 3,50 €",
-    "en": null
+    "en": "Small €2.00 · Medium €2.50 · Large €3.50"
    },
    "etiquetas": [],
    "extras": [],
@@ -3135,11 +3135,11 @@
    "subcategoria_id": "refrescos",
    "subcategoria": {
     "es": "Agua y refrescos",
-    "en": null
+    "en": "Water & soft drinks"
    },
    "nombre": {
     "es": "Agua con Gas",
-    "en": null
+    "en": "Sparkling Water"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -3155,11 +3155,11 @@
    "subcategoria_id": "refrescos",
    "subcategoria": {
     "es": "Agua y refrescos",
-    "en": null
+    "en": "Water & soft drinks"
    },
    "nombre": {
     "es": "Coca-Cola (normal o Zero)",
-    "en": null
+    "en": "Coca-Cola (regular or Zero)"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -3175,11 +3175,11 @@
    "subcategoria_id": "refrescos",
    "subcategoria": {
     "es": "Agua y refrescos",
-    "en": null
+    "en": "Water & soft drinks"
    },
    "nombre": {
     "es": "Fanta Naranja o Limón",
-    "en": null
+    "en": "Fanta Orange or Lemon"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -3195,11 +3195,11 @@
    "subcategoria_id": "refrescos",
    "subcategoria": {
     "es": "Agua y refrescos",
-    "en": null
+    "en": "Water & soft drinks"
    },
    "nombre": {
     "es": "Sprite",
-    "en": null
+    "en": "Sprite"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -3215,11 +3215,11 @@
    "subcategoria_id": "refrescos",
    "subcategoria": {
     "es": "Agua y refrescos",
-    "en": null
+    "en": "Water & soft drinks"
    },
    "nombre": {
     "es": "Tónica Schweppes",
-    "en": null
+    "en": "Schweppes Tonic"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -3235,11 +3235,11 @@
    "subcategoria_id": "refrescos",
    "subcategoria": {
     "es": "Agua y refrescos",
-    "en": null
+    "en": "Water & soft drinks"
    },
    "nombre": {
     "es": "Aquarius Naranja o Limón",
-    "en": null
+    "en": "Aquarius Orange or Lemon"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -3255,11 +3255,11 @@
    "subcategoria_id": "refrescos",
    "subcategoria": {
     "es": "Agua y refrescos",
-    "en": null
+    "en": "Water & soft drinks"
    },
    "nombre": {
     "es": "Fuze Tea Maracuyá o Limón",
-    "en": null
+    "en": "Fuze Tea Passion Fruit or Lemon"
    },
    "descripcion": null,
    "precio": 3.0,
@@ -3275,11 +3275,11 @@
    "subcategoria_id": "cero",
    "subcategoria": {
     "es": "Sin alcohol 0,0",
-    "en": null
+    "en": "Alcohol-free 0.0"
    },
    "nombre": {
     "es": "Tinto de Verano Limón 0,0",
-    "en": null
+    "en": "Tinto de Verano Lemon 0.0"
    },
    "descripcion": null,
    "precio": 3.5,
@@ -3295,11 +3295,11 @@
    "subcategoria_id": "cero",
    "subcategoria": {
     "es": "Sin alcohol 0,0",
-    "en": null
+    "en": "Alcohol-free 0.0"
    },
    "nombre": {
     "es": "Corona Cero",
-    "en": null
+    "en": "Corona Cero"
    },
    "descripcion": null,
    "precio": 3.5,
@@ -3315,11 +3315,11 @@
    "subcategoria_id": "cero",
    "subcategoria": {
     "es": "Sin alcohol 0,0",
-    "en": null
+    "en": "Alcohol-free 0.0"
    },
    "nombre": {
     "es": "San Miguel 0,0",
-    "en": null
+    "en": "San Miguel 0.0"
    },
    "descripcion": null,
    "precio": 3.5,
@@ -3335,11 +3335,11 @@
    "subcategoria_id": "cero",
    "subcategoria": {
     "es": "Sin alcohol 0,0",
-    "en": null
+    "en": "Alcohol-free 0.0"
    },
    "nombre": {
     "es": "San Miguel 0,0 Tostada",
-    "en": null
+    "en": "San Miguel 0.0 Tostada"
    },
    "descripcion": null,
    "precio": 3.5,

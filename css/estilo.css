@@ -219,6 +219,7 @@ body.menu-abierto { overflow: hidden; }
 .h-hero__grid { display: grid; gap: var(--s-2xl); align-items: start; }
 .h-hero__texto { display: grid; gap: var(--s-lg); justify-items: start; }
 .h-hero__titulo { font-size: var(--t-hero); line-height: 0.86; }
+html[lang="en"] .h-hero__titulo { font-size: clamp(3.1rem, 0.5rem + 6.6vw, 6.5rem); }
 .h-hero__titulo .linea { display: block; overflow: hidden; padding-top: 0.14em; margin-top: -0.14em; padding-bottom: 0.04em; }
 .h-hero__titulo .linea > span { display: block; white-space: nowrap; }
 .h-hero__titulo .resalta { color: var(--bosque); background: linear-gradient(var(--mango), var(--mango)) no-repeat 0 72% / 100% 0.34em; padding-inline: 0.04em; }

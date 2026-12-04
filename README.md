@@ -3,7 +3,7 @@
 Web de muestra de **11N Brasserie**, cafetería, matcha bar y brunch en Teatinos (Málaga).
 HTML, CSS y JavaScript sin frameworks ni paso de compilación: se sube tal cual a cualquier hosting.
 
-> Estado: páginas en español hechas (inicio, carta con filtros, el espacio, visítanos y legales). Falta la versión en inglés y el SEO. Ver `PENDIENTES.md`.
+> Estado: web completa en español y en inglés (carpeta `en/`), con portada animada y carta con filtros. Falta el SEO (canonical, hreflang, datos estructurados, sitemap) y publicar. Ver `PENDIENTES.md`.
 
 ## Qué hay en cada carpeta
 
@@ -38,6 +38,10 @@ Hace falta este pequeño servidor porque la carta se carga desde `data/carta.jso
 
 Abre `js/main.js`. Arriba del todo están `HORARIO` (tramos de cada día) y `CIERRES` (fechas de vacaciones).
 Cambia también el horario escrito en el HTML (tabla de Visítanos y pie), que es lo que se ve si falla el JavaScript.
+
+## Textos en inglés
+
+Las páginas en inglés están en `en/` (`index.html`, `menu.html`, `the-space.html`, `visit-us.html` y las legales). La carta en inglés sale del mismo `data/carta.json`: cada producto tiene `"es"` y `"en"`. Si cambias un precio, cambia en los dos idiomas a la vez.
 
 ## Cambiar un precio
 

@@ -18,7 +18,7 @@ Ordenado por prioridad. Lo marcado ✅ ya está resuelto.
    - Visítanos: «Mañanas y tardes, de martes a domingo».
    - El «Matcha Coco & Mango · 7,50 €» sale del ejemplo del prompt: comprobarlo con la carta.
 3. **Reseñas** ✅ Puestas las 4 que mandó Paola (Serena D., Melissa R., Salvador Q., Mayling H.), citadas tal cual con «[…]» donde se recorta. Enlazan a la ficha exacta de Google. Las reseñas mencionan un **postre banoffee** y una **crêpe de almendras y miel** que no salen en la carta: otra pista de que falta una página.
-4. **Versión en inglés.** El enlace EN aún no lleva a ninguna página (fase 5). Se traducirá cuando los textos en español estén revisados.
+4. **Versión en inglés** ✅ Hecha (carpeta `en/`). Todas las traducciones son de Claude: conviene que una persona nativa o la dueña las revise, sobre todo la carta (`"en_revisar": true` en `carta.json`) y el lema de la portada («Your specialty break in Teatinos»). Algunos nombres se dejan en español a propósito (Pitufos, Café Manchado, Mixto, Churros Chocolate) porque no hay equivalente claro o no sabemos qué llevan.
 
 ## 🟠 Confirmar con el dueño antes de publicar
 

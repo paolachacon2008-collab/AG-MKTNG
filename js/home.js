@@ -169,8 +169,10 @@
     var firma = op.querySelector("[data-opinion-autor]");
     var foto = op.querySelector("[data-opinion-foto]");
     var cual = 0;
+    var imgFoto = foto && foto.querySelector("img");
+    var base = imgFoto ? imgFoto.getAttribute("src").replace(/[^\/]*$/, "") : "img/";
     var srcset = function (nombre, ext) {
-      return [480, 800, 1200].map(function (w) { return "img/" + nombre + "-" + w + "." + ext + " " + w + "w"; }).join(", ");
+      return [480, 800, 1200].map(function (w) { return base + nombre + "-" + w + "." + ext + " " + w + "w"; }).join(", ");
     };
     var mostrar = function (n) {
       cual = (n + autores.length) % autores.length;
@@ -181,7 +183,7 @@
       var s = document.createElement("strong");
       s.textContent = b.querySelector(".autor__txt strong").textContent;
       firma.appendChild(s);
-      firma.appendChild(document.createTextNode(" · Reseña en Google"));
+      firma.appendChild(document.createTextNode(" · " + (op.getAttribute("data-etiqueta") || "Reseña en Google")));
       var nombre = b.getAttribute("data-foto");
       if (foto && nombre) {
         var pic = foto.querySelector("picture");
@@ -191,7 +193,7 @@
           if (fuentes[1]) fuentes[1].srcset = srcset(nombre, "webp");
           var img = pic.querySelector("img");
           img.srcset = srcset(nombre, "jpg");
-          img.src = "img/" + nombre + "-800.jpg";
+          img.src = base + nombre + "-800.jpg";
           img.alt = b.getAttribute("data-alt") || "";
         }
       }
