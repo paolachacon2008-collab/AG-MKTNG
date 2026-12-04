@@ -24,6 +24,12 @@ Referencia elegida por Paola: **Roast & Ritual** (diseño de cafetería en Dribb
 - **Vasos ilustrados**: cada tarjeta del Matcha Bar dibuja el vaso ondulado de 11N con las capas de esa bebida según la carta. Se llenan al aparecer en pantalla.
 - **Datos reales**: nombres y precios de tarjetas y pestañas salen de `data/carta.json` al generar la página.
 
+## Portada de entrada (solo home)
+- Verde salvia `#7F9064` (un punto más profundo que el del logo para que el texto blanco se lea), logo de 11N, lema «Tu pausa de especialidad en Teatinos» y «Café · Brasserie · Matcha», como en la imagen de marca.
+- El logo se dibuja trazo a trazo y se rellena; el lema aparece letra a letra; una luz suave sigue al ratón.
+- A los 4 s (o al pulsar «Entrar», Escape, hacer clic o scroll) se abre un **arco** como los del local desde el centro y deja ver la home.
+- Sale **una vez por visita** (se recuerda en la sesión del navegador). Sin JavaScript no aparece y la web se ve normal.
+
 ## Movimiento
 - Titular que sube línea a línea al cargar; carrusel de fotos con cambio suave cada 5 s (se pausa al pasar el ratón o con el foco).
 - Cinta en movimiento continuo (se para al pasar el ratón).

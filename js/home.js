@@ -8,6 +8,67 @@
   "use strict";
   var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  /* ---------- 0. PORTADA DE ENTRADA ---------- */
+  var raizDoc = document.documentElement;
+  var portada = document.querySelector("[data-portada]");
+  if (portada && raizDoc.classList.contains("portada-activa")) {
+    try { sessionStorage.setItem("11n-portada", "1"); } catch (e) { /* sin almacenamiento: se verá en cada visita */ }
+    var letras = portada.querySelector("[data-letras]");
+    if (letras) {
+      var n = 0, palabras = letras.textContent.split(" ");
+      letras.textContent = "";
+      palabras.forEach(function (p, i) {
+        var w = document.createElement("span");
+        w.className = "palabra";
+        p.split("").forEach(function (ch) {
+          var l = document.createElement("span");
+          l.className = "letra";
+          l.style.setProperty("--n", n++);
+          l.textContent = ch;
+          w.appendChild(l);
+        });
+        letras.appendChild(w);
+        if (i < palabras.length - 1) letras.appendChild(document.createTextNode(" "));
+      });
+    }
+    var cerrada = false, porTeclado = false;
+    var cerrar = function () {
+      if (cerrada) return;
+      cerrada = true;
+      clearTimeout(auto);
+      portada.classList.add("sale");
+      raizDoc.classList.remove("portada-activa");
+      var fin = function () {
+        portada.remove();
+        raizDoc.classList.add("portada-vista");
+        if (porTeclado) { var h1 = document.getElementById("titulo-hero"); if (h1) { h1.tabIndex = -1; h1.focus({ preventScroll: true }); } }
+      };
+      portada.addEventListener("animationend", function (e) { if (e.target === portada) fin(); });
+      setTimeout(function () { if (document.body.contains(portada)) fin(); }, 1600);
+    };
+    var auto = setTimeout(cerrar, quieto ? 2200 : 3900);
+    var boton = portada.querySelector("[data-portada-entrar]");
+    boton.addEventListener("click", function (e) { porTeclado = e.detail === 0; cerrar(); });
+    portada.addEventListener("click", function (e) { if (e.target !== boton && !boton.contains(e.target)) cerrar(); });
+    window.addEventListener("wheel", cerrar, { passive: true, once: true });
+    window.addEventListener("touchmove", cerrar, { passive: true, once: true });
+    document.addEventListener("keydown", function (e) {
+      if (cerrada) return;
+      if (["Escape", "ArrowDown", "PageDown", " ", "Enter"].indexOf(e.key) > -1 && document.activeElement !== boton) { porTeclado = true; e.preventDefault(); cerrar(); }
+    });
+    if (!quieto && window.matchMedia("(pointer: fine)").matches) {
+      var luz = portada.querySelector(".portada__luz");
+      var centro = portada.querySelector(".portada__centro");
+      portada.addEventListener("pointermove", function (e) {
+        var x = e.clientX / window.innerWidth, y = e.clientY / window.innerHeight;
+        luz.style.setProperty("--x", (x * 100).toFixed(1) + "%");
+        luz.style.setProperty("--y", (y * 100).toFixed(1) + "%");
+        centro.style.setProperty("--px", ((x - 0.5) * 16).toFixed(1) + "px");
+        centro.style.setProperty("--py", ((y - 0.5) * 12).toFixed(1) + "px");
+      });
+    }
+  }
+
   /* ---------- 1. CARRUSEL DEL HERO ---------- */
   var car = document.querySelector("[data-carrusel]");
   if (car) {

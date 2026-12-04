@@ -678,6 +678,74 @@ p.pendiente { display: block; padding: 0.75rem 1rem; }
 .carta-pie { margin-top: var(--s-xl); padding-top: var(--s-lg); border-top: 2px solid var(--bosque); font-size: 0.92rem; color: var(--texto-2); max-width: 70ch; }
 .carta-pie a { color: var(--bosque); font-weight: 600; }
 
+
+/* 18. Portada de entrada (solo home, una vez por visita) */
+@property --arco { syntax: "<length>"; inherits: false; initial-value: 0px; }
+.portada { display: none; }
+.js:not(.portada-vista) .portada {
+  position: fixed; inset: 0; z-index: 200; display: grid; place-items: center;
+  background: #7F9064; color: #FFFFFF; overflow: hidden; cursor: default;
+}
+.portada-activa body { overflow: hidden; }
+.portada__luz {
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(circle at var(--x, 50%) var(--y, 42%), rgba(255, 255, 255, 0.16), transparent 38%);
+}
+.portada__centro {
+  position: relative; display: grid; justify-items: center; gap: clamp(1rem, 2.5vw, 1.75rem);
+  padding: 1.5rem; text-align: center;
+  translate: var(--px, 0px) var(--py, 0px); transition: translate 0.8s var(--ease);
+}
+.portada__logo { width: clamp(7.5rem, 4rem + 14vw, 15rem); height: auto; overflow: visible; }
+.portada__logo path {
+  fill: #FFFFFF; fill-opacity: 0; stroke: #FFFFFF; stroke-width: 3; stroke-dasharray: 1; stroke-dashoffset: 1;
+  animation: trazo 1.5s cubic-bezier(0.65, 0, 0.35, 1) 0.2s forwards, relleno 0.7s var(--ease) 1.3s forwards;
+}
+@keyframes trazo { to { stroke-dashoffset: 0; } }
+@keyframes relleno { to { fill-opacity: 1; stroke-opacity: 0; } }
+.portada__lema {
+  font-family: var(--f-txt); font-weight: 400; font-size: clamp(1.55rem, 1rem + 2.4vw, 3rem);
+  letter-spacing: 0.04em; text-transform: uppercase; line-height: 1.15; max-width: 24ch;
+}
+.portada__lema .palabra { display: inline-block; white-space: nowrap; }
+.portada__lema .letra { display: inline-block; opacity: 0; translate: 0 0.35em; animation: letra 0.5s var(--ease) forwards; animation-delay: calc(1.2s + var(--n) * 28ms); }
+@keyframes letra { to { opacity: 1; translate: 0 0; } }
+.portada__sub { font-family: var(--f-txt); font-weight: 600; font-size: 1.2rem; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0; animation: aparecer 0.8s var(--ease) 2.3s forwards; }
+@keyframes aparecer { to { opacity: 1; } }
+@media (max-width: 30em) { .portada__sub { font-size: 1.17rem; letter-spacing: 0.05em; } }
+.portada__entrar {
+  position: absolute; left: 50%; bottom: max(2rem, env(safe-area-inset-bottom)); translate: -50% 0;
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: 3rem; padding: 0.6rem 1.4rem;
+  border: 0; border-radius: 999px; background: var(--crema); color: var(--bosque); cursor: pointer;
+  font-family: var(--f-mono); font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase;
+  opacity: 0; animation: aparecer 0.6s var(--ease) 0.6s forwards; transition: background-color 0.2s var(--ease);
+}
+.portada__entrar svg { width: 1rem; height: 1rem; transition: translate 0.3s var(--ease); }
+.portada__entrar:hover { background: #FFFFFF; }
+.portada__entrar:hover svg { translate: 3px 0; }
+.portada__entrar:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 3px; }
+/* Salida: un arco como los del local se abre desde el centro y deja ver la web */
+.js .portada.sale { animation: desvanecer 0.6s var(--ease) forwards; }
+@keyframes desvanecer { to { opacity: 0; } }
+@supports ((mask-composite: exclude) or (-webkit-mask-composite: xor)) {
+  .js .portada.sale {
+    --arco-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 140'%3E%3Cpath d='M0 140V50a50 50 0 0 1 100 0v90z'/%3E%3C/svg%3E");
+    -webkit-mask-image: linear-gradient(#000 0 0), var(--arco-svg);
+    -webkit-mask-composite: xor;
+    mask-image: linear-gradient(#000 0 0), var(--arco-svg);
+    mask-composite: exclude;
+    -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+    -webkit-mask-position: 0 0, 50% 62%; mask-position: 0 0, 50% 62%;
+    -webkit-mask-size: 100% 100%, calc(var(--arco) * 0.714) var(--arco); mask-size: 100% 100%, calc(var(--arco) * 0.714) var(--arco);
+    animation: abrir-arco 1.15s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+  }
+}
+@keyframes abrir-arco { from { --arco: 0px; } to { --arco: 300vmax; } }
+/* Mientras está la portada, la entrada del hero espera */
+.portada-activa .h-hero__titulo .linea > span,
+.portada-activa .h-hero__texto > :not(h1),
+.portada-activa .h-hero__visual { animation-play-state: paused; }
+
 /* 15. Movimiento */
 @keyframes subir { from { opacity: 0; translate: 0 1rem; } to { opacity: 1; translate: 0 0; } }
 @keyframes linea { from { translate: 0 105%; } to { translate: 0 0; } }
@@ -697,5 +765,9 @@ p.pendiente { display: block; padding: 0.75rem 1rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
   .cinta__pista { animation: none; }
+  .portada * { animation-delay: 0s !important; }
+  .portada__logo path { fill-opacity: 1; stroke-opacity: 0; stroke-dashoffset: 0; }
+  .portada__lema .letra, .portada__sub, .portada__entrar { opacity: 1; translate: 0 0; }
+  .portada__entrar { translate: -50% 0; }
 }
 @media print { .cab, .whatsapp, .panel-movil { display: none !important; } }
