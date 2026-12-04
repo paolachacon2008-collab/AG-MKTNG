@@ -247,7 +247,9 @@
         <p class="eti aparece">Para decidir rápido</p>
         <h2 id="titulo-quiz" class="aparece" data-retraso="1">¿Qué pido hoy?</h2>
         <p class="prosa aparece" data-retraso="2">Tres preguntas y te damos una idea de la carta, con su precio.</p>
-        <div class="damero damero--rosa aparece" data-retraso="3" aria-hidden="true"></div>
+        <div class="recorte recorte--peq aparece" data-retraso="3" style="--mancha: var(--rosa)">
+          <picture><source type="image/avif" srcset="img/bebidas-recorte-480.avif 480w, img/bebidas-recorte-800.avif 800w, img/bebidas-recorte-1200.avif 1200w" sizes="(min-width: 56em) 17rem, 70vw"><source type="image/webp" srcset="img/bebidas-recorte-480.webp 480w, img/bebidas-recorte-800.webp 800w, img/bebidas-recorte-1200.webp 1200w" sizes="(min-width: 56em) 17rem, 70vw"><img src="img/bebidas-recorte-800.png" sizes="(min-width: 56em) 17rem, 70vw" width="800" height="859" alt="Tres bebidas frías en vasos ondulados: un café con leche, un matcha y una bebida morada" loading="lazy" decoding="async"></picture>
+        </div>
       </div>
       <div class="quiz aparece" data-retraso="1" data-quiz data-fuente="data/carta.json">
         <noscript><p class="quiz__aviso">Este juego necesita JavaScript. Puedes ver la <a href="carta.html">carta completa</a>.</p></noscript>

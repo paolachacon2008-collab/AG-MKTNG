@@ -15,6 +15,11 @@ Cada foto está en 3 anchos (480, 800 y 1200 px) y 3 formatos (AVIF, WebP y JPG)
 | `cookies` | Galletas apiladas en plato de rayas | Inicio · Brunch | Horizontal 5:4 (recorte) | Instagram |
 | `salon` | Salón con arcos iluminados y banco corrido | Inicio · El espacio | Vertical 4:5 | Google Maps · foto de Ana Miranda (usuaria de Google) |
 
+| `bebidas-recorte` | Tres bebidas frías en vasos ondulados (café, matcha y morada), **sin fondo** | Carta (cabecera) y home (quiz) | Vertical, PNG/WebP/AVIF con transparencia | Paola |
+| `bodegon-tazas` | Tazas apiladas con corazones y ojos azules sobre platillo de rayas | El espacio · vajilla | Vertical, fondo blanco | Paola |
+| `bodegon-galletas` | Galletas sobre plato de rayas blanco y negro | El espacio · vajilla | Horizontal, fondo blanco | Paola |
+| `bodegon-acai` | Bowl de açaí visto desde arriba | Sin usar todavía | Cuadrada, fondo blanco | Paola |
+
 ## Fotos que faltan (pedir al dueño)
 
 - Fachada o entrada desde la calle (para la página Visítanos): horizontal 3:2, mínimo 1600 px.

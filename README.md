@@ -10,8 +10,10 @@ HTML, CSS y JavaScript sin frameworks ni paso de compilación: se sube tal cual 
 | Carpeta / archivo | Para qué sirve | ¿Se sube al hosting? |
 |---|---|---|
 | `index.html` y demás `.html` | Las páginas (ES en la raíz, EN en `/en`) | Sí |
-| `css/styles.css` | Todo el diseño. Colores y tipografías arriba del todo | Sí |
-| `js/main.js` | Horario de hoy, cierres por vacaciones, menú móvil | Sí |
+| `css/estilo.css` | Todo el diseño (estilo v2). Colores y tipografías arriba del todo | Sí |
+| `js/main.js` | Horario de hoy, cierres por vacaciones, menú móvil, quiz, mapa | Sí |
+| `js/home.js` | Carrusel, tarjetas de matcha, pestañas y reseñas de la home | Sí |
+| `js/carta.js` | Carta con filtros y buscador | Sí |
 | `data/carta.json` | La carta: 127 productos con precios, etiquetas y extras | Sí |
 | `fonts/` | Tipografías autoalojadas (sin Google Fonts) | Sí |
 | `img/` | Fotos ya optimizadas | Sí |
@@ -51,7 +53,7 @@ Abre `data/carta.json`, busca el producto por su nombre y cambia `"precio": 7.50
 
 ## Decisiones de diseño
 
-- **Paleta:** crema `#F7F5EE`, carbón `#2C2C2C`, verde bosque `#233329`, salvia `#8C9D70` (solo decorativo) y latón `#C5A866` (solo sobre verde bosque). Todos los textos cumplen WCAG AA; el contraste más bajo es 7,1:1.
-- **Tipografía:** Cormorant Garamond (títulos) y DM Sans (texto), autoalojadas.
-- **Formas:** arcos en las fotos (los arcos de luz del local) y una línea ondulada como separador (el contorno de sus vasos).
+- **Paleta:** verde bosque `#233329` y crema `#F7F5EE`, con acentos de las bebidas: mango `#F4CF62`, rosa `#F2A9C4` y lila `#C9C3F3` (solo fondos). Ver `DESIGN.md`.
+- **Tipografía:** Sofia Sans Extra Condensed (titulares), Onest (texto) y Fragment Mono (etiquetas), autoalojadas.
+- **Formas:** fotos con bloque de color desplazado, damero, cinta en movimiento y vasos ilustrados.
 - **Logo:** vectorizado a partir del perfil de Instagram (`img/logo-11n.svg`), en línea en cada página para que herede el color.

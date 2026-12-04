@@ -2,7 +2,11 @@
 
 Referencia elegida por Paola: **Roast & Ritual** (diseño de cafetería en Dribbble), con algún detalle de **Coffeelo** (pegatina giratoria). Se toma la estructura y la energía, no la marca: colores, logo, textos y fotos son de 11N.
 
-> Estado: la **home** ya usa este estilo (`css/estilo.css` + `js/home.js`). El resto de páginas sigue con `css/styles.css` hasta que se apruebe la home.
+> Estado: **toda la web** usa este estilo (`css/estilo.css`). Paola aprobó la home el 4-12-2026.
+
+## Fotos sin fondo
+- `bebidas-recorte` (PNG con transparencia): cabecera de la carta y junto al quiz de la home, sobre una mancha de color que flota.
+- `bodegon-*` (fondo blanco): van sobre baldosas blancas con sombra de color, en «Fíjate en la vajilla».
 
 ## Qué se toma de la referencia
 - **Titulares enormes** en mayúsculas, condensados y muy gruesos, con interlineado apretado.

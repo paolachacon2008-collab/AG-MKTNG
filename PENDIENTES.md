@@ -39,7 +39,7 @@ Ordenado por prioridad. Lo marcado ✅ ya está resuelto.
 18. **Quiz «¿Qué pido hoy?».** Ya usa la carta real: elige al azar un producto que encaje (priorizando los best seller) y lo presenta como «Una idea para hoy». Las etiquetas frío/caliente/dulce/salado/leche vegetal las he puesto yo según la carta; revisar.
 
 19. **Vasos ilustrados del Matcha Bar (home nueva).** Las capas de cada vaso son una interpretación de los ingredientes de la carta, no fotos. Lo indica una nota en la web. Confirmar con la dueña que le parece bien o sustituir por fotos de producto.
-20. **Rediseño v2.** La home usa el estilo nuevo; carta, el espacio, visítanos y legales siguen con el anterior hasta que Paola apruebe la home.
+20. **Fotos nuevas sin fondo** (bebidas y bodegón de vajilla, enviadas por Paola el 4-12-2026). Confirmar que son fotos reales de los productos y la vajilla de 11N. Si alguna está generada o retocada con IA, conviene no presentarla como foto real del producto. La bebida morada no se nombra en la web porque no está claro qué producto es.
 
 ## 🟡 Datos para legal y SEO
 
