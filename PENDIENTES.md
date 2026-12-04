@@ -43,16 +43,18 @@ Ordenado por prioridad. Lo marcado ✅ ya está resuelto.
 
 21. **Lema de la portada: «Tu pausa de especialidad en Teatinos».** Se usa tal cual porque es el lema de 11N (imagen enviada por Paola). Confirmar con la dueña que quiere mantener «de especialidad» en la web, ya que el café es illy.
 
+22. **Preguntas frecuentes (Visítanos).** Son 10, con datos ya confirmados, pero la dueña debe validar cada respuesta, sobre todo «¿Se puede reservar mesa?» (la web dice que por WhatsApp) y «¿Usáis cerdo?». Los datos para Google dicen `acceptsReservations: true`: confirmarlo.
+
 ## 🟡 Datos para legal y SEO
 
-22. **Datos fiscales del titular** (razón social, NIF, domicilio) para el Aviso Legal.
-23. **Dominio.** Sustituir `[PENDIENTE-DOMINIO]` en `sitemap.xml`, `robots.txt`, canonical y Open Graph.
-24. **Coordenadas exactas** del local para el mapa y schema.org (sacarlas de la ficha de Google, no a ojo). El enlace de Maps de Paola da el identificador de la ficha (`cid=15934666458533325542`), que ya se usa en los enlaces a Google, pero no las coordenadas.
+23. **Datos fiscales del titular** (razón social, NIF, domicilio) para el Aviso Legal.
+24. **Dominio.** Cambiar `DOMINIO` en `herramientas/generador/build_seo.py` y regenerar (ver README). Afecta a canonical, hreflang, Open Graph, datos estructurados, `robots.txt` y `sitemap.xml`.
+25. **Coordenadas exactas** del local para el mapa y schema.org (sacarlas de la ficha de Google, no a ojo). El enlace de Maps de Paola da el identificador de la ficha (`cid=15934666458533325542`), que ya se usa en los enlaces a Google, pero no las coordenadas.
 
 ## 🟢 Fotos y marca
 
-25. **Fotos originales.** Las de la web son recortes de capturas de Instagram y Google Maps (permiso confirmado por Paola). Pedir los archivos originales en alta resolución y sustituirlos (ver `img/LISTA-FOTOS.md`).
-26. **Logo.** No hay archivo original. Se ha vectorizado a partir de la foto de perfil de Instagram (`img/logo-11n.svg`). Se ve bien, pero si el diseñador del logo tiene el SVG o el PDF, sustituirlo.
+26. **Fotos originales.** Las de la web son recortes de capturas de Instagram y Google Maps (permiso confirmado por Paola). Pedir los archivos originales en alta resolución y sustituirlos (ver `img/LISTA-FOTOS.md`).
+27. **Logo.** No hay archivo original. Se ha vectorizado a partir de la foto de perfil de Instagram (`img/logo-11n.svg`). Se ve bien, pero si el diseñador del logo tiene el SVG o el PDF, sustituirlo.
 
 ## ✅ Resuelto
 

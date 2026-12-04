@@ -1,0 +1,276 @@
+
+
+  <!-- ============ HERO ============ -->
+  <section class="h-hero" aria-labelledby="titulo-hero">
+    <div class="contenedor h-hero__grid">
+      <div class="h-hero__texto">
+        <p class="eti">11N Brasserie · Teatinos, Málaga</p>
+        <h1 id="titulo-hero" class="h-hero__titulo">
+          <span class="linea"><span>Matcha, café</span></span>
+          <span class="linea"><span>y <span class="resalta">brunch</span> en</span></span>
+          <span class="linea"><span>Teatinos.</span></span>
+        </h1>
+        <p class="lead">Café illy, 14 matchas por capas y brunch dulce y salado. De martes a domingo, mañana y tarde.</p>
+        <p class="estado-hoy" data-horario-hoy data-estado="">
+          <span class="estado-hoy__punto" aria-hidden="true"></span>
+          <span data-horario-texto>Martes a domingo · 10:00–13:30 y 17:00–21:00</span>
+        </p>
+        <div class="h-hero__acciones">
+          <a class="btn" href="{{MAPS}}" target="_blank" rel="noopener">{{PIN}} Cómo llegar</a>
+          <a class="enlace" href="carta.html">Ver la carta {{FLECHA}}</a>
+        </div>
+        <ul class="chips" aria-label="Lo que encontrarás">
+          <li>Terraza</li><li>Se admiten mascotas</li><li>Sin cerdo</li>
+        </ul>
+      </div>
+
+      <div class="h-hero__visual">
+        <div class="damero" aria-hidden="true"></div>
+        <div class="carrusel" data-carrusel aria-roledescription="carrusel" aria-label="Fotos de 11N">
+          <figure class="carrusel__slide activa" data-slide data-nombre="Terraza">
+            {{PIC terraza|(min-width: 56em) 42vw, 92vw|eager|Camarera con delantal verde en la terraza de 11N sirviendo un matcha en capas, un wrap, patatas fritas y ensalada}}
+          </figure>
+          <figure class="carrusel__slide" data-slide data-nombre="El salón">
+            {{PIC salon|(min-width: 56em) 42vw, 92vw|lazy|Salón de 11N con mesas blancas, banco corrido con cojines y arcos iluminados}}
+          </figure>
+          <figure class="carrusel__slide" data-slide data-nombre="Matcha en capas">
+            {{PIC matcha-latte|(min-width: 56em) 42vw, 92vw|lazy|Matcha latte en capas en un vaso de cristal ondulado sobre una mesa del local}}
+          </figure>
+          <div class="carrusel__nums" aria-hidden="true"><span class="activa">01</span><span>02</span><span>03</span></div>
+          <p class="carrusel__pie" data-carrusel-pie aria-live="polite">Terraza</p>
+        </div>
+        <div class="miniaturas" role="group" aria-label="Elegir foto">
+          <button type="button" aria-current="true" aria-label="Ver foto: terraza"><img src="img/terraza-480.webp" alt="" width="480" height="599" loading="lazy"></button>
+          <button type="button" aria-label="Ver foto: el salón"><img src="img/salon-480.webp" alt="" width="480" height="600" loading="lazy"></button>
+          <button type="button" aria-label="Ver foto: matcha en capas"><img src="img/matcha-latte-480.webp" alt="" width="480" height="584" loading="lazy"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CINTA ============ -->
+  <div class="cinta" aria-hidden="true">
+    <div class="cinta__pista">
+      {{CINTA}}{{CINTA}}
+    </div>
+  </div>
+
+  <!-- ============ MATCHA BAR ============ -->
+  <section class="h-matcha oscuro" id="matcha" aria-labelledby="titulo-matcha">
+    <svg class="pegatina" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+      <defs><path id="circulo-pegatina" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+      <circle class="pegatina__fondo" cx="60" cy="60" r="58"/>
+      <g class="pegatina__texto"><text><textPath href="#circulo-pegatina">Best seller · Best seller · </textPath></text></g>
+      <text class="pegatina__centro" x="60" y="71" text-anchor="middle" font-size="32">11N</text>
+    </svg>
+    <div class="contenedor">
+      <div class="cabeza">
+        <p class="eti aparece">Matcha bar · 14 matchas</p>
+        <div class="cabeza__fila">
+          <h2 id="titulo-matcha" class="aparece" data-retraso="1">Un matcha<br>para cada día.</h2>
+          <div class="cabeza__lado aparece" data-retraso="2">
+            <div class="damero damero--lila" aria-hidden="true"></div>
+            <p class="prosa">Clásicos, signature y frutales, fríos o calientes. Con leche de soja, avena, coco o almendra.</p>
+          </div>
+        </div>
+      </div>
+      <div class="tarjetas" data-tarjetas tabindex="0" aria-label="Matchas destacados (desliza para ver más)">
+        {{TARJETAS_MATCHA}}
+      </div>
+      <div class="tarjetas__pie">
+        <a class="btn" href="carta.html?cat=matcha-bar">Ver los 14 matchas {{FLECHA}}</a>
+        <p class="nota-ilus">Los vasos son ilustraciones hechas a partir de la carta.</p>
+        <div class="flechas">
+          <button class="flecha" type="button" data-tarjetas-prev aria-label="Matchas anteriores"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="flecha" type="button" data-tarjetas-next aria-label="Matchas siguientes"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BRUNCH (PESTAÑAS) ============ -->
+  <section class="h-brunch" aria-labelledby="titulo-brunch">
+    <div class="contenedor">
+      <div class="cabeza">
+        <p class="eti aparece">Desayunos y brunch</p>
+        <div class="cabeza__fila">
+          <h2 id="titulo-brunch" class="aparece" data-retraso="1">Dulce, salado<br>y sin prisa.</h2>
+          <div class="cabeza__lado aparece" data-retraso="2">
+            <div class="damero" aria-hidden="true"></div>
+            <p class="prosa">Tostadas de masa madre, huevos, pancakes marroquíes crujientes, crêpes, waffles y bowl de açaí.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pestanas aparece" data-pestanas>
+        <div class="panel oscuro" id="panel-1" role="tabpanel" aria-labelledby="pestana-1">
+          <div class="panel__texto">
+            <p class="eti">01 · Para empezar el día</p>
+            <h3>Tostadas de masa madre</h3>
+            <ul class="panel__lista">{{LISTA:tostada-11n,tostada-de-aguacate-con-bruschetta,tostada-de-pesto}}</ul>
+            <a class="enlace" href="carta.html?cat=desayunos">Ver desayunos {{FLECHA}}</a>
+          </div>
+          <div class="panel__foto"><span class="num" aria-hidden="true">01</span><figure class="foto sombra-rosa">{{PIC tostada-salmon|(min-width: 52em) 44vw, 90vw|lazy|Tostada de masa madre con aguacate y salmón ahumado, con un café solo y una bebida morada}}</figure></div>
+        </div>
+        <div class="panel oscuro" id="panel-2" role="tabpanel" aria-labelledby="pestana-2" hidden>
+          <div class="panel__texto">
+            <p class="eti">02 · Recién hechos</p>
+            <h3>Croissants</h3>
+            <ul class="panel__lista">{{LISTA:aguacate-y-salmon-croissant,omelette-croissant,mixto-croissant,chocolate-croissant}}</ul>
+            <a class="enlace" href="carta.html?cat=pancakes-crepes">Ver croissants y crêpes {{FLECHA}}</a>
+          </div>
+          <div class="panel__foto"><span class="num" aria-hidden="true">02</span><figure class="foto sombra-rosa">{{PIC croissant-salmon|(min-width: 52em) 44vw, 90vw|lazy|Croissant relleno de salmón ahumado y rúcula junto a una bebida de matcha en capas}}</figure></div>
+        </div>
+        <div class="panel oscuro" id="panel-3" role="tabpanel" aria-labelledby="pestana-3" hidden>
+          <div class="panel__texto">
+            <p class="eti">03 · El más completo</p>
+            <h3>Bowl de açaí</h3>
+            <ul class="panel__lista">{{LISTA:bowl-de-acai}}</ul>
+            <p class="prosa">{{DESC:bowl-de-acai}}</p>
+            <a class="enlace" href="carta.html?cat=desayunos">Ver desayunos {{FLECHA}}</a>
+          </div>
+          <div class="panel__foto"><span class="num" aria-hidden="true">03</span><figure class="foto sombra-rosa">{{PIC acai-bowl|(min-width: 52em) 44vw, 90vw|lazy|Bowl de açaí con arándanos, frambuesas, fresas, granola y crema de frutos secos}}</figure></div>
+        </div>
+        <div class="panel oscuro" id="panel-4" role="tabpanel" aria-labelledby="pestana-4" hidden>
+          <div class="panel__texto">
+            <p class="eti">04 · Café illy</p>
+            <h3>Del espresso al latte</h3>
+            <ul class="panel__lista">{{LISTA:espresso,cappuccino,flat-white,latte-tiramisu,latte-dubai-chocolate}}</ul>
+            <a class="enlace" href="carta.html?cat=cafes-te">Ver cafés y té {{FLECHA}}</a>
+          </div>
+          <div class="panel__foto"><span class="num" aria-hidden="true">04</span><figure class="foto sombra-rosa">{{PIC espresso|(min-width: 52em) 44vw, 90vw|lazy|Espresso cayendo en una taza blanca pintada con ojos azules}}</figure></div>
+        </div>
+        <div class="pestanas__lista" role="tablist" aria-label="Qué desayunar">
+          <button class="pestana" type="button" role="tab" id="pestana-1" aria-controls="panel-1" aria-selected="true"><span class="pestana__txt"><span class="eti">Salado</span><strong>Tostadas</strong></span><span class="pestana__num" aria-hidden="true">01</span></button>
+          <button class="pestana" type="button" role="tab" id="pestana-2" aria-controls="panel-2" aria-selected="false" tabindex="-1"><span class="pestana__txt"><span class="eti">Dulce o salado</span><strong>Croissants</strong></span><span class="pestana__num" aria-hidden="true">02</span></button>
+          <button class="pestana" type="button" role="tab" id="pestana-3" aria-controls="panel-3" aria-selected="false" tabindex="-1"><span class="pestana__txt"><span class="eti">Fruta</span><strong>Bowl de açaí</strong></span><span class="pestana__num" aria-hidden="true">03</span></button>
+          <button class="pestana" type="button" role="tab" id="pestana-4" aria-controls="panel-4" aria-selected="false" tabindex="-1"><span class="pestana__txt"><span class="eti">Para acompañar</span><strong>Café illy</strong></span><span class="pestana__num" aria-hidden="true">04</span></button>
+        </div>
+      </div>
+
+      <ul class="datos">
+        <li class="aparece"><strong>Sin cerdo</strong><span>El tocino y el beicon son de pavo.</span></li>
+        <li class="aparece" data-retraso="1"><strong>Sin alcohol</strong><span>Carta sin alcohol, con opciones 0,0.</span></li>
+        <li class="aparece" data-retraso="2"><strong>Leche vegetal</strong><span>Soja, avena, coco o almendra. En cafés, +0,50 €.</span></li>
+        <li class="aparece" data-retraso="3"><strong>Café illy</strong><span>La marca del café que servimos.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ QUIZ ============ -->
+  <section class="h-quiz" aria-labelledby="titulo-quiz">
+    <div class="contenedor quiz-grid">
+      <div class="quiz-intro">
+        <p class="eti aparece">Para decidir rápido</p>
+        <h2 id="titulo-quiz" class="aparece" data-retraso="1">¿Qué pido hoy?</h2>
+        <p class="prosa aparece" data-retraso="2">Tres preguntas y te damos una idea de la carta, con su precio.</p>
+        <div class="recorte recorte--peq aparece" data-retraso="3" style="--mancha: var(--rosa)">
+          {{PICT bebidas-recorte|(min-width: 56em) 17rem, 70vw|lazy|Tres bebidas frías en vasos ondulados: un café con leche, un matcha y una bebida morada}}
+        </div>
+      </div>
+      <div class="quiz aparece" data-retraso="1" data-quiz data-fuente="data/carta.json">
+        <noscript><p class="quiz__aviso">Este juego necesita JavaScript. Puedes ver la <a href="carta.html">carta completa</a>.</p></noscript>
+        <div class="quiz__cabeza">
+          <p class="quiz__paso" data-quiz-progreso>Pregunta 1 de 3</p>
+          <button class="quiz__atras" type="button" data-quiz-atras hidden>← Atrás</button>
+        </div>
+        <div class="quiz__barra" aria-hidden="true"><span data-quiz-barra></span></div>
+        <fieldset class="quiz__pregunta" data-pregunta="bebida">
+          <legend>¿Qué te apetece beber?</legend>
+          <div class="chips">
+            <button type="button" class="chip chip--matcha" data-valor="matcha">Matcha</button>
+            <button type="button" class="chip chip--cafe" data-valor="cafe">Café</button>
+            <button type="button" class="chip" data-valor="nada">Solo vengo a comer</button>
+          </div>
+        </fieldset>
+        <fieldset class="quiz__pregunta" data-pregunta="temperatura" hidden>
+          <legend>¿Frío o caliente?</legend>
+          <div class="chips">
+            <button type="button" class="chip chip--frio" data-valor="frio">Frío</button>
+            <button type="button" class="chip chip--mango" data-valor="caliente">Caliente</button>
+          </div>
+        </fieldset>
+        <fieldset class="quiz__pregunta" data-pregunta="comida" hidden>
+          <legend>¿Y para comer?</legend>
+          <div class="chips">
+            <button type="button" class="chip chip--mango" data-valor="salado">Salado</button>
+            <button type="button" class="chip chip--ube" data-valor="dulce">Dulce</button>
+            <button type="button" class="chip" data-valor="nada">Solo beber</button>
+          </div>
+        </fieldset>
+        <div class="quiz__resultado" data-quiz-resultado hidden tabindex="-1">
+          <p class="quiz__resultado-titulo">Tu pedido de hoy</p>
+          <ul class="quiz__lista" data-quiz-lista></ul>
+          <div class="quiz__acciones"><button type="button" class="btn btn--peq btn--claro" data-quiz-reiniciar>Volver a empezar</button></div>
+        </div>
+        <p class="visualmente-oculto" aria-live="polite" data-quiz-anuncio></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESEÑAS ============ -->
+  <!-- Reseñas reales de la ficha de Google, citadas tal cual («[…]» donde se recorta). Nombre de pila + inicial. -->
+  <section class="h-resenas" aria-labelledby="titulo-resenas">
+    <div class="contenedor">
+      <div class="h-resenas__cabeza">
+        <p class="eti aparece">Reseñas en Google</p>
+        <h2 id="titulo-resenas" class="aparece" data-retraso="1">Lo que dicen de 11N.</h2>
+      </div>
+      <div class="opinion aparece" data-opiniones>
+        <div class="opinion__foto"><figure class="foto sombra-mango" data-opinion-foto>{{PIC tostada-salmon|(min-width: 52em) 36vw, 90vw|lazy|Tostada con aguacate y salmón, café y bebida morada en 11N}}</figure></div>
+        <div class="opinion__texto">
+          <svg class="opinion__comillas" viewBox="0 0 110 80" aria-hidden="true" fill="currentColor"><path d="M4 76V44C4 18 16 6 40 2l4 12C30 19 25 27 25 40h17v36zM64 76V44c0-26 12-38 36-42l4 12c-14 5-19 13-19 26h17v36z"/></svg>
+          <div class="estrellas" role="img" aria-label="5 de 5 estrellas">{{ESTRELLAS}}</div>
+          <blockquote><p data-opinion-texto>Este lugar es un verdadero oasis de paz, perfecto para desconectar del caos de la ciudad y disfrutar de un brunch espectacular. […] Se nota el amor y el mimo en cada rincón.</p></blockquote>
+          <p class="opinion__autor" data-opinion-autor><strong>Serena D.</strong> · Reseña en Google</p>
+          <div class="opinion__controles">
+            <div class="flechas">
+              <button class="flecha" type="button" data-opinion-prev aria-label="Reseña anterior"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <button class="flecha" type="button" data-opinion-next aria-label="Reseña siguiente"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+            <a class="enlace" href="{{FICHA}}" target="_blank" rel="noopener">Ver todas en Google {{FLECHA}}</a>
+          </div>
+        </div>
+      </div>
+      <div class="autores" role="group" aria-label="Elegir reseña">
+        <button class="autor" type="button" aria-current="true" data-autor="0"
+          data-texto="Este lugar es un verdadero oasis de paz, perfecto para desconectar del caos de la ciudad y disfrutar de un brunch espectacular. […] Se nota el amor y el mimo en cada rincón."
+          data-foto="tostada-salmon" data-alt="Tostada con aguacate y salmón, café y bebida morada en 11N"><span class="autor__ini" aria-hidden="true">S</span><span class="autor__txt"><strong>Serena D.</strong><span>Brunch</span></span></button>
+        <button class="autor" type="button" data-autor="1"
+          data-texto="Por fin una cafetería linda en Teatinos! […] Una carta amplia. Con muchísima variedad. Los cafés súper ricos. Pedimos el Tiramisu Latte y chocolate dubai latte. Muy buenos."
+          data-foto="espresso" data-alt="Espresso cayendo en una taza pintada con ojos azules"><span class="autor__ini" aria-hidden="true">M</span><span class="autor__txt"><strong>Melissa R.</strong><span>Desayuno</span></span></button>
+        <button class="autor" type="button" data-autor="2"
+          data-texto="Mi pareja y yo disfrutamos de una experiencia fantástica en esta cafetería. […] El ambiente es precioso, acogedor y con mucho encanto, y el servicio fue muy amable y atento."
+          data-foto="salon" data-alt="Salón de 11N con arcos iluminados y banco corrido"><span class="autor__ini" aria-hidden="true">S</span><span class="autor__txt"><strong>Salvador Q.</strong><span>Brunch</span></span></button>
+        <button class="autor" type="button" data-autor="3"
+          data-texto="Excelente atención y servicio. […] Aceptan mascotas."
+          data-foto="matcha-latte" data-alt="Matcha latte en capas sobre una mesa de 11N"><span class="autor__ini" aria-hidden="true">M</span><span class="autor__txt"><strong>Mayling H.</strong><span>Comí allí</span></span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISÍTANOS ============ -->
+  <section class="h-visita oscuro" id="visitanos" aria-labelledby="titulo-visita">
+    <div class="contenedor h-visita__grid">
+      <div class="h-visita__texto">
+        <p class="eti aparece">Visítanos</p>
+        <h2 id="titulo-visita" class="aparece" data-retraso="1">Te esperamos<br>en Teatinos.</h2>
+        <address class="aparece" data-retraso="2">Avenida del Doctor Manuel Domínguez, 12 · 29010 Málaga</address>
+        <p class="estado-hoy aparece" data-retraso="2" data-horario-hoy data-estado=""><span class="estado-hoy__punto" aria-hidden="true"></span><span data-horario-texto>Martes a domingo · 10:00–13:30 y 17:00–21:00</span></p>
+        <div class="h-hero__acciones aparece" data-retraso="3">
+          <a class="btn" href="{{MAPS}}" target="_blank" rel="noopener">{{PIN}} Cómo llegar</a>
+          <a class="btn btn--claro" href="{{WA}}" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <ul class="chips aparece"><li>Terraza</li><li>Se admiten mascotas</li><li>Acceso en silla de ruedas</li></ul>
+        <div class="aparece" style="width:100%">{{TABLA_HORARIO}}</div>
+        <ul class="contacto">
+          <li><a href="tel:+34687023906"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l1.5 4-2 1.3a11 11 0 0 0 5.2 5.2l1.3-2 4 1.5v3a2 2 0 0 1-2 2A14 14 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>687 023 906</span></a></li>
+          <li><a href="https://www.instagram.com/11nbrasserie/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>@11nbrasserie</span></a></li>
+        </ul>
+      </div>
+      <div class="h-visita__foto aparece" data-retraso="1">
+        <figure class="foto sombra-rosa">{{PIC salon|(min-width: 56em) 38vw, 90vw|lazy|Salón de 11N con mesas blancas, vasos verdes y arcos iluminados en la pared}}</figure>
+      </div>
+    </div>
+  </section>
+

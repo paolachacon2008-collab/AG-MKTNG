@@ -1,0 +1,37 @@
+<!-- ============ HEADER v2 (EN) ============ -->
+<header class="cab">
+  <div class="contenedor cab__fila">
+    <a class="logo" href="index.html" aria-label="11N Brasserie, home">
+      {{LOGO}}
+      <span class="logo__texto" aria-hidden="true">Brasserie</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="the-space.html">The space</a></li>
+        <li><a href="visit-us.html">Visit us</a></li>
+      </ul>
+    </nav>
+    <div class="cab__acciones">
+      <p class="idioma" aria-label="Language"><a href="{{ES_URL}}" hreflang="es" lang="es">ES</a><span class="idioma__sep" aria-hidden="true">/</span><span aria-current="true" lang="en">EN</span></p>
+      <a class="btn btn--peq cab__cta" href="{{MAPS}}" target="_blank" rel="noopener">{{PIN}} Directions</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="panel-movil">
+        <span class="visualmente-oculto">Menu</span>
+        <svg class="abrir" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+        <svg class="cerrar" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="panel-movil" id="panel-movil">
+  <nav aria-label="Main (mobile)">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="the-space.html">The space</a></li>
+      <li><a href="visit-us.html">Visit us</a></li>
+    </ul>
+  </nav>
+  <a class="btn" href="{{MAPS}}" target="_blank" rel="noopener">{{PIN}} Get directions</a>
+  <a class="btn btn--claro" href="tel:+34687023906">Call · +34 687 023 906</a>
+</div>

@@ -1,0 +1,38 @@
+
+
+  <section class="p-cabeza p-cabeza--corta" aria-labelledby="titulo-pagina">
+    <div class="contenedor p-cabeza__grid">
+      <div class="p-cabeza__texto">
+        <p class="eti">La carta · 127 productos</p>
+        <h1 id="titulo-pagina">Matcha, café<br>y brunch.</h1>
+        <p class="lead">Matchas por capas, café illy, desayunos, crêpes, limonadas caseras y más. Filtra por lo que te apetece o busca un ingrediente.</p>
+        <ul class="chips" aria-label="Bueno saber">
+          <li>Sin cerdo</li><li>Sin alcohol · opciones 0,0</li><li>Leches vegetales</li>
+        </ul>
+      </div>
+      <div class="recorte" style="--mancha: var(--mango)">
+        <div class="damero damero--lila" aria-hidden="true"></div>
+        {{PICT bebidas-recorte|(min-width: 56em) 30rem, 80vw|eager|Tres bebidas frías en vasos ondulados: un café con leche, un matcha y una bebida morada}}
+      </div>
+    </div>
+  </section>
+
+  <div class="carta" data-carta data-fuente="data/carta.json">
+    <div class="carta-filtros">
+      <div class="contenedor carta-filtros__dentro">
+        <div class="carta-filtros__fila" role="group" aria-label="Categorías" data-carta-cats></div>
+        <div class="carta-filtros__fila carta-filtros__fila--tags" role="group" aria-label="Filtros rápidos" data-carta-tags></div>
+        <form class="carta-buscar" role="search">
+          <label for="carta-q" class="visualmente-oculto">Buscar en la carta</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          <input id="carta-q" type="search" placeholder="Buscar: coco, pistacho, huevos…" autocomplete="off" data-carta-q>
+        </form>
+      </div>
+    </div>
+    <div class="contenedor carta-cuerpo">
+      <p class="carta-contador" aria-live="polite" data-carta-contador>{{N_PRODUCTOS}}</p>
+      <div data-carta-lista>{{CARTA_ESTATICA}}</div>
+      <p class="carta-pie">Precios en euros. ¿Alergias o intolerancias? Consulta los alérgenos con nuestro equipo o pregúntanos por <a href="{{WA}}" target="_blank" rel="noopener">WhatsApp</a>.</p>
+    </div>
+  </div>
+

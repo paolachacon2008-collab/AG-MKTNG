@@ -1,0 +1,38 @@
+
+
+  <section class="p-cabeza p-cabeza--corta" aria-labelledby="titulo-pagina">
+    <div class="contenedor p-cabeza__grid">
+      <div class="p-cabeza__texto">
+        <p class="eti">The menu · 127 items</p>
+        <h1 id="titulo-pagina">Matcha, coffee<br>&amp; brunch.</h1>
+        <p class="lead">Layered matchas, illy coffee, breakfast, crêpes, homemade lemonades and more. Filter by what you fancy or search for an ingredient.</p>
+        <ul class="chips" aria-label="Good to know">
+          <li>Pork-free</li><li>Alcohol-free · 0.0 options</li><li>Plant-based milks</li>
+        </ul>
+      </div>
+      <div class="recorte" style="--mancha: var(--mango)">
+        <div class="damero damero--lila" aria-hidden="true"></div>
+        {{PICT bebidas-recorte|(min-width: 56em) 30rem, 80vw|eager|Three iced drinks in wavy glasses: a latte, a matcha and a purple drink}}
+      </div>
+    </div>
+  </section>
+
+  <div class="carta" data-carta data-fuente="../data/carta.json">
+    <div class="carta-filtros">
+      <div class="contenedor carta-filtros__dentro">
+        <div class="carta-filtros__fila" role="group" aria-label="Categories" data-carta-cats></div>
+        <div class="carta-filtros__fila carta-filtros__fila--tags" role="group" aria-label="Quick filters" data-carta-tags></div>
+        <form class="carta-buscar" role="search">
+          <label for="carta-q" class="visualmente-oculto">Search the menu</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          <input id="carta-q" type="search" placeholder="Search: coconut, pistachio, eggs…" autocomplete="off" data-carta-q>
+        </form>
+      </div>
+    </div>
+    <div class="contenedor carta-cuerpo">
+      <p class="carta-contador" aria-live="polite" data-carta-contador>{{N_PRODUCTOS}}</p>
+      <div data-carta-lista>{{CARTA_ESTATICA}}</div>
+      <p class="carta-pie">Prices in euros. Allergies or intolerances? Ask our team about allergens or message us on <a href="{{WA}}" target="_blank" rel="noopener">WhatsApp</a>.</p>
+    </div>
+  </div>
+

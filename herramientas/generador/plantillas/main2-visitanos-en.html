@@ -1,0 +1,57 @@
+
+
+  <section class="p-cabeza" aria-labelledby="titulo-pagina">
+    <div class="contenedor p-cabeza__grid">
+      <div class="p-cabeza__texto">
+        <p class="eti">Visit us</p>
+        <h1 id="titulo-pagina">See you<br>in Teatinos.</h1>
+        <p class="lead">Avenida del Doctor Manuel Domínguez, 12 · 29010 Málaga, Spain</p>
+        <p class="estado-hoy" data-horario-hoy data-estado=""><span class="estado-hoy__punto" aria-hidden="true"></span><span data-horario-texto>Tuesday to Sunday · 10:00–13:30 &amp; 17:00–21:00</span></p>
+        <div class="h-hero__acciones">
+          <a class="btn" href="{{MAPS}}" target="_blank" rel="noopener">{{PIN}} Get directions</a>
+          <a class="btn btn--claro" href="{{WA}}" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="mapa" data-mapa>
+        <div class="mapa__aviso">
+          <svg class="mapa__pin" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <p class="mapa__titulo">11N Brasserie</p>
+          <p class="mapa__texto">Google Maps sets third-party cookies, so the map only loads if you ask for it.</p>
+          <button class="btn btn--peq" type="button" data-mapa-cargar>Load map</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="h-visita oscuro" aria-labelledby="titulo-horario">
+    <div class="contenedor h-visita__grid">
+      <div class="h-visita__texto">
+        <p class="eti aparece">Hours &amp; contact</p>
+        <h2 id="titulo-horario" class="aparece" data-retraso="1">Mornings<br>&amp; afternoons.</h2>
+        <p class="prosa aparece" data-retraso="2">Tuesday to Sunday; closed on Mondays. Coming as a group? Message us on WhatsApp and we will confirm if there is a table.</p>
+        <ul class="chips aparece"><li>Terrace</li><li>Pet friendly</li><li>Wheelchair accessible</li></ul>
+        <ul class="contacto">
+          <li><a href="tel:+34687023906"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l1.5 4-2 1.3a11 11 0 0 0 5.2 5.2l1.3-2 4 1.5v3a2 2 0 0 1-2 2A14 14 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>+34 687 023 906</span></a></li>
+          <li><a href="{{WA}}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.4-4A8 8 0 1 1 20 11.5z"/></svg><span>WhatsApp</span></a></li>
+          <li><a href="https://www.instagram.com/11nbrasserie/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>@11nbrasserie</span></a></li>
+        </ul>
+      </div>
+      <div class="aparece" data-retraso="1">{{TABLA_HORARIO}}</div>
+    </div>
+  </section>
+
+  {{FAQ}}
+
+  <section class="banda" aria-labelledby="titulo-banda">
+    <div class="contenedor banda__fila">
+      <div>
+        <h2 id="titulo-banda">Not sure what to order?</h2>
+        <p class="prosa" style="margin-top: var(--s-sm); color: var(--bosque)">Check the menu or try the “What should I order?” quiz on the home page.</p>
+      </div>
+      <div class="h-hero__acciones">
+        <a class="btn" href="menu.html">See the menu {{FLECHA}}</a>
+        <a class="enlace" href="index.html#titulo-quiz">Take the quiz {{FLECHA}}</a>
+      </div>
+    </div>
+  </section>
+

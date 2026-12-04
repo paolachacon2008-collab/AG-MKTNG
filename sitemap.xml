@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/en/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/carta.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/carta.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/carta.html"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/en/menu.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/carta.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/carta.html"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/el-espacio.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/el-espacio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/the-space.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/el-espacio.html"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/en/the-space.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/el-espacio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/the-space.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/el-espacio.html"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/visitanos.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/visitanos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/visit-us.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/visitanos.html"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/en/visit-us.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/visitanos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/visit-us.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/visitanos.html"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/aviso-legal.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/aviso-legal.html"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/en/legal-notice.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/aviso-legal.html"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/privacidad.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/en/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/cookies.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/cookies.html"/>
+  </url>
+  <url>
+    <loc>https://[PENDIENTE-DOMINIO]/en/cookies.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE-DOMINIO]/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE-DOMINIO]/en/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE-DOMINIO]/cookies.html"/>
+  </url>
+</urlset>

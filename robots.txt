@@ -1,0 +1,6 @@
+# 11N Brasserie · política: la web es pública y queremos que la encuentren
+# buscadores y asistentes de IA, así que no se bloquea a ningún rastreador.
+User-agent: *
+Allow: /
+
+Sitemap: https://[PENDIENTE-DOMINIO]/sitemap.xml

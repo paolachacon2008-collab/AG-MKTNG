@@ -1,0 +1,10 @@
+<!-- ============ INTRO SCREEN (home only, once per visit) ============ -->
+<div class="portada" data-portada>
+  <div class="portada__luz" aria-hidden="true"></div>
+  <div class="portada__centro">
+    <svg class="portada__logo" viewBox="0 0 796 531" role="img" aria-label="11N" focusable="false"><path pathLength="1" fill-rule="evenodd" d="{{LOGO_D}}"/></svg>
+    <p class="portada__lema"><span class="visualmente-oculto">Your specialty break in Teatinos</span><span aria-hidden="true" data-letras>Your specialty break in Teatinos</span></p>
+    <p class="portada__sub">Café · Brasserie · Matcha</p>
+  </div>
+  <button class="portada__entrar" type="button" data-portada-entrar>Enter <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div>

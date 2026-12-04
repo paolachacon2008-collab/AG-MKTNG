@@ -1,0 +1,45 @@
+<div class="franja-damero" aria-hidden="true"></div>
+<!-- ============ PIE v2 ============ -->
+<footer class="pie oscuro">
+  <div class="contenedor">
+    <div class="pie__grande">
+      <a class="logo" href="index.html" aria-label="11N Brasserie, inicio">{{LOGO}}</a>
+      <p>Matcha bar, café y brunch en Teatinos.</p>
+    </div>
+    <div class="pie__grid">
+      <div>
+        <h2>Dirección</h2>
+        <address>Avenida del Doctor Manuel Domínguez, 12<br>29010 Málaga</address>
+        <a href="tel:+34687023906">687 023 906</a>
+      </div>
+      <div>
+        <h2>Horario</h2>
+        <p>Martes a domingo<br>10:00–13:30 · 17:00–21:00<br>Lunes cerrado</p>
+      </div>
+      <div>
+        <h2>Síguenos</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/11nbrasserie/" target="_blank" rel="noopener">Instagram · @11nbrasserie</a></li>
+          <li><a href="{{FICHA}}" target="_blank" rel="noopener">Reseñas en Google</a></li>
+          <li><a href="carta.html">La carta</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie__legal">
+      <p>© <span data-anio>2026</span> 11N Brasserie</p>
+      <ul>
+        <li><a href="aviso-legal.html">Aviso legal</a></li>
+        <li><a href="privacidad.html">Privacidad</a></li>
+        <li><a href="cookies.html">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="{{WA}}" target="_blank" rel="noopener" aria-label="Escribir a 11N por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.4-4A8 8 0 1 1 20 11.5z"/><path d="M9 10.5h6M9 13.5h3.5"/></svg>
+  <span class="whatsapp__texto">WhatsApp</span>
+</a>
+
+<script src="js/main.js" defer></script>
+<script src="js/home.js" defer></script>

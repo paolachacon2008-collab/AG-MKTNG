@@ -1,0 +1,61 @@
+
+
+  <section class="p-cabeza" aria-labelledby="titulo-pagina">
+    <div class="contenedor p-cabeza__grid">
+      <div class="p-cabeza__texto">
+        <p class="eti">El espacio</p>
+        <h1 id="titulo-pagina">Arcos, luz<br>y calma.</h1>
+        <p class="lead">Un salón de paredes claras con arcos iluminados, mesas blancas y un banco corrido lleno de cojines. Fuera, una terraza entre plantas.</p>
+        <ul class="chips" aria-label="Servicios"><li>Terraza</li><li>Se admiten mascotas</li><li>Acceso en silla de ruedas</li></ul>
+        <a class="btn" href="{{MAPS}}" target="_blank" rel="noopener">{{PIN}} Cómo llegar</a>
+      </div>
+      <div class="p-cabeza__foto">
+        <div class="damero" aria-hidden="true"></div>
+        <figure class="foto sombra-lila">{{PIC salon|(min-width: 56em) 42vw, 92vw|eager|Salón de 11N con mesas blancas, vasos verdes, banco corrido con cojines y arcos iluminados en la pared}}</figure>
+        <span class="num" aria-hidden="true">01</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque oscuro" aria-labelledby="titulo-terraza">
+    <div class="contenedor bloque__grid">
+      <div class="bloque__texto">
+        <p class="eti aparece">02 · Terraza</p>
+        <h2 id="titulo-terraza" class="aparece" data-retraso="1">Al aire libre,<br>entre plantas.</h2>
+        <p class="prosa aparece" data-retraso="2">Mesas fuera para el café de la mañana o la merienda de la tarde, con sombra de árboles y plantas alrededor.</p>
+      </div>
+      <div class="bloque__foto aparece" data-retraso="1"><figure class="foto sombra-rosa">{{PIC terraza|(min-width: 52em) 46vw, 92vw|lazy|Camarera con delantal verde en la terraza de 11N, con mesas y plantas al fondo}}</figure></div>
+    </div>
+  </section>
+
+  <section class="bloque" aria-labelledby="titulo-vajilla">
+    <div class="contenedor vajilla">
+      <div class="bloque__texto">
+        <p class="eti aparece">03 · Los detalles</p>
+        <h2 id="titulo-vajilla" class="aparece" data-retraso="1">Fíjate en<br>la vajilla.</h2>
+        <ul class="vajilla__lista aparece" data-retraso="2">
+          <li><span class="num" aria-hidden="true">1</span><p><strong>Tazas pintadas</strong><span>Con ojos azules, con corazones y con el asa redonda.</span></p></li>
+          <li><span class="num" aria-hidden="true">2</span><p><strong>Vasos ondulados</strong><span>Donde se ven las capas de cada matcha.</span></p></li>
+          <li><span class="num" aria-hidden="true">3</span><p><strong>Platos de rayas</strong><span>En blanco y negro o en verde.</span></p></li>
+        </ul>
+      </div>
+      <div class="vajilla__fotos aparece" data-retraso="1">
+        <figure class="baldosa">{{PIC bodegon-tazas|(min-width: 56em) 24vw, 50vw|lazy|Tres tazas apiladas: dos con corazones rojos y una con ojos azules, sobre un platillo de rayas verdes}}</figure>
+        <figure class="baldosa">{{PIC bodegon-galletas|(min-width: 56em) 20vw, 42vw|lazy|Galletas apiladas sobre un plato de rayas blancas y negras}}</figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="banda" aria-labelledby="titulo-banda">
+    <div class="contenedor banda__fila">
+      <div>
+        <h2 id="titulo-banda">Ven a verlo.</h2>
+        <p class="estado-hoy" data-horario-hoy data-estado="" style="margin-top: var(--s-md)"><span class="estado-hoy__punto" aria-hidden="true"></span><span data-horario-texto>Martes a domingo · 10:00–13:30 y 17:00–21:00</span></p>
+      </div>
+      <div class="h-hero__acciones">
+        <a class="btn" href="{{MAPS}}" target="_blank" rel="noopener">{{PIN}} Cómo llegar</a>
+        <a class="enlace" href="visitanos.html">Horario y contacto {{FLECHA}}</a>
+      </div>
+    </div>
+  </section>
+

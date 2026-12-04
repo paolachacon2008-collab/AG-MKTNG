@@ -199,6 +199,7 @@
 
   /* ---------- Carga ---------- */
   function fallo() {
+    if (lista.querySelector(".carta-cat")) return; /* la carta ya viene escrita en el HTML */
     lista.textContent = "";
     var caja = el("div", "carta-vacia");
     caja.appendChild(el("p", null, T.error));
@@ -210,7 +211,6 @@
     contador.textContent = "";
   }
   leerURL();
-  lista.textContent = T.cargando;
   fetch(raiz.getAttribute("data-fuente") || "data/carta.json")
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (j) { datos = j; pintarControles(); pintar(); })

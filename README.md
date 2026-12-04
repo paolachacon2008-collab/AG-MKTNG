@@ -3,7 +3,7 @@
 Web de muestra de **11N Brasserie**, cafetería, matcha bar y brunch en Teatinos (Málaga).
 HTML, CSS y JavaScript sin frameworks ni paso de compilación: se sube tal cual a cualquier hosting.
 
-> Estado: web completa en español y en inglés (carpeta `en/`), con portada animada y carta con filtros. Falta el SEO (canonical, hreflang, datos estructurados, sitemap) y publicar. Ver `PENDIENTES.md`.
+> Estado: web completa en español y en inglés, con portada animada, carta con filtros y SEO (ver `docs/SEO-11N.md`). Falta el dominio, los datos legales del titular y publicar. Ver `PENDIENTES.md`.
 
 ## Qué hay en cada carpeta
 
@@ -19,7 +19,7 @@ HTML, CSS y JavaScript sin frameworks ni paso de compilación: se sube tal cual 
 | `img/` | Fotos ya optimizadas | Sí |
 | `favicon.svg` | Icono de la pestaña | Sí |
 | `fotos-originales/` | Fotos de partida | **No** |
-| `herramientas/` | Script para preparar fotos | **No** |
+| `herramientas/` | Script para preparar fotos y generador de páginas | **No** |
 | `docs/` | Briefing del encargo | **No** |
 | `PENDIENTES.md`, `README.md` | Documentación | **No** |
 
@@ -46,6 +46,16 @@ Las páginas en inglés están en `en/` (`index.html`, `menu.html`, `the-space.h
 ## Cambiar un precio
 
 Abre `data/carta.json`, busca el producto por su nombre y cambia `"precio": 7.50`. Usa punto para los decimales. La web lo muestra como «7,50 €» en español y «€7.50» en inglés.
+
+
+## Volver a generar las páginas (o poner el dominio)
+
+Las 14 páginas, `robots.txt` y `sitemap.xml` salen de plantillas comunes, para que la cabecera, el pie y el SEO sean iguales en todas.
+
+1. Para poner el dominio: abre `herramientas/generador/build_seo.py` y cambia la línea `DOMINIO = 'https://[PENDIENTE-DOMINIO]'` por el dominio real, por ejemplo `DOMINIO = 'https://11nbrasserie.com'`.
+2. Desde la carpeta del proyecto, ejecuta: `python3 herramientas/generador/generar.py` (necesita Python 3 y `pip install pillow`).
+3. Los textos de cada página están en `herramientas/generador/plantillas/`. Si editas un `.html` de la raíz a mano, se perderá la próxima vez que se genere: edita la plantilla.
+4. Los nombres y precios de la carta salen de `data/carta.json`: cambia ahí el precio y vuelve a generar, para que se actualice también en la home y en los datos para Google.
 
 ## Subirla a Hostinger
 
