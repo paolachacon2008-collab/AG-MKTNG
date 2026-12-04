@@ -38,16 +38,19 @@ Ordenado por prioridad. Lo marcado ✅ ya está resuelto.
 17. **Vaso de capas (matcha bar).** La ilustración pone el puré de mango abajo, la leche de coco en medio y el matcha arriba, como se ve en la foto de la terraza. Confirmar que ese es el Matcha Coco & Mango y el orden de las capas.
 18. **Quiz «¿Qué pido hoy?».** Ya usa la carta real: elige al azar un producto que encaje (priorizando los best seller) y lo presenta como «Una idea para hoy». Las etiquetas frío/caliente/dulce/salado/leche vegetal las he puesto yo según la carta; revisar.
 
+19. **Vasos ilustrados del Matcha Bar (home nueva).** Las capas de cada vaso son una interpretación de los ingredientes de la carta, no fotos. Lo indica una nota en la web. Confirmar con la dueña que le parece bien o sustituir por fotos de producto.
+20. **Rediseño v2.** La home usa el estilo nuevo; carta, el espacio, visítanos y legales siguen con el anterior hasta que Paola apruebe la home.
+
 ## 🟡 Datos para legal y SEO
 
-19. **Datos fiscales del titular** (razón social, NIF, domicilio) para el Aviso Legal.
-20. **Dominio.** Sustituir `[PENDIENTE-DOMINIO]` en `sitemap.xml`, `robots.txt`, canonical y Open Graph.
-21. **Coordenadas exactas** del local para el mapa y schema.org (sacarlas de la ficha de Google, no a ojo). El enlace de Maps de Paola da el identificador de la ficha (`cid=15934666458533325542`), que ya se usa en los enlaces a Google, pero no las coordenadas.
+21. **Datos fiscales del titular** (razón social, NIF, domicilio) para el Aviso Legal.
+22. **Dominio.** Sustituir `[PENDIENTE-DOMINIO]` en `sitemap.xml`, `robots.txt`, canonical y Open Graph.
+23. **Coordenadas exactas** del local para el mapa y schema.org (sacarlas de la ficha de Google, no a ojo). El enlace de Maps de Paola da el identificador de la ficha (`cid=15934666458533325542`), que ya se usa en los enlaces a Google, pero no las coordenadas.
 
 ## 🟢 Fotos y marca
 
-22. **Fotos originales.** Las de la web son recortes de capturas de Instagram y Google Maps (permiso confirmado por Paola). Pedir los archivos originales en alta resolución y sustituirlos (ver `img/LISTA-FOTOS.md`).
-23. **Logo.** No hay archivo original. Se ha vectorizado a partir de la foto de perfil de Instagram (`img/logo-11n.svg`). Se ve bien, pero si el diseñador del logo tiene el SVG o el PDF, sustituirlo.
+24. **Fotos originales.** Las de la web son recortes de capturas de Instagram y Google Maps (permiso confirmado por Paola). Pedir los archivos originales en alta resolución y sustituirlos (ver `img/LISTA-FOTOS.md`).
+25. **Logo.** No hay archivo original. Se ha vectorizado a partir de la foto de perfil de Instagram (`img/logo-11n.svg`). Se ve bien, pero si el diseñador del logo tiene el SVG o el PDF, sustituirlo.
 
 ## ✅ Resuelto
 

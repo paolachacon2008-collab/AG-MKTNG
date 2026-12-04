@@ -171,7 +171,7 @@
   }
 
   /* ---------- 3. CABECERA ---------- */
-  var cabecera = document.querySelector(".cabecera");
+  var cabecera = document.querySelector(".cabecera, .cab");
   if (cabecera) {
     var marcar = function () { cabecera.classList.toggle("con-borde", window.scrollY > 8); };
     marcar();

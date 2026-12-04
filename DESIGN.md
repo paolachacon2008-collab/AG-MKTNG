@@ -1,22 +1,27 @@
-# DESIGN.md · 11N Brasserie
+# DESIGN.md · 11N Brasserie (v2)
 
-Referencia de estructura: **Pinterest** (colección awesome-design-md, licencia MIT). Se toma la estructura y la sensación, no la marca: el color, el logo y las fuentes son de 11N.
+Referencia elegida por Paola: **Roast & Ritual** (diseño de cafetería en Dribbble), con algún detalle de **Coffeelo** (pegatina giratoria). Se toma la estructura y la energía, no la marca: colores, logo, textos y fotos son de 11N.
+
+> Estado: la **home** ya usa este estilo (`css/estilo.css` + `js/home.js`). El resto de páginas sigue con `css/styles.css` hasta que se apruebe la home.
 
 ## Qué se toma de la referencia
-- **Muro de fotos en mosaico**: columnas que respetan la proporción natural de cada foto y huecos estrechos entre ellas.
-- **Etiquetas sobre las fotos** («Salado», «Dulce», «Terraza»): pastilla crema abajo a la izquierda.
-- **Dos radios**: 16 px (fotos y tarjetas normales) y 32 px (fotos grandes y la tarjeta del quiz). Pastillas y botones totalmente redondeados.
-- **Superficies planas**: sin sombras en las tarjetas. La única sombra es la de las polaroid, para que parezcan papel.
-- **Salto grande entre titular y texto**: titular muy grande y texto a 17 px, sin tamaños intermedios.
+- **Titulares enormes** en mayúsculas, condensados y muy gruesos, con interlineado apretado.
+- **Etiquetas en letra mono** (tipo máquina de escribir) para antetítulos, horarios y pequeños datos.
+- **Damero** de cuadros de color como adorno y franja de damero antes del pie.
+- **Fotos con bloque de color desplazado** detrás (rosa, mango o lila) y números grandes en caja lila.
+- **Cinta inclinada** con palabras que se desplazan sin parar.
+- **Pasos/pestañas numeradas 01–04** en un bloque oscuro con la lista debajo.
+- **Botones píldora con sombra desplazada** que «se hunden» al pulsar.
+- **Reseñas** con cita grande en mayúsculas, comillas lila y selector de autores.
 
 ## Qué es propio de 11N
-- **Paleta**: crema `#F7F5EE`, carbón `#2C2C2C`, verde bosque `#233329`, salvia `#8C9D70` (solo decorativo) y latón `#C5A866` (solo sobre verde bosque).
-- **Acentos de las bebidas** (solo decorativos, nunca texto): matcha `#8FAE5B`, mango `#F2B84B`, coco `#FBF8EF`, ube `#7D5BA6`, con sus versiones suaves para fondos.
-- **Tipografía**: Cormorant Garamond (titulares, pies de polaroid en cursiva) y DM Sans (texto).
-- **Formas mezcladas**: un solo arco (foto principal), fotos planas, polaroid giradas que se enderezan al pasar el ratón y el contorno ondulado del vaso.
+- **Paleta**: verde bosque `#233329` (en lugar del marrón de la referencia) y crema `#F7F5EE`; acentos de sus bebidas: mango `#F4CF62`, rosa Pink Matcha `#F2A9C4`, lila arándanos `#C9C3F3`, matcha `#8FAE5B`. Mango, rosa y lila son solo fondos: el texto encima siempre en verde bosque.
+- **Tipografía**: Sofia Sans Extra Condensed 800/900 (titulares), Onest 400–600 (texto), Fragment Mono 400 (etiquetas). Todas autoalojadas, licencia SIL OFL.
+- **Vasos ilustrados**: cada tarjeta del Matcha Bar dibuja el vaso ondulado de 11N con las capas de esa bebida según la carta. Se llenan al aparecer en pantalla.
+- **Datos reales**: nombres y precios de tarjetas y pestañas salen de `data/carta.json` al generar la página.
 
-## Interacción
-- **Paralaje**: la foto principal, la polaroid del hero, las columnas del muro (solo escritorio) y la foto del espacio se mueven a distinta velocidad al hacer scroll.
-- **Vaso de capas**: al bajar por la sección de matcha, el vaso se llena (mango, coco y matcha) y se marca cada capa.
-- **Quiz «¿Qué pido hoy?»**: tres preguntas con pastillas de color y un resultado que enlaza a la carta filtrada.
-- Todo respeta `prefers-reduced-motion`: sin movimiento, el vaso aparece lleno y no hay paralaje.
+## Movimiento
+- Titular que sube línea a línea al cargar; carrusel de fotos con cambio suave cada 5 s (se pausa al pasar el ratón o con el foco).
+- Cinta en movimiento continuo (se para al pasar el ratón).
+- Vasos que se llenan; pestañas con foto que se destapa; reseñas que cambian con fundido.
+- Todo se desactiva con «reducir movimiento» del sistema: sin animaciones, sin carrusel automático y vasos llenos.
