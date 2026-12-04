@@ -17,7 +17,7 @@ Ordenado por prioridad. Lo marcado ✅ ya está resuelto.
    - El espacio: textos del salón, la terraza («con sombra de árboles y plantas alrededor») y la vajilla.
    - Visítanos: «Mañanas y tardes, de martes a domingo».
    - El «Matcha Coco & Mango · 7,50 €» sale del ejemplo del prompt: comprobarlo con la carta.
-3. **Reseñas.** No se muestra ninguna reseña: hay una banda que enlaza a la ficha de Google. Si el dueño elige 3 o 4 reseñas, se ponen con nombre de pila + inicial y la etiqueta «Reseña en Google».
+3. **Reseñas** ✅ Puestas las 4 que mandó Paola (Serena D., Melissa R., Salvador Q., Mayling H.), citadas tal cual con «[…]» donde se recorta. Enlazan a la ficha exacta de Google. Las reseñas mencionan un **postre banoffee** y una **crêpe de almendras y miel** que no salen en la carta: otra pista de que falta una página.
 4. **Versión en inglés.** El enlace EN aún no lleva a ninguna página (fase 5). Se traducirá cuando los textos en español estén revisados.
 
 ## 🟠 Confirmar con el dueño antes de publicar
@@ -27,28 +27,27 @@ Ordenado por prioridad. Lo marcado ✅ ya está resuelto.
 7. **«Mixto».** En los pancakes marroquíes la carta dice «queso y tocino de pavo». En pitufos, croissants y crêpes no lo especifica: confirmar que también es de pavo.
 8. **«100 % sin alcohol».** La carta tiene cervezas y tinto de verano 0,0, que pueden tener trazas. La web dice «Carta sin alcohol (incluye opciones 0,0)».
 9. **Alérgenos (obligatorio, Reglamento UE 1169/2011).** El briefing no los tiene. La carta mostrará «Consulta los alérgenos con nuestro equipo» y `alergenos: []` vacío en `carta.json`. No se rellenan sin el dueño.
-10. **Reseñas de Google.** Usar solo las 4 del briefing, con nombre de pila + inicial y la etiqueta «Reseña en Google» (no «Reseña verificada»). Confirmar la nota media y el número de reseñas actuales.
-11. **Horario.** 10:00–13:30 y 17:00–21:00 cierra a mediodía, raro para un brunch. Confirmar.
-12. **Vacaciones.** Instagram dice «Volvemos el 9 de diciembre». Está programado en `js/main.js` (bloque `CIERRES`) del 1 al 8 de diciembre de 2026. Confirmar la fecha de inicio y borrar la entrada cuando pase.
-13. **Leches vegetales en el Matcha Bar.** En cafés cuestan +0,50 €; en matchas, ¿igual?
-14. **Matcha «ceremonial».** Confirmar el grado del matcha antes de usar la palabra.
-15. **Servicios.** Terraza ✅ confirmada. Confirmar acceso en silla de ruedas (¿también el baño?) y si las mascotas pueden entrar o solo en terraza.
-16. **Nombre de la ficha de Google.** Ahora es «11N Brasserie | Cafetería & Matcha en Teatinos». Meter palabras clave en el nombre va contra las directrices de Google y puede llevar a la suspensión de la ficha. Recomendar dejarlo en «11N Brasserie».
-17. **Pequeñas incoherencias del briefing** (aplicadas en la carta): «espuma de chocolate» del Latte Dubai Chocolate (la de la carta), «Cappuccino» (no «Capuccino») y «Chocolate blanco» en ES (no «White Chocolate»).
+10. **Horario.** 10:00–13:30 y 17:00–21:00 cierra a mediodía, raro para un brunch. Confirmar.
+11. **Vacaciones.** Instagram dice «Volvemos el 9 de diciembre». Está programado en `js/main.js` (bloque `CIERRES`) del 1 al 8 de diciembre de 2026. Confirmar la fecha de inicio y borrar la entrada cuando pase.
+12. **Leches vegetales en el Matcha Bar.** En cafés cuestan +0,50 €; en matchas, ¿igual?
+13. **Matcha «ceremonial».** Confirmar el grado del matcha antes de usar la palabra.
+14. **Servicios.** Terraza ✅ confirmada. Mascotas ✅ (lo dice una reseña: «Aceptan mascotas»; confirmar si también dentro o solo en terraza). Confirmar acceso en silla de ruedas (¿también el baño?).
+15. **Nombre de la ficha de Google.** Ahora es «11N Brasserie | Cafetería & Matcha en Teatinos». Meter palabras clave en el nombre va contra las directrices de Google y puede llevar a la suspensión de la ficha. Recomendar dejarlo en «11N Brasserie».
+16. **Pequeñas incoherencias del briefing** (aplicadas en la carta): «espuma de chocolate» del Latte Dubai Chocolate (la de la carta), «Cappuccino» (no «Capuccino») y «Chocolate blanco» en ES (no «White Chocolate»).
 
-18. **Vaso de capas (matcha bar).** La ilustración pone el puré de mango abajo, la leche de coco en medio y el matcha arriba, como se ve en la foto de la terraza. Confirmar que ese es el Matcha Coco & Mango y el orden de las capas.
-19. **Quiz «¿Qué pido hoy?».** Ya usa la carta real: elige al azar un producto que encaje (priorizando los best seller) y lo presenta como «Una idea para hoy». Las etiquetas frío/caliente/dulce/salado/leche vegetal las he puesto yo según la carta; revisar.
+17. **Vaso de capas (matcha bar).** La ilustración pone el puré de mango abajo, la leche de coco en medio y el matcha arriba, como se ve en la foto de la terraza. Confirmar que ese es el Matcha Coco & Mango y el orden de las capas.
+18. **Quiz «¿Qué pido hoy?».** Ya usa la carta real: elige al azar un producto que encaje (priorizando los best seller) y lo presenta como «Una idea para hoy». Las etiquetas frío/caliente/dulce/salado/leche vegetal las he puesto yo según la carta; revisar.
 
 ## 🟡 Datos para legal y SEO
 
-20. **Datos fiscales del titular** (razón social, NIF, domicilio) para el Aviso Legal.
-21. **Dominio.** Sustituir `[PENDIENTE-DOMINIO]` en `sitemap.xml`, `robots.txt`, canonical y Open Graph.
-22. **Coordenadas exactas** del local para el mapa y schema.org (sacarlas de la ficha de Google, no a ojo).
+19. **Datos fiscales del titular** (razón social, NIF, domicilio) para el Aviso Legal.
+20. **Dominio.** Sustituir `[PENDIENTE-DOMINIO]` en `sitemap.xml`, `robots.txt`, canonical y Open Graph.
+21. **Coordenadas exactas** del local para el mapa y schema.org (sacarlas de la ficha de Google, no a ojo). El enlace de Maps de Paola da el identificador de la ficha (`cid=15934666458533325542`), que ya se usa en los enlaces a Google, pero no las coordenadas.
 
 ## 🟢 Fotos y marca
 
-23. **Fotos originales.** Las de la web son recortes de capturas de Instagram y Google Maps (permiso confirmado por Paola). Pedir los archivos originales en alta resolución y sustituirlos (ver `img/LISTA-FOTOS.md`).
-24. **Logo.** No hay archivo original. Se ha vectorizado a partir de la foto de perfil de Instagram (`img/logo-11n.svg`). Se ve bien, pero si el diseñador del logo tiene el SVG o el PDF, sustituirlo.
+22. **Fotos originales.** Las de la web son recortes de capturas de Instagram y Google Maps (permiso confirmado por Paola). Pedir los archivos originales en alta resolución y sustituirlos (ver `img/LISTA-FOTOS.md`).
+23. **Logo.** No hay archivo original. Se ha vectorizado a partir de la foto de perfil de Instagram (`img/logo-11n.svg`). Se ve bien, pero si el diseñador del logo tiene el SVG o el PDF, sustituirlo.
 
 ## ✅ Resuelto
 
