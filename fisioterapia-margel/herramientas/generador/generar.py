@@ -3,6 +3,7 @@
 Uso:
     python3 herramientas/generador/generar.py            -> crea dist/ (lo que se sube a Hostinger)
     python3 herramientas/generador/generar.py --preview  -> además, vista-previa.html en un solo archivo
+    python3 herramientas/generador/generar.py --zip      -> además, entrega/fisioterapia-margel-hostinger.zip
 
 Necesita Python 3 y Jinja2 (pip install jinja2).
 """
@@ -137,13 +138,86 @@ def construir():
     shutil.copytree(os.path.join(BASE, "src/js"), os.path.join(DIST, "js"))
     shutil.copytree(os.path.join(BASE, "fonts"), os.path.join(DIST, "fonts"))
     os.makedirs(os.path.join(DIST, "img"))
+    usadas = "".join(open(os.path.join(DIST, salida), encoding="utf-8").read() for _, salida, _ in PAGINAS)
     for f in os.listdir(os.path.join(BASE, "img")):
-        if re.search(r"-(480|800|1200)\.(avif|webp|jpg)$", f) or f in ("og-margel.jpg",):
+        nombre = re.sub(r"-(480|800|1200)\.(avif|webp|jpg)$", "", f)
+        if (nombre != f and "img/%s-" % nombre in usadas) or f == "og-margel.jpg":  # solo las fotos que usa la web
             shutil.copy(os.path.join(BASE, "img", f), os.path.join(DIST, "img", f))
     fav = logo_svg.replace('fill="currentColor"', 'fill="#172a39"')
     with open(os.path.join(DIST, "img/favicon.svg"), "w") as f:
         f.write(fav)
+    escribir_rastreo()
     print("Web generada en dist/ (%d páginas)" % len(PAGINAS))
+
+
+ROBOTS = """# robots.txt · Fisioterapia Margel
+# Política: la clínica QUIERE aparecer en buscadores y en asistentes con IA
+# (Google, Bing, ChatGPT, Perplexity, Gemini...), así que no se bloquea ningún bot.
+# No hay zonas privadas en esta web. Si algún día se quiere excluir un bot,
+# consultar su nombre actual en la documentación oficial del proveedor (cambian).
+User-agent: *
+Allow: /
+"""
+
+HTACCESS = """# .htaccess para Hostinger (LiteSpeed/Apache)
+# 1) Forzar HTTPS (activar antes el SSL gratuito en hPanel)
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# 2) Tipos de archivo modernos
+AddType image/avif .avif
+AddType image/webp .webp
+AddType font/woff2 .woff2
+
+# 3) Caché: fotos y fuentes 1 año; CSS y JS 1 semana; HTML siempre fresco
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/avif "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# 4) Compresión
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml
+</IfModule>
+"""
+
+
+def escribir_rastreo():
+    """robots.txt, .htaccess y (si hay dominio) sitemap.xml."""
+    robots = ROBOTS
+    if site["dominio"]:
+        robots += "\nSitemap: %s/sitemap.xml\n" % site["dominio"]
+        hoy = datetime.date.today().isoformat()
+        urls = "".join("  <url><loc>%s/%s</loc><lastmod>%s</lastmod></url>\n" % (site["dominio"], pg["ruta"], hoy) for _, _, pg in PAGINAS)
+        with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
+            f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % urls)
+    else:
+        print("AVISO: sin dominio en data/site.json -> no se generan sitemap.xml, canonical ni og:image absoluta")
+    with open(os.path.join(DIST, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write(robots)
+    with open(os.path.join(DIST, ".htaccess"), "w", encoding="utf-8") as f:
+        f.write(HTACCESS)
+
+
+def zip_hostinger():
+    """entrega/fisioterapia-margel-hostinger.zip con el contenido de dist/ (se sube a public_html)."""
+    import zipfile
+    os.makedirs(os.path.join(BASE, "entrega"), exist_ok=True)
+    destino = os.path.join(BASE, "entrega/fisioterapia-margel-hostinger.zip")
+    with zipfile.ZipFile(destino, "w", zipfile.ZIP_DEFLATED) as z:
+        for raiz, _, archivos in os.walk(DIST):
+            for a in sorted(archivos):
+                ruta = os.path.join(raiz, a)
+                z.write(ruta, os.path.relpath(ruta, DIST))
+    print("ZIP para Hostinger: %s (%.0f KB)" % (destino, os.path.getsize(destino) / 1024))
 
 
 def data_uri(ruta):
@@ -185,3 +259,5 @@ if __name__ == "__main__":
     construir()
     if "--preview" in sys.argv:
         vista_previa()
+    if "--zip" in sys.argv:
+        zip_hostinger()

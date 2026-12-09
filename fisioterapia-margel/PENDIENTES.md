@@ -23,9 +23,13 @@
 - [ ] Publicidad sanitaria: revisar que ningún texto prometa resultados (p. ej. «recuperación rápida»).
 - [ ] Dominio y alojamiento (Hostinger). Con el dominio se activan el canonical, la imagen para compartir y el sitemap.
 - [ ] Osteopatía craneal y visceral: no hacer afirmaciones de resultados en la web (la evidencia es limitada); ahora solo se nombran.
-- [ ] Nombre de la ficha de Google: comprobar que no tenga palabras clave añadidas.
+- [ ] Ficha de Google: comprobar el nombre (sin palabras clave), la categoría «Fisioterapeuta», el teléfono, el horario y los servicios.
+- [ ] Al publicar: Search Console + sitemap; probar el `.htaccess` en el servidor; validar el JSON-LD con la Prueba de resultados enriquecidos.
+- [ ] Plan de reseñas reales (sin incentivos) y responderlas todas.
+- [ ] Medir la línea base de visibilidad en IA con las 10 preguntas de `docs/SEO.md`.
 
 ## 🔵 Fotos
 - [ ] Fachada con el letrero legible (para «Así nos reconoces»).
-- [ ] Recepción y sala 1 en buena resolución (las capturas de Instagram pierden calidad).
+- [ ] Foto **horizontal** de la sala 1 en buena resolución: la de «El espacio» es una captura vertical recortada.
+- [ ] Recepción en buena resolución.
 - [ ] Ignacio trabajando (con un paciente que dé su consentimiento).

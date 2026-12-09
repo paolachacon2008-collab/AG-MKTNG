@@ -1,0 +1,7 @@
+# robots.txt · Fisioterapia Margel
+# Política: la clínica QUIERE aparecer en buscadores y en asistentes con IA
+# (Google, Bing, ChatGPT, Perplexity, Gemini...), así que no se bloquea ningún bot.
+# No hay zonas privadas en esta web. Si algún día se quiere excluir un bot,
+# consultar su nombre actual en la documentación oficial del proveedor (cambian).
+User-agent: *
+Allow: /
