@@ -1,0 +1,28 @@
+# Pendientes · Fisioterapia Margel
+
+## 🔴 Bloqueante (antes de publicar)
+- [ ] **Corregir la dirección en Instagram**: pone «C/ Balzac, 8» y la buena es «C. Eurípides, 1» (confirmado). Si no coinciden, perjudica al SEO local y confunde a los pacientes.
+- [ ] **Horario** de la clínica (días, horas, si hay descanso a mediodía).
+- [ ] **Número de colegiado** de Ignacio Gallardo (Colegio Profesional de Fisioterapeutas de Andalucía): es obligatorio en el aviso legal de una profesión sanitaria regulada.
+- [ ] **Datos del titular** para el aviso legal: nombre o razón social, NIF y correo.
+- [ ] **Autorización sanitaria** del centro (número de registro de la Junta de Andalucía), si ya la tienen. *Por verificar qué exige exactamente la normativa andaluza para mostrarlo en la web.*
+
+## 🟠 Confirmar con el dueño
+- [ ] Tarifas orientativas (sesión, primera valoración, INDIBA, invasiva, osteopatía, bonos) o si prefiere no publicarlas.
+- [ ] ¿El 679 09 36 02 tiene WhatsApp?
+- [ ] Formación y experiencia de Ignacio (títulos, másteres, años), solo lo que pueda acreditar.
+- [ ] ¿Trabaja con mutuas o seguros?
+- [ ] Duración de las sesiones.
+- [ ] Textos de las preguntas frecuentes (los validará él).
+- [ ] Permiso para usar su retrato y las fotos del local en la web.
+- [ ] Logo en vector (SVG o PDF).
+
+## 🟡 Legal y SEO
+- [ ] Publicidad sanitaria: revisar que ningún texto prometa resultados (p. ej. «recuperación rápida»).
+- [ ] Dominio y alojamiento (Hostinger).
+- [ ] Nombre de la ficha de Google: comprobar que no tenga palabras clave añadidas.
+
+## 🔵 Fotos
+- [ ] Fachada con el letrero legible (para «Así nos reconoces»).
+- [ ] Recepción y sala 1 en buena resolución (las capturas de Instagram pierden calidad).
+- [ ] Ignacio trabajando (con un paciente que dé su consentimiento).
