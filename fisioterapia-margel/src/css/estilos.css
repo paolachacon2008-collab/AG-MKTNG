@@ -93,9 +93,6 @@ h2 em, h3 em { display: block; }
 .hero h1 { font-size: clamp(2.5rem, 9.4vw, 4.6rem); margin-bottom: 1rem; }
 .hero h1 em { display: block; font-size: 1.02em; line-height: 1.02; }
 .h1-lugar { display: block; font: 400 .38em/1.3 var(--sans); letter-spacing: .02em; margin-top: .7rem; color: var(--tinta-suave); }
-.hero__texto { position: relative; isolation: isolate; }
-.hero__fondo { position: absolute; z-index: -1; top: -1.6rem; right: -1.1rem; bottom: 0; width: 72%; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse 55% 50% at 62% 42%, #000 35%, transparent 100%); mask-image: radial-gradient(ellipse 55% 50% at 62% 42%, #000 35%, transparent 100%); }
-.hero__fondo img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 15%; opacity: .16; filter: grayscale(1) contrast(1.05); }
 .hero__lema { max-width: 34rem; color: var(--tinta-suave); }
 .estado { display: inline-flex; align-items: center; gap: .55rem; padding: .45rem .95rem; border: 1px solid var(--linea); border-radius: 999px; font-size: .93rem; margin-bottom: 1.2rem; background: var(--papel); }
 .estado__punto { width: 8px; height: 8px; border-radius: 50%; background: #b0802c; box-shadow: 0 0 0 4px rgba(176, 128, 44, .18); }
@@ -114,7 +111,6 @@ h2 em, h3 em { display: block; }
   .hero { grid-template-columns: 1.1fr .9fr; align-items: center; padding: 3.5rem 1.5rem 5rem; gap: 4rem; }
   .hero__sello { left: -3rem; bottom: 2rem; width: 9rem; height: 9rem; }
   .hero__acciones .boton--marino { flex: 0 1 auto; padding-inline: 2.2rem; }
-  .hero__fondo { top: -3.5rem; right: -2rem; width: 62%; }
   .hero__sello strong { font-size: 1.7rem; }
 }
 
@@ -146,7 +142,7 @@ h2 em, h3 em { display: block; }
 .js .tabs--activas .servicio { margin-bottom: 0; }
 .servicio__marino { background: var(--marino); color: var(--crema); padding: 2rem 1.5rem; }
 .servicio__firma { font: 400 .85rem/1.2 var(--sans); color: #c9c2b8; margin-bottom: 2.2rem; display: flex; gap: .6rem; align-items: baseline; }
-.servicio h3 { font-size: clamp(1.9rem, 6vw, 2.5rem); overflow-wrap: anywhere; hyphens: auto; margin-bottom: 1.2rem; }
+.servicio h3 { font-size: clamp(1.55rem, 5.6vw, 2.4rem); overflow-wrap: normal; hyphens: none; margin-bottom: 1.2rem; }
 .servicio hr { border: 0; border-top: 1px solid rgba(248, 244, 235, .6); margin: 0 0 1.2rem; width: min(100%, 22rem); }
 .servicio__marino p { color: #e4ded4; max-width: 30rem; }
 .servicio__kraft { position: relative; background: var(--kraft); color: var(--marino); padding: 1.8rem 1.5rem 4.5rem; display: grid; gap: 1.4rem; align-content: start; }
@@ -236,6 +232,9 @@ h2 em, h3 em { display: block; }
 
 /* Espacio */
 .espacio { padding: 4.5rem 0; background: var(--papel); }
+.espacio__foto { max-width: var(--ancho); margin: 0 auto; padding: 0 1.1rem; }
+.espacio__foto img { width: 100%; max-width: 900px; aspect-ratio: 3 / 2; object-fit: cover; object-position: 30% 58%; border-radius: var(--radio); box-shadow: var(--sombra); }
+.espacio__foto figcaption { font: 300 1.05rem/1.3 var(--serif); margin-top: .8rem; }
 .carrusel { max-width: var(--ancho); margin: 0 auto; }
 .carrusel__pista { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 1.1rem 1rem; scrollbar-width: none; scroll-padding: 0 1.1rem; }
 .carrusel__pista::-webkit-scrollbar { display: none; }

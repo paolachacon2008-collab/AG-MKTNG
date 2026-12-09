@@ -232,13 +232,6 @@ if(!sessionStorage.getItem('margel-intro')&&!matchMedia('(prefers-reduced-motion
 <!-- HERO -->
 <section class="hero" aria-labelledby="h1">
   <div class="hero__texto">
-    <div class="hero__fondo" aria-hidden="true">
-      <picture>
-        <source type="image/avif" srcset="img/ignacio-480.avif 480w, img/ignacio-800.avif 800w, img/ignacio-1200.avif 1200w" sizes="(min-width: 900px) 35vw, 72vw">
-        <source type="image/webp" srcset="img/ignacio-480.webp 480w, img/ignacio-800.webp 800w, img/ignacio-1200.webp 1200w" sizes="(min-width: 900px) 35vw, 72vw">
-        <img src="img/ignacio-480.jpg" alt="" width="480" height="647" decoding="async">
-      </picture>
-    </div>
     <p class="antetitulo">Puerto de la Torre · Málaga</p>
     <h1 id="h1"><span class="h1-sans">Fisioterapia</span> <em>personalizada y avanzada</em> <span class="h1-lugar">en Puerto de la Torre</span></h1>
     <p class="hero__lema">Una nueva forma de entender la fisioterapia. Valoración individual, terapia manual, ejercicio y tecnología clínica en una sola consulta.</p>
@@ -568,48 +561,14 @@ if(!sessionStorage.getItem('margel-intro')&&!matchMedia('(prefers-reduced-motion
     <p class="antetitulo">El espacio</p>
     <h2 id="t-espacio"><span class="h-sans">Una consulta</span> <em>pensada para ti</em></h2>
   </div>
-  <div class="carrusel" data-carrusel>
-    <div class="carrusel__pista" tabindex="0" aria-label="Fotos de la clínica (desliza)" data-pista>
-      <figure class="carrusel__item" id="foto-1">
-        <picture class="">
-  <source type="image/avif" srcset="img/sala-mueble-480.avif 480w, img/sala-mueble-800.avif 800w, img/sala-mueble-1200.avif 1200w" sizes="(min-width: 900px) 40vw, 82vw">
-  <source type="image/webp" srcset="img/sala-mueble-480.webp 480w, img/sala-mueble-800.webp 800w, img/sala-mueble-1200.webp 1200w" sizes="(min-width: 900px) 40vw, 82vw">
-  <img src="img/sala-mueble-800.jpg" srcset="img/sala-mueble-480.jpg 480w, img/sala-mueble-800.jpg 800w, img/sala-mueble-1200.jpg 1200w" sizes="(min-width: 900px) 40vw, 82vw" width="800" height="1041" alt="Rincón de la sala con mueble blanco de cajones y ventana" loading="lazy" decoding="async">
+  <figure class="espacio__foto">
+    <picture class="">
+  <source type="image/avif" srcset="img/sala-mueble-480.avif 480w, img/sala-mueble-800.avif 800w, img/sala-mueble-1200.avif 1200w" sizes="(min-width: 1180px) 1140px, 100vw">
+  <source type="image/webp" srcset="img/sala-mueble-480.webp 480w, img/sala-mueble-800.webp 800w, img/sala-mueble-1200.webp 1200w" sizes="(min-width: 1180px) 1140px, 100vw">
+  <img src="img/sala-mueble-800.jpg" srcset="img/sala-mueble-480.jpg 480w, img/sala-mueble-800.jpg 800w, img/sala-mueble-1200.jpg 1200w" sizes="(min-width: 1180px) 1140px, 100vw" width="800" height="1041" alt="Sala 1 de Fisioterapia Margel: mueble blanco de cajones, ventana y suelo de madera" loading="lazy" decoding="async">
 </picture>
-        <figcaption>Sala 1</figcaption>
-      </figure>
-      <figure class="carrusel__item" id="foto-2">
-        <picture class="">
-  <source type="image/avif" srcset="img/sala-detalle-480.avif 480w, img/sala-detalle-800.avif 800w, img/sala-detalle-1200.avif 1200w" sizes="(min-width: 900px) 40vw, 82vw">
-  <source type="image/webp" srcset="img/sala-detalle-480.webp 480w, img/sala-detalle-800.webp 800w, img/sala-detalle-1200.webp 1200w" sizes="(min-width: 900px) 40vw, 82vw">
-  <img src="img/sala-detalle-800.jpg" srcset="img/sala-detalle-480.jpg 480w, img/sala-detalle-800.jpg 800w, img/sala-detalle-1200.jpg 1200w" sizes="(min-width: 900px) 40vw, 82vw" width="800" height="1050" alt="Maniquí de madera en posición de carrera sobre una repisa blanca" loading="lazy" decoding="async">
-</picture>
-        <figcaption>Los detalles</figcaption>
-      </figure>
-      <figure class="carrusel__item" id="foto-3">
-        <picture class="">
-  <source type="image/avif" srcset="img/logo-relieve-480.avif 480w, img/logo-relieve-800.avif 800w, img/logo-relieve-1200.avif 1200w" sizes="(min-width: 900px) 40vw, 82vw">
-  <source type="image/webp" srcset="img/logo-relieve-480.webp 480w, img/logo-relieve-800.webp 800w, img/logo-relieve-1200.webp 1200w" sizes="(min-width: 900px) 40vw, 82vw">
-  <img src="img/logo-relieve-800.jpg" srcset="img/logo-relieve-480.jpg 480w, img/logo-relieve-800.jpg 800w, img/logo-relieve-1200.jpg 1200w" sizes="(min-width: 900px) 40vw, 82vw" width="800" height="996" alt="Logotipo de Fisioterapia Margel en relieve sobre fondo azul marino" loading="lazy" decoding="async">
-</picture>
-        <figcaption>Nuestra marca</figcaption>
-      </figure>
-      <figure class="carrusel__item" id="foto-4">
-        <picture class="">
-  <source type="image/avif" srcset="img/obra-antes-480.avif 480w, img/obra-antes-800.avif 800w, img/obra-antes-1200.avif 1200w" sizes="(min-width: 900px) 40vw, 82vw">
-  <source type="image/webp" srcset="img/obra-antes-480.webp 480w, img/obra-antes-800.webp 800w, img/obra-antes-1200.webp 1200w" sizes="(min-width: 900px) 40vw, 82vw">
-  <img src="img/obra-antes-800.jpg" srcset="img/obra-antes-480.jpg 480w, img/obra-antes-800.jpg 800w, img/obra-antes-1200.jpg 1200w" sizes="(min-width: 900px) 40vw, 82vw" width="800" height="1068" alt="El local de la calle Eurípides durante la obra, con el techo abierto" loading="lazy" decoding="async">
-</picture>
-        <figcaption>Antes: el local en obras</figcaption>
-      </figure>
-    </div>
-    <div class="carrusel__controles">
-      <button type="button" class="carrusel__flecha" data-anterior aria-label="Foto anterior" hidden>←</button>
-      <div class="carrusel__miniaturas">
-<a href="#foto-1" class="miniatura" data-mini="0" aria-label="Ver foto 1: Sala 1"><img src="img/sala-mueble-480.webp" width="480" height="624" alt="" loading="lazy"></a><a href="#foto-2" class="miniatura" data-mini="1" aria-label="Ver foto 2: Los detalles"><img src="img/sala-detalle-480.webp" width="480" height="630" alt="" loading="lazy"></a><a href="#foto-3" class="miniatura" data-mini="2" aria-label="Ver foto 3: Nuestra marca"><img src="img/logo-relieve-480.webp" width="480" height="598" alt="" loading="lazy"></a><a href="#foto-4" class="miniatura" data-mini="3" aria-label="Ver foto 4: Antes: el local en obras"><img src="img/obra-antes-480.webp" width="480" height="641" alt="" loading="lazy"></a>      </div>
-      <button type="button" class="carrusel__flecha" data-siguiente aria-label="Foto siguiente" hidden>→</button>
-    </div>
-  </div>
+    <figcaption>Sala 1</figcaption>
+  </figure>
 </section>
 <!-- EQUIPO -->
 <section class="equipo" id="equipo" aria-labelledby="t-equipo">

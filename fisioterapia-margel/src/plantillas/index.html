@@ -11,13 +11,6 @@
 <!-- HERO -->
 <section class="hero" aria-labelledby="h1">
   <div class="hero__texto">
-    <div class="hero__fondo" aria-hidden="true">
-      <picture>
-        <source type="image/avif" srcset="{{ srcset('ignacio', 'avif') }}" sizes="(min-width: 900px) 35vw, 72vw">
-        <source type="image/webp" srcset="{{ srcset('ignacio', 'webp') }}" sizes="(min-width: 900px) 35vw, 72vw">
-        <img src="img/ignacio-480.jpg" alt="" width="480" height="{{ alto('ignacio', 480) }}" decoding="async">
-      </picture>
-    </div>
     <p class="antetitulo">Puerto de la Torre · Málaga</p>
     <h1 id="h1"><span class="h1-sans">Fisioterapia</span> <em>personalizada y avanzada</em> <span class="h1-lugar">en Puerto de la Torre</span></h1>
     <p class="hero__lema">{{ site.lema }} Valoración individual, terapia manual, ejercicio y tecnología clínica en una sola consulta.</p>
@@ -165,23 +158,10 @@
     <p class="antetitulo">El espacio</p>
     <h2 id="t-espacio"><span class="h-sans">Una consulta</span> <em>pensada para ti</em></h2>
   </div>
-  <div class="carrusel" data-carrusel>
-    <div class="carrusel__pista" tabindex="0" aria-label="Fotos de la clínica (desliza)" data-pista>
-      {% for f in galeria %}
-      <figure class="carrusel__item" id="foto-{{ loop.index }}">
-        {{ foto(f.foto, f.alt, "(min-width: 900px) 40vw, 82vw") }}
-        <figcaption>{{ f.pie }}</figcaption>
-      </figure>
-      {% endfor %}
-    </div>
-    <div class="carrusel__controles">
-      <button type="button" class="carrusel__flecha" data-anterior aria-label="Foto anterior" hidden>←</button>
-      <div class="carrusel__miniaturas">
-        {% for f in galeria %}<a href="#foto-{{ loop.index }}" class="miniatura" data-mini="{{ loop.index0 }}" aria-label="Ver foto {{ loop.index }}: {{ f.pie }}"><img src="img/{{ f.foto }}-480.webp" width="480" height="{{ alto(f.foto, 480) }}" alt="" loading="lazy"></a>{% endfor %}
-      </div>
-      <button type="button" class="carrusel__flecha" data-siguiente aria-label="Foto siguiente" hidden>→</button>
-    </div>
-  </div>
+  <figure class="espacio__foto">
+    {{ foto("sala-mueble", "Sala 1 de Fisioterapia Margel: mueble blanco de cajones, ventana y suelo de madera", "(min-width: 1180px) 1140px, 100vw") }}
+    <figcaption>Sala 1</figcaption>
+  </figure>
 </section>
 
 <!-- EQUIPO -->

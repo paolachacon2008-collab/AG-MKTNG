@@ -98,12 +98,7 @@ def jsonld():
     return json.dumps({"@context": "https://schema.org", "@graph": [negocio, faq]}, ensure_ascii=False, indent=1).replace("</", "<\\/")
 
 
-GALERIA = [
-    {"foto": "sala-mueble", "alt": "Rincón de la sala con mueble blanco de cajones y ventana", "pie": "Sala 1"},
-    {"foto": "sala-detalle", "alt": "Maniquí de madera en posición de carrera sobre una repisa blanca", "pie": "Los detalles"},
-    {"foto": "logo-relieve", "alt": "Logotipo de Fisioterapia Margel en relieve sobre fondo azul marino", "pie": "Nuestra marca"},
-    {"foto": "obra-antes", "alt": "El local de la calle Eurípides durante la obra, con el techo abierto", "pie": "Antes: el local en obras"},
-]
+GALERIA = []  # la sección «El espacio» muestra una sola foto (ver index.html)
 
 wa_url = "https://wa.me/%s?text=%s" % (site["whatsapp"], urllib.parse.quote(site["whatsapp_mensaje"]))
 datos_js = json.dumps({
