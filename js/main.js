@@ -23,17 +23,11 @@
   };
 
   /* Cierres temporales (vacaciones, festivos). Fechas en formato AAAA-MM-DD,
-     ambas incluidas. Borra la entrada cuando pase.
-     Fuente: publicación de Instagram "Volvemos el 9 de diciembre".
-     [PENDIENTE: confirmar la fecha de inicio con el dueño] */
-  var CIERRES = [
-    {
-      desde: "2026-12-01",
-      hasta: "2026-12-08",
-      es: "Cerrado por vacaciones · volvemos el miércoles 9 de diciembre",
-      en: "Closed for holidays · back on Wednesday 9 December"
-    }
-  ];
+     ambas incluidas. Borra la entrada cuando pase. Ejemplo:
+     { desde: "2026-12-24", hasta: "2026-12-26",
+       es: "Cerrado por Navidad · volvemos el 27 de diciembre",
+       en: "Closed for Christmas · back on 27 December" } */
+  var CIERRES = [];
 
   var ZONA = "Europe/Madrid";
   var lang = (document.documentElement.lang || "es").slice(0, 2) === "en" ? "en" : "es";

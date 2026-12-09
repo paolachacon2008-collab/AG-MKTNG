@@ -28,7 +28,7 @@ Ordenado por prioridad. Lo marcado ✅ ya está resuelto.
 8. **«100 % sin alcohol».** La carta tiene cervezas y tinto de verano 0,0, que pueden tener trazas. La web dice «Carta sin alcohol (incluye opciones 0,0)».
 9. **Alérgenos (obligatorio, Reglamento UE 1169/2011).** El briefing no los tiene. La carta mostrará «Consulta los alérgenos con nuestro equipo» y `alergenos: []` vacío en `carta.json`. No se rellenan sin el dueño.
 10. **Horario.** 10:00–13:30 y 17:00–21:00 cierra a mediodía, raro para un brunch. Confirmar.
-11. **Vacaciones.** Instagram dice «Volvemos el 9 de diciembre». Está programado en `js/main.js` (bloque `CIERRES`) del 1 al 8 de diciembre de 2026. Confirmar la fecha de inicio y borrar la entrada cuando pase.
+11. **Cierres por vacaciones o festivos.** El cierre del 1 al 8 de diciembre de 2026 ya ha pasado y se ha quitado. Para el próximo (por ejemplo, Navidad), pedir las fechas al dueño y añadirlas en `js/main.js` (bloque `CIERRES`).
 12. **Leches vegetales en el Matcha Bar.** En cafés cuestan +0,50 €; en matchas, ¿igual?
 13. **Matcha «ceremonial».** Confirmar el grado del matcha antes de usar la palabra.
 14. **Servicios.** Terraza ✅ confirmada. Mascotas ✅ (lo dice una reseña: «Aceptan mascotas»; confirmar si también dentro o solo en terraza). Confirmar acceso en silla de ruedas (¿también el baño?).
