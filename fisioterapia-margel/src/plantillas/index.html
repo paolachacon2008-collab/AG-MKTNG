@@ -11,6 +11,13 @@
 <!-- HERO -->
 <section class="hero" aria-labelledby="h1">
   <div class="hero__texto">
+    <div class="hero__fondo" aria-hidden="true">
+      <picture>
+        <source type="image/avif" srcset="{{ srcset('ignacio', 'avif') }}" sizes="(min-width: 900px) 35vw, 72vw">
+        <source type="image/webp" srcset="{{ srcset('ignacio', 'webp') }}" sizes="(min-width: 900px) 35vw, 72vw">
+        <img src="img/ignacio-480.jpg" alt="" width="480" height="{{ alto('ignacio', 480) }}" decoding="async">
+      </picture>
+    </div>
     <p class="antetitulo">Puerto de la Torre · Málaga</p>
     <h1 id="h1"><span class="h1-sans">Fisioterapia</span> <em>personalizada y avanzada</em> <span class="h1-lugar">en Puerto de la Torre</span></h1>
     <p class="hero__lema">{{ site.lema }} Valoración individual, terapia manual, ejercicio y tecnología clínica en una sola consulta.</p>

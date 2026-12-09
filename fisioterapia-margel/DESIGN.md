@@ -11,13 +11,17 @@
 | crema | `#F8F4EB` | Fondo del post «El codo del tenista» | Fondo general |
 | tinta suave | `#4B5763` | Propio (gris azulado) | Texto secundario (≥ 5,2:1 en todos los fondos) |
 
-## Tipografía (autoalojada en /fonts, licencia OFL)
-- **Jost** (sans geométrica): parecida a la de «Fisioterapia» en sus posts. Para el texto y la primera parte de los títulos.
-- **Bodoni Moda Italic**: la serifa cursiva de «avanzada», «integrada» o «Próxima apertura». Para la segunda parte de los títulos.
-- El patrón de los títulos es el mismo que en sus posts: palabra en sans + palabra en cursiva («Fisioterapia *deportiva*»).
+## Tipografía (autoalojada en /fonts, licencia OFL) · elegida por Paola (opción C)
+- **Bricolage Grotesque** para los títulos: 600 en la palabra fuerte y 300 en la ligera («**Fisioterapia** deportiva»). Moderna y con calidez, y se aleja del aire editorial y de la cursiva que se ven en tantas webs.
+- **Figtree** para el texto, los botones y las etiquetas (400, 500 y 600).
+- Se descartaron Sora + Figtree, Gloock + Albert Sans y Young Serif + Hanken Grotesk (comparativa en `docs/muestra-tipografias.png`).
+
+## Cercanía
+- La portada lleva el retrato de Ignacio de fondo, en blanco y negro, al 16 % y con un difuminado radial: da presencia sin competir con el titular. Es decorativo (`alt=""`); su foto con descripción está en «Quién te atiende».
+- El menú incluye «Quién te atiende». Hay botones flotantes de Instagram (crema) y WhatsApp (marino) con un anillo claro para que se vean sobre fondos oscuros.
 
 ## Qué se toma de su Instagram
-- Tarjeta partida marino/kraft en los servicios, con la firma «Servicios · Fisioterapia Margel» en cursiva.
+- Tarjeta partida marino/kraft en los servicios, con la firma «Servicios · Fisioterapia Margel».
 - Los 5 pilares en elipses superpuestas.
 - El círculo con la fecha de apertura (11/12/26).
 - Las fichas de lesión en crema con caja beige y la etiqueta «Soluciones», aquí «Cómo lo abordamos».

@@ -15,8 +15,8 @@
 <meta property="og:description" content="{{ pagina.description }}">
 <meta name="theme-color" content="#172a39">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/bodoni-moda-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bricolage-grotesque-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/estilos.css">
 {% if pagina.intro %}<script>
 /* Portada de entrada: una vez por visita, nunca con «reducir movimiento» */
@@ -48,6 +48,7 @@ if(!sessionStorage.getItem('margel-intro')&&!matchMedia('(prefers-reduced-motion
         <li><a href="{{ inicio }}#que-me-va">¿Qué me va?</a></li>
         <li><a href="{{ inicio }}#lesiones">Lesiones</a></li>
         <li><a href="{{ inicio }}#espacio">El espacio</a></li>
+        <li><a href="{{ inicio }}#equipo">Quién te atiende</a></li>
         <li><a href="{{ inicio }}#visitanos">Visítanos</a></li>
       </ul>
     </nav>
@@ -93,6 +94,9 @@ if(!sessionStorage.getItem('margel-intro')&&!matchMedia('(prefers-reduced-motion
   <p class="pie__nota">© 2026 {{ site.nombre }}. La información de esta web es orientativa y no sustituye a una valoración profesional.</p>
 </footer>
 
+<a class="wa-flotante ig-flotante" href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Ver Instagram {{ site.instagram_usuario }}" data-evento="instagram-flotante">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6Zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2Zm6.1-8.1a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21.5 8.1c-.1-1.5-.4-2.9-1.6-4-1.1-1.1-2.5-1.5-4-1.6-1.6-.1-6.3-.1-7.9 0-1.5.1-2.9.4-4 1.6S2.6 6.6 2.5 8.1c-.1 1.6-.1 6.3 0 7.9.1 1.5.4 2.9 1.6 4 1.1 1.1 2.5 1.5 4 1.6 1.6.1 6.3.1 7.9 0 1.5-.1 2.9-.4 4-1.6 1.1-1.1 1.5-2.5 1.6-4 .1-1.6.1-6.3 0-7.9Zm-2.1 9.6a3.2 3.2 0 0 1-1.8 1.8c-1.3.5-4.2.4-5.6.4s-4.3.1-5.6-.4a3.2 3.2 0 0 1-1.8-1.8c-.5-1.3-.4-4.2-.4-5.6s-.1-4.3.4-5.6a3.2 3.2 0 0 1 1.8-1.8c1.3-.5 4.2-.4 5.6-.4s4.3-.1 5.6.4a3.2 3.2 0 0 1 1.8 1.8c.5 1.3.4 4.2.4 5.6s.1 4.3-.4 5.6Z"/></svg>
+</a>
 <a class="wa-flotante" href="{{ wa_url }}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" data-evento="whatsapp-flotante">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
 </a>
