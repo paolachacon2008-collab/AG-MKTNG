@@ -1,0 +1,481 @@
+{
+  "_nota": "Única fuente de servicios, lesiones, test y preguntas. Fuente de cada texto: posts de Instagram (@fisioterapiamargel) y descripción de la ficha de Google, diciembre 2026. Precios: PENDIENTES (no se publican hasta que Ignacio los confirme).",
+  "precios_texto": "Te indicamos el precio al pedir cita.",
+  "actualizado": "2026-12-09",
+  "pilares": [
+    "Calidez humana",
+    "Vanguardia",
+    "Honestidad",
+    "Experiencia",
+    "Flexibilidad"
+  ],
+  "enfoque": "Abordamos el dolor y la recuperación funcional desde una valoración individualizada, combinando terapia manual, ejercicio terapéutico y tecnología clínica avanzada.",
+  "objetivo": "Nuestro objetivo es identificar el origen real de tu lesión y acompañarte paso a paso en una recuperación segura y duradera.",
+  "servicios": [
+    {
+      "id": "general",
+      "titulo": "Fisioterapia general y",
+      "cursiva": "musculoesquelética",
+      "resumen": "Para el dolor de espalda, cuello y articulaciones, y para recuperarte después de una operación.",
+      "grupos": [
+        {
+          "nombre": "Columna",
+          "items": [
+            "Lumbalgias",
+            "Ciáticas",
+            "Cervicalgias",
+            "Hernias discales"
+          ]
+        },
+        {
+          "nombre": "Traumatología",
+          "items": [
+            "Rehabilitación postquirúrgica (prótesis, ligamento)",
+            "Latigazo cervical"
+          ]
+        },
+        {
+          "nombre": "Otras áreas",
+          "items": [
+            "Artrosis",
+            "Bursitis",
+            "Bruxismo (ATM)",
+            "Fisioterapia laboral"
+          ]
+        }
+      ],
+      "fuente": "Post «Fisioterapia general y musculoesquelética» + ficha de Google (laboral)"
+    },
+    {
+      "id": "deportiva",
+      "titulo": "Fisioterapia",
+      "cursiva": "deportiva",
+      "resumen": "Valoración, tratamiento y readaptación funcional personalizados para ayudarte a recuperar el movimiento, prevenir lesiones y afrontar las exigencias de tu actividad física y deportiva.",
+      "grupos": [
+        {
+          "nombre": "Incluye",
+          "items": [
+            "Valoración",
+            "Tratamiento",
+            "Readaptación funcional",
+            "Prevención de lesiones"
+          ]
+        }
+      ],
+      "fuente": "Post «Fisioterapia deportiva»"
+    },
+    {
+      "id": "invasiva",
+      "titulo": "Fisioterapia",
+      "cursiva": "invasiva ecoguiada",
+      "resumen": "Técnicas con aguja guiadas por ecografía, para ver en tiempo real la zona que se trata.",
+      "grupos": [
+        {
+          "nombre": "Técnicas",
+          "items": [
+            "Electrólisis percutánea (EPI/EPTE)",
+            "Neuromodulación",
+            "Punción seca",
+            "Ecografía musculoesquelética"
+          ]
+        },
+        {
+          "nombre": "Se usa en",
+          "items": [
+            "Roturas fibrilares",
+            "Tendinopatías",
+            "Calcificaciones",
+            "Esguinces"
+          ]
+        }
+      ],
+      "fuente": "Post «Fisioterapia avanzada» + ficha de Google"
+    },
+    {
+      "id": "indiba",
+      "titulo": "Tecnología",
+      "cursiva": "INDIBA®",
+      "resumen": "Radiofrecuencia no invasiva que se combina con el resto del tratamiento. Según la clínica, es indolora y se usa para aliviar el dolor y favorecer la regeneración natural de los tejidos.",
+      "grupos": [
+        {
+          "nombre": "Se usa en",
+          "items": [
+            "Lesiones musculares y tendinosas",
+            "Edemas y dolor postquirúrgico",
+            "Musculatura de la ATM"
+          ]
+        }
+      ],
+      "fuente": "Post «Tecnología INDIBA®» y «Fisioterapia avanzada». Texto suavizado: el original promete reducir el dolor «desde la primera sesión»."
+    },
+    {
+      "id": "osteopatia",
+      "titulo": "Osteopatía",
+      "cursiva": "integrada",
+      "resumen": "Osteopatía integrada y sus ramas (craneal, visceral y estructural) para bebés, niños y adultos.",
+      "grupos": [
+        {
+          "nombre": "Ramas",
+          "items": [
+            "Estructural",
+            "Craneal",
+            "Visceral"
+          ]
+        },
+        {
+          "nombre": "Para",
+          "items": [
+            "Bebés",
+            "Niños",
+            "Adultos"
+          ]
+        }
+      ],
+      "fuente": "Post «Osteopatía integrada»"
+    },
+    {
+      "id": "atm",
+      "titulo": "ATM y",
+      "cursiva": "bruxismo",
+      "resumen": "Tratamiento de la articulación temporomandibular: la mandíbula, la musculatura que la mueve y la tensión que se acumula al apretar los dientes.",
+      "grupos": [
+        {
+          "nombre": "Incluye",
+          "items": [
+            "Terapia manual",
+            "INDIBA® para relajar la musculatura de la ATM"
+          ]
+        }
+      ],
+      "fuente": "Ficha de Google (ATM) + post «Fisioterapia avanzada» (INDIBA en maxilofacial)"
+    }
+  ],
+  "lesiones": [
+    {
+      "id": "codo-tenista",
+      "nombre": "Codo de tenista",
+      "tecnico": "Epicondilitis",
+      "zona": "brazo",
+      "contexto": [
+        "deporte",
+        "trabajo"
+      ],
+      "que_es": "Dolor punzante en la parte externa del codo, provocado por la sobrecarga de los tendones de la muñeca.",
+      "senal": "Si notas molestia al agarrar objetos o al extender el brazo, acude a un profesional.",
+      "como": [
+        "Valoración clínica y ecografía",
+        "Electrólisis, para los casos más crónicos",
+        "Neuromodulación",
+        "INDIBA®",
+        "Terapia manual"
+      ],
+      "servicio": "invasiva",
+      "ficha": true,
+      "fuente": "Post «El codo del tenista»"
+    },
+    {
+      "id": "pedrada",
+      "nombre": "«He sentido una pedrada»",
+      "tecnico": "Rotura fibrilar",
+      "zona": "pierna",
+      "contexto": [
+        "deporte",
+        "dia"
+      ],
+      "que_es": "El «signo de la pedrada» es el síntoma típico de una rotura fibrilar: una sensación de golpe seco en el músculo, que aparece haciendo deporte o con un mal gesto.",
+      "senal": "Si notas un dolor agudo repentino y te cuesta moverte, acude a un profesional.",
+      "como": [
+        "Valoración con ecografía",
+        "Terapia manual y drenaje",
+        "INDIBA® / diatermia",
+        "EPI y microcorrientes",
+        "Readaptación funcional"
+      ],
+      "servicio": "deportiva",
+      "ficha": true,
+      "fuente": "Post «He sentido un pinchazo como una pedrada»"
+    },
+    {
+      "id": "estres-atm",
+      "nombre": "Estrés en la mandíbula",
+      "tecnico": "Sobrecarga de la musculatura masticatoria",
+      "zona": "cabeza",
+      "contexto": [
+        "dia",
+        "trabajo"
+      ],
+      "que_es": "El estrés diario se acumula en la musculatura masetera y pterigoidea, y puede causar dolor de cabeza y de mandíbula, o dolor de cuello y hombros.",
+      "senal": "Tu cuerpo te da señales cuando te sobrepasa el estrés.",
+      "como": [
+        "Tratamiento de la ATM",
+        "INDIBA® para relajar la musculatura de la ATM"
+      ],
+      "servicio": "atm",
+      "ficha": true,
+      "fuente": "Post «Tu cuerpo te da señales cuando te sobrepasa el estrés» (en la captura solo se leen las dos primeras consecuencias)"
+    },
+    {
+      "id": "lumbalgia",
+      "nombre": "Lumbalgia",
+      "zona": "espalda",
+      "contexto": [
+        "dia",
+        "trabajo"
+      ],
+      "que_es": "Dolor en la parte baja de la espalda.",
+      "servicio": "general"
+    },
+    {
+      "id": "ciatica",
+      "nombre": "Ciática",
+      "zona": "espalda",
+      "contexto": [
+        "dia",
+        "trabajo"
+      ],
+      "que_es": "Dolor que baja desde la zona lumbar por la pierna, siguiendo el recorrido del nervio ciático.",
+      "servicio": "general"
+    },
+    {
+      "id": "cervicalgia",
+      "nombre": "Cervicalgia",
+      "zona": "espalda",
+      "contexto": [
+        "dia",
+        "trabajo"
+      ],
+      "que_es": "Dolor en el cuello, a menudo ligado a la postura o a la tensión.",
+      "servicio": "general"
+    },
+    {
+      "id": "hernia",
+      "nombre": "Hernia discal",
+      "zona": "espalda",
+      "contexto": [
+        "dia",
+        "trabajo"
+      ],
+      "que_es": "El disco que hay entre dos vértebras se desplaza y puede presionar un nervio.",
+      "servicio": "general"
+    },
+    {
+      "id": "latigazo",
+      "nombre": "Latigazo cervical",
+      "zona": "espalda",
+      "contexto": [
+        "dia"
+      ],
+      "que_es": "Lesión del cuello por un movimiento brusco de aceleración y frenado, típico de los accidentes de tráfico.",
+      "servicio": "general"
+    },
+    {
+      "id": "postquirurgica",
+      "nombre": "Después de una operación",
+      "tecnico": "Prótesis, ligamento",
+      "zona": "pierna",
+      "contexto": [
+        "dia",
+        "deporte"
+      ],
+      "que_es": "Rehabilitación para recuperar el movimiento y la fuerza tras una cirugía, por ejemplo de prótesis o de ligamento.",
+      "servicio": "general"
+    },
+    {
+      "id": "esguince",
+      "nombre": "Esguince",
+      "zona": "pierna",
+      "contexto": [
+        "deporte",
+        "dia"
+      ],
+      "que_es": "Lesión de un ligamento por un giro o una torcedura, frecuente en el tobillo y la rodilla.",
+      "servicio": "invasiva"
+    },
+    {
+      "id": "tendinopatia",
+      "nombre": "Tendinopatía",
+      "zona": "brazo",
+      "contexto": [
+        "deporte",
+        "trabajo"
+      ],
+      "que_es": "Lesión de un tendón, normalmente por sobrecarga o por gestos repetidos.",
+      "servicio": "invasiva"
+    },
+    {
+      "id": "calcificacion",
+      "nombre": "Calcificación",
+      "zona": "brazo",
+      "contexto": [
+        "dia",
+        "trabajo"
+      ],
+      "que_es": "Depósitos de calcio dentro de un tendón, frecuentes en el hombro.",
+      "servicio": "invasiva"
+    },
+    {
+      "id": "artrosis",
+      "nombre": "Artrosis",
+      "zona": "pierna",
+      "contexto": [
+        "dia"
+      ],
+      "que_es": "Desgaste del cartílago de una articulación, como la rodilla o la cadera.",
+      "servicio": "general"
+    },
+    {
+      "id": "bursitis",
+      "nombre": "Bursitis",
+      "zona": "brazo",
+      "contexto": [
+        "dia",
+        "trabajo",
+        "deporte"
+      ],
+      "que_es": "Inflamación de una bursa, la pequeña bolsa que amortigua el roce en el hombro, la cadera o el codo.",
+      "servicio": "general"
+    },
+    {
+      "id": "bruxismo",
+      "nombre": "Bruxismo",
+      "zona": "cabeza",
+      "contexto": [
+        "dia"
+      ],
+      "que_es": "Apretar o rechinar los dientes, muchas veces de noche y sin darte cuenta.",
+      "servicio": "atm"
+    }
+  ],
+  "zonas": {
+    "espalda": "Espalda y cuello",
+    "brazo": "Hombro, brazo y codo",
+    "pierna": "Cadera, pierna y tobillo",
+    "cabeza": "Cabeza y mandíbula"
+  },
+  "contextos": {
+    "deporte": "Haciendo deporte",
+    "trabajo": "En el trabajo",
+    "dia": "En el día a día"
+  },
+  "quiz": {
+    "pasos": [
+      {
+        "id": "zona",
+        "pregunta": "¿Dónde lo notas?",
+        "opciones": [
+          {
+            "v": "espalda",
+            "t": "Espalda o cuello"
+          },
+          {
+            "v": "brazo",
+            "t": "Hombro, brazo o codo"
+          },
+          {
+            "v": "pierna",
+            "t": "Cadera, pierna o tobillo"
+          },
+          {
+            "v": "cabeza",
+            "t": "Mandíbula o cabeza"
+          },
+          {
+            "v": "peque",
+            "t": "Es para un bebé o un niño"
+          }
+        ]
+      },
+      {
+        "id": "inicio",
+        "pregunta": "¿Cómo empezó?",
+        "opciones": [
+          {
+            "v": "golpe",
+            "t": "De golpe: un gesto, un tirón, una torcedura"
+          },
+          {
+            "v": "poco",
+            "t": "Poco a poco, por sobrecarga"
+          },
+          {
+            "v": "cirugia",
+            "t": "Después de una operación"
+          },
+          {
+            "v": "estres",
+            "t": "Con el estrés o la tensión"
+          },
+          {
+            "v": "nose",
+            "t": "No lo sé"
+          }
+        ]
+      },
+      {
+        "id": "meta",
+        "pregunta": "¿Qué te gustaría conseguir?",
+        "opciones": [
+          {
+            "v": "deporte",
+            "t": "Volver a entrenar o competir"
+          },
+          {
+            "v": "dia",
+            "t": "Moverme sin molestias en el día a día"
+          },
+          {
+            "v": "prevenir",
+            "t": "Prevenir que vuelva a pasar"
+          }
+        ]
+      }
+    ],
+    "aviso": "Esto es solo una orientación. Qué tratamiento necesitas lo decide el fisioterapeuta después de valorarte en consulta."
+  },
+  "faq": [
+    {
+      "p": "¿Dónde está Fisioterapia Margel?",
+      "r": "En la C. Eurípides, 1, en Puerto de la Torre (29190 Málaga)."
+    },
+    {
+      "p": "¿Cómo pido cita?",
+      "r": "Puedes reservar online en nuestro calendario de citas, llamar al 679 09 36 02 o escribirnos por WhatsApp al mismo número."
+    },
+    {
+      "p": "¿Cuándo abrís?",
+      "r": "Abrimos el viernes 11 de diciembre de 2026. Ya puedes reservar: en el calendario de citas ves los huecos libres."
+    },
+    {
+      "p": "¿Cuánto cuesta una sesión?",
+      "r": "Te indicamos el precio al pedir cita, según el tratamiento que necesites.",
+      "pendiente": "Tarifas sin confirmar"
+    },
+    {
+      "p": "¿Necesito un volante médico?",
+      "r": "No hace falta para venir a consulta privada. Si vienes a través de un seguro, revisa sus condiciones. Si tienes informes o pruebas (ecografía, resonancia), tráelos.",
+      "pendiente": "Validar con Ignacio; preguntar si trabaja con mutuas"
+    },
+    {
+      "p": "¿Qué es la fisioterapia invasiva ecoguiada?",
+      "r": "Son técnicas con aguja (electrólisis percutánea EPI/EPTE, neuromodulación y punción seca) en las que usamos un ecógrafo para ver en tiempo real la zona que tratamos."
+    },
+    {
+      "p": "¿Duele la punción o la electrólisis?",
+      "r": "Se nota el pinchazo y puede haber algo de molestia durante la técnica y unas horas después. Te explicamos cada paso antes de empezar.",
+      "pendiente": "Validar con Ignacio"
+    },
+    {
+      "p": "¿Qué es INDIBA®?",
+      "r": "Una tecnología de radiofrecuencia no invasiva. La usamos junto con la terapia manual y el ejercicio para aliviar el dolor y favorecer la recuperación de los tejidos."
+    },
+    {
+      "p": "¿Tratáis a bebés y niños?",
+      "r": "Sí. Hacemos osteopatía integrada (estructural, craneal y visceral) para bebés, niños y adultos."
+    },
+    {
+      "p": "¿Qué llevo a la primera sesión?",
+      "r": "Ropa cómoda y, si los tienes, informes médicos o pruebas de imagen. La primera sesión empieza con una valoración individual.",
+      "pendiente": "Validar con Ignacio"
+    }
+  ]
+}

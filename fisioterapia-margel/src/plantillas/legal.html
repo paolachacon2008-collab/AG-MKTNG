@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block contenido %}
+<article class="legal">
+  <p class="antetitulo">Información legal</p>
+  <h1><span class="h-sans">{{ pagina.h1_sans }}</span> <em>{{ pagina.h1_cursiva }}</em></h1>
+  <p class="legal__nota">Plantilla pendiente de revisar con el titular. Los datos entre corchetes faltan por confirmar.</p>
+  {% if pagina.tipo == 'aviso' %}
+  <h2>Titular de la web</h2>
+  <ul>
+    <li>Titular: [nombre o razón social]</li>
+    <li>NIF: [NIF]</li>
+    <li>Domicilio: {{ site.direccion.calle }}, {{ site.direccion.cp }} {{ site.direccion.ciudad }}</li>
+    <li>Teléfono: {{ site.telefono }} · Correo: [correo]</li>
+  </ul>
+  <h2>Profesión sanitaria</h2>
+  <ul>
+    <li>Fisioterapeuta: {{ site.fisio }}</li>
+    <li>Titulación: Grado o Diplomatura en Fisioterapia [confirmar], expedido en España [confirmar]</li>
+    <li>Colegio profesional: Ilustre Colegio Profesional de Fisioterapeutas de Andalucía · Nº de colegiado: [número]</li>
+    <li>Autorización sanitaria del centro: [número de registro, si procede]</li>
+  </ul>
+  <h2>Uso de la web</h2>
+  <p>La información de esta web es general y orientativa. No sustituye a una valoración presencial por un profesional sanitario. Los contenidos, el logotipo y las fotografías pertenecen a {{ site.nombre }} y no pueden reutilizarse sin permiso.</p>
+  <h2>Enlaces externos</h2>
+  <p>La web enlaza a servicios de terceros (Google Calendar para las citas, Google Maps, WhatsApp e Instagram). Cada uno tiene sus propias condiciones y política de privacidad.</p>
+  {% elif pagina.tipo == 'privacidad' %}
+  <h2>Quién trata tus datos</h2>
+  <p>[Titular], con domicilio en {{ site.direccion.calle }}, {{ site.direccion.cp }} {{ site.direccion.ciudad }}. Contacto: {{ site.telefono }} · [correo].</p>
+  <h2>Qué datos y para qué</h2>
+  <p>Esta web no tiene formularios ni guarda datos. Si pides cita en el calendario de Google, nos escribes por WhatsApp o nos llamas, usamos los datos que nos des (nombre, teléfono, correo y motivo de consulta) solo para gestionar tu cita y tu tratamiento.</p>
+  <p>Los datos de salud se tratan como categoría especial (art. 9 RGPD) y se guardan con la confidencialidad que exige la historia clínica.</p>
+  <h2>Base legal y conservación</h2>
+  <p>[Revisar con el titular: consentimiento y prestación del servicio sanitario; plazos de conservación de la historia clínica según la normativa aplicable.]</p>
+  <h2>Tus derechos</h2>
+  <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a [correo]. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+  {% else %}
+  <h2>Cookies de esta web</h2>
+  <p>Esta web no instala cookies propias ni usa herramientas de analítica o publicidad.</p>
+  <p>Solo guarda en tu navegador (sessionStorage) una marca para no repetir la animación de entrada en la misma visita. Se borra al cerrar la pestaña y no sirve para identificarte.</p>
+  <h2>Contenido de terceros</h2>
+  <p>El mapa de Google solo se carga si pulsas «Cargar mapa». A partir de ese momento, Google puede instalar sus propias cookies. Los enlaces a Google Calendar, WhatsApp o Instagram te llevan a sus webs, que tienen sus propias políticas.</p>
+  {% endif %}
+  <p><a class="enlace" href="index.html">← Volver al inicio</a></p>
+</article>
+{% endblock %}

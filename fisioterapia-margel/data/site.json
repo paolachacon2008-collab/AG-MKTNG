@@ -1,0 +1,30 @@
+{
+  "_nota": "Datos del negocio. Cambia aquí el teléfono, el horario o el dominio y vuelve a generar la web (ver README.md).",
+  "dominio": "",
+  "_dominio_nota": "PENDIENTE: todavía no hay dominio. Escríbelo así: https://www.ejemplo.es (sin barra final). Mientras esté vacío no se generan canonical ni sitemap.",
+  "nombre": "Fisioterapia Margel",
+  "fisio": "Ignacio Gallardo",
+  "lema": "Una nueva forma de entender la fisioterapia.",
+  "direccion": {
+    "calle": "C. Eurípides, 1",
+    "barrio": "Puerto de la Torre",
+    "cp": "29190",
+    "ciudad": "Málaga",
+    "provincia": "Málaga",
+    "pais": "ES"
+  },
+  "telefono": "679 09 36 02",
+  "telefono_e164": "+34679093602",
+  "whatsapp": "34679093602",
+  "whatsapp_mensaje": "Hola, me gustaría pedir cita en Fisioterapia Margel.",
+  "citas_url": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ09mLQ8_sxJjpVkvoQPxXSWavolccdeni-3ZbjEMo1DbtiwOHG1Q7an0SbhtiVC5zF-C5_LY_wH",
+  "maps_url": "https://maps.app.goo.gl/75QeA96MVid5UwDZ6",
+  "maps_embed": "https://www.google.com/maps?q=C.+Eur%C3%ADpides+1,+29190+M%C3%A1laga&output=embed",
+  "instagram": "https://www.instagram.com/fisioterapiamargel/",
+  "instagram_usuario": "@fisioterapiamargel",
+  "apertura": "2026-12-11",
+  "_horario_nota": "PENDIENTE: el horario no está confirmado. Formato: \"lun\": [[\"09:00\",\"14:00\"],[\"16:00\",\"21:00\"]]. Días: lun mar mie jue vie sab dom. Un día vacío = cerrado.",
+  "horario": {},
+  "_cierres_nota": "Cierres temporales: añade {\"desde\": \"2026-12-24\", \"hasta\": \"2026-12-26\", \"motivo\": \"Navidad\"}.",
+  "cierres": []
+}

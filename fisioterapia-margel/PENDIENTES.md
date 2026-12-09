@@ -9,17 +9,20 @@
 
 ## 🟠 Confirmar con el dueño
 - [ ] Tarifas orientativas (sesión, primera valoración, INDIBA, invasiva, osteopatía, bonos) o si prefiere no publicarlas.
-- [ ] ¿El 679 09 36 02 tiene WhatsApp?
 - [ ] Formación y experiencia de Ignacio (títulos, másteres, años), solo lo que pueda acreditar.
 - [ ] ¿Trabaja con mutuas o seguros?
 - [ ] Duración de las sesiones.
 - [ ] Textos de las preguntas frecuentes (los validará él).
 - [ ] Permiso para usar su retrato y las fotos del local en la web.
-- [ ] Logo en vector (SVG o PDF).
+- [ ] Logo en vector (SVG o PDF). El de la web está vectorizado a partir de una captura de 146 px: se parece mucho, pero hay que cambiarlo por el oficial.
+
+- [ ] Revisar las 3 respuestas marcadas en `data/oferta.json` con "pendiente" (volante médico, si duele la punción, qué llevar).
+- [ ] Validar las definiciones breves de lesiones (lumbalgia, ciática…) y a qué servicio enlaza cada una.
 
 ## 🟡 Legal y SEO
 - [ ] Publicidad sanitaria: revisar que ningún texto prometa resultados (p. ej. «recuperación rápida»).
-- [ ] Dominio y alojamiento (Hostinger).
+- [ ] Dominio y alojamiento (Hostinger). Con el dominio se activan el canonical, la imagen para compartir y el sitemap.
+- [ ] Osteopatía craneal y visceral: no hacer afirmaciones de resultados en la web (la evidencia es limitada); ahora solo se nombran.
 - [ ] Nombre de la ficha de Google: comprobar que no tenga palabras clave añadidas.
 
 ## 🔵 Fotos
