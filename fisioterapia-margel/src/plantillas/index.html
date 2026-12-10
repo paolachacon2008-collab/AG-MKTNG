@@ -8,45 +8,35 @@
 {%- endmacro %}
 {% block contenido %}
 
-<!-- HERO -->
+<!-- PORTADA -->
 <section class="hero" aria-labelledby="h1">
-  <div class="hero__texto">
-    <p class="antetitulo">Puerto de la Torre · Málaga</p>
-    <h1 id="h1"><span class="h1-sans">Fisioterapia</span> <em>personalizada y avanzada</em> <span class="h1-lugar">en Puerto de la Torre</span></h1>
-    <p class="hero__lema">{{ site.lema }} Valoración individual, terapia manual, ejercicio y tecnología clínica en una sola consulta.</p>
-    <p class="estado" data-estado><span class="estado__punto" aria-hidden="true"></span><span data-estado-texto>{{ estado_inicial }}</span></p>
-    <div class="hero__acciones">
-      <a class="boton boton--marino" href="{{ site.citas_url }}" target="_blank" rel="noopener" data-evento="cita-hero">Pedir cita online</a>
-      <a class="boton boton--linea" href="{{ wa_url }}" target="_blank" rel="noopener" data-evento="whatsapp-hero">WhatsApp</a>
-    </div>
-    <p class="hero__secundario"><a href="tel:{{ site.telefono_e164 }}">Llamar al {{ site.telefono }}</a> · <a href="{{ site.maps_url }}" target="_blank" rel="noopener">Cómo llegar</a></p>
-  </div>
   <div class="hero__visual">
     <div class="hero__bloque" aria-hidden="true"></div>
     {{ foto("sala-camilla", "Sala de tratamiento de Fisioterapia Margel, con camilla gris, suelo de madera y mueble blanco", "(min-width: 900px) 42vw, 88vw", "hero__foto", "eager") }}
     <div class="hero__sello" aria-hidden="true"><span>Apertura</span><strong>11/12/26</strong><span>{{ site.direccion.calle }}</span></div>
   </div>
+  <div class="hero__texto">
+    <h1 id="h1"><span class="h1-sans">Fisioterapia</span> <em>personalizada y avanzada</em> <span class="h1-lugar">en Puerto de la Torre, Málaga</span></h1>
+    <p class="hero__lema">Valoración individual, terapia manual, ejercicio y tecnología clínica en una sola consulta.</p>
+    <p class="estado" data-estado><span class="estado__punto" aria-hidden="true"></span><span data-estado-texto>{{ estado_inicial }}</span></p>
+    <div class="hero__acciones">
+      <a class="boton boton--marino" href="{{ site.citas_url }}" target="_blank" rel="noopener" data-evento="cita-hero">Pedir cita online</a>
+      <a class="boton boton--linea" href="{{ wa_url }}" target="_blank" rel="noopener" data-evento="whatsapp-hero">WhatsApp</a>
+    </div>
+  </div>
 </section>
 
-<!-- PILARES -->
-<section class="pilares" aria-labelledby="t-pilares">
-  <div class="pilares__in">
-    <div class="pilares__texto">
-      <p class="antetitulo antetitulo--claro">Cómo trabajamos</p>
-      <h2 id="t-pilares"><span class="h-sans">5 pilares</span> <em>de Margel</em></h2>
-      <p>{{ oferta.enfoque }}</p>
-    </div>
-    <ol class="pilares__lista">
-      {% for p in oferta.pilares %}<li style="--i:{{ loop.index0 }}">{{ p }}</li>{% endfor %}
-    </ol>
-  </div>
+<!-- PILARES: una franja -->
+<section class="pilares" aria-label="Los 5 pilares de Margel">
+  <ul class="pilares__lista">
+    {% for p in oferta.pilares %}<li>{{ p }}</li>{% endfor %}
+  </ul>
 </section>
 
 <!-- SERVICIOS -->
 <section class="servicios" id="servicios" aria-labelledby="t-servicios">
   <div class="seccion-cab">
-    <p class="antetitulo">Servicios</p>
-    <h2 id="t-servicios"><span class="h-sans">Lo que</span> <em>hacemos</em></h2>
+    <h2 id="t-servicios" class="h-sans">Lo que hacemos</h2>
     <p class="seccion-cab__sub">Cada tratamiento empieza con una valoración. {{ oferta.precios_texto }}</p>
   </div>
   <div class="tabs" data-tabs>
@@ -78,13 +68,12 @@
   </div>
 </section>
 
-<!-- QUIZ -->
-<section class="quiz" id="que-me-va" aria-labelledby="t-quiz">
-  <div class="quiz__in">
-    <div class="quiz__intro">
-      <p class="antetitulo">Orientación en 3 pasos</p>
-      <h2 id="t-quiz"><span class="h-sans">¿Qué tratamiento</span> <em>me va?</em></h2>
-      <p>{{ oferta.quiz.aviso }}</p>
+<!-- ¿QUÉ TE DUELE? (test + lesiones) -->
+<section class="duele" id="que-te-duele" aria-labelledby="t-duele">
+  <div class="duele__in">
+    <div class="duele__intro" id="que-me-va">
+      <h2 id="t-duele" class="h-sans">¿Qué te duele?</h2>
+      <p>Responde 3 preguntas y te orientamos sobre qué tratamiento puede encajarte. La decisión final se toma en la valoración.</p>
     </div>
     <form class="quiz__form" data-quiz novalidate>
       <p class="quiz__progreso" aria-live="polite"><span data-quiz-paso>Paso 1 de 3</span><span class="quiz__barra"><span data-quiz-barra></span></span></p>
@@ -107,87 +96,66 @@
       <noscript><p class="quiz__nojs">El test necesita JavaScript. Puedes <a href="{{ site.citas_url }}">pedir cita</a> y te orientamos en la valoración.</p></noscript>
     </form>
   </div>
-</section>
 
-<!-- LESIONES -->
-<section class="lesiones" id="lesiones" aria-labelledby="t-lesiones">
-  <div class="seccion-cab">
-    <p class="antetitulo">Lesiones explicadas</p>
-    <h2 id="t-lesiones"><span class="h-sans">Prevenir a tiempo</span> <em>marca la diferencia</em></h2>
-    <p class="seccion-cab__sub">Las lesiones que más vemos, explicadas en pocas palabras. No sustituye a una valoración.</p>
-  </div>
-  <div class="filtros" data-filtros hidden>
-    <label class="buscador"><span class="sr">Buscar lesión</span><input type="search" placeholder="Busca: codo, espalda, tobillo…" data-buscar autocomplete="off"></label>
-    <div class="chips" role="group" aria-label="Filtrar por zona">
-      <button type="button" class="chip" data-zona="" aria-pressed="true">Todas</button>
-      {% for k, v in oferta.zonas.items() %}<button type="button" class="chip" data-zona="{{ k }}" aria-pressed="false">{{ v }}</button>{% endfor %}
-    </div>
-    <div class="chips chips--sec" role="group" aria-label="Filtrar por cuándo aparece">
-      {% for k, v in oferta.contextos.items() %}<button type="button" class="chip chip--sec" data-contexto="{{ k }}" aria-pressed="false">{{ v }}</button>{% endfor %}
-    </div>
-    <p class="contador" aria-live="polite" data-contador>{{ oferta.lesiones|length }} lesiones</p>
-  </div>
-  <div class="lesiones__rejilla">
-    {% for l in oferta.lesiones %}
-    <article class="lesion{% if l.ficha %} lesion--ficha{% endif %}" data-lesion data-zona="{{ l.zona }}" data-contexto="{{ l.contexto|join(' ') }}" data-texto="{{ (l.nombre ~ ' ' ~ (l.tecnico or '') ~ ' ' ~ l.que_es ~ ' ' ~ oferta.zonas[l.zona])|lower }}">
-      {% if l.ficha %}<p class="lesion__firma">Fisioterapia Margel</p>{% endif %}
-      <h3>{{ l.nombre }}</h3>
-      {% if l.tecnico %}<p class="lesion__tecnico">{{ l.tecnico }}</p>{% endif %}
-      {% if l.ficha %}
-      <div class="lesion__caja">
-        <p class="lesion__etiqueta">¿Qué es?</p>
-        <p>{{ l.que_es }}</p>
-        <p class="lesion__senal">{{ l.senal }}</p>
-        <p class="lesion__soluciones">Cómo lo abordamos</p>
-        <ul>{% for c in l.como %}<li>{{ c }}</li>{% endfor %}</ul>
+  <div class="duele__lesiones" id="lesiones">
+    <h3 class="duele__sub">O busca tu lesión</h3>
+    <div class="filtros" data-filtros hidden>
+      <label class="buscador"><span class="sr">Buscar lesión</span><input type="search" placeholder="Busca: codo, espalda, tobillo…" data-buscar autocomplete="off"></label>
+      <div class="chips" role="group" aria-label="Filtrar por zona">
+        <button type="button" class="chip" data-zona="" aria-pressed="true">Todas</button>
+        {% for k, v in oferta.zonas.items() %}<button type="button" class="chip" data-zona="{{ k }}" aria-pressed="false">{{ v }}</button>{% endfor %}
       </div>
-      {% else %}
-      <p>{{ l.que_es }}</p>
-      {% endif %}
-      <p class="lesion__pie"><span>{{ oferta.zonas[l.zona] }}</span><a href="#servicio-{{ l.servicio }}" data-ir-servicio="{{ l.servicio }}">Ver tratamiento →</a></p>
-    </article>
-    {% endfor %}
-    <button type="button" class="boton boton--linea boton--peq lesiones__mas" data-ver-mas hidden>Ver todas las lesiones</button>
-    <p class="lesiones__vacio" data-vacio hidden>No hay ninguna lesión con esos filtros. <button type="button" class="enlace" data-limpiar>Quitar filtros</button></p>
+      <p class="contador sr" aria-live="polite" data-contador>{{ oferta.lesiones|length }} lesiones</p>
+    </div>
+    <div class="lesiones__rejilla">
+      {% for l in oferta.lesiones %}
+      <article class="lesion" data-lesion data-zona="{{ l.zona }}" data-contexto="{{ l.contexto|join(' ') }}" data-texto="{{ (l.nombre ~ ' ' ~ (l.tecnico or '') ~ ' ' ~ l.que_es ~ ' ' ~ oferta.zonas[l.zona])|lower }}">
+        <h4>{{ l.nombre }}</h4>
+        {% if l.ficha %}
+        <p>{{ l.tecnico }}.</p>
+        <details class="lesion__mas">
+          <summary>Qué es y cómo lo abordamos</summary>
+          <p>{{ l.que_es }}</p>
+          <p class="lesion__senal">{{ l.senal }}</p>
+          <ul>{% for c in l.como %}<li>{{ c }}</li>{% endfor %}</ul>
+        </details>
+        {% else %}
+        <p>{{ l.que_es }}</p>
+        {% endif %}
+        <p class="lesion__pie"><span>{{ oferta.zonas[l.zona] }}</span><a href="#servicio-{{ l.servicio }}" data-ir-servicio="{{ l.servicio }}">Ver tratamiento →</a></p>
+      </article>
+      {% endfor %}
+      <button type="button" class="boton boton--linea boton--peq lesiones__mas" data-ver-mas hidden>Ver todas las lesiones</button>
+      <p class="lesiones__vacio" data-vacio hidden>No hay ninguna lesión con esos filtros. <button type="button" class="enlace" data-limpiar>Quitar filtros</button></p>
+    </div>
+    <p class="duele__aviso">Explicaciones breves y orientativas. No sustituyen a una valoración.</p>
   </div>
 </section>
 
-<!-- ESPACIO -->
-<section class="espacio" id="espacio" aria-labelledby="t-espacio">
-  <div class="seccion-cab">
-    <p class="antetitulo">El espacio</p>
-    <h2 id="t-espacio"><span class="h-sans">Una consulta</span> <em>pensada para ti</em></h2>
-  </div>
-  <figure class="espacio__foto">
-    {{ foto("sala-mueble", "Sala 1 de Fisioterapia Margel: mueble blanco de cajones, ventana y suelo de madera", "(min-width: 1180px) 1140px, 100vw") }}
-    <figcaption>Sala 1</figcaption>
-  </figure>
-</section>
-
-<!-- EQUIPO -->
+<!-- QUIÉN TE ATIENDE (fondo kraft) -->
 <section class="equipo" id="equipo" aria-labelledby="t-equipo">
-  <div class="equipo__foto">
-    <div class="equipo__bloque" aria-hidden="true"></div>
-    {{ foto("ignacio", "Ignacio Gallardo, fisioterapeuta de Fisioterapia Margel, en la sala de tratamiento", "(min-width: 900px) 34vw, 80vw") }}
-  </div>
-  <div class="equipo__texto">
-    <p class="antetitulo">Quién te atiende</p>
-    <h2 id="t-equipo"><span class="h-sans">Ignacio</span> <em>Gallardo</em></h2>
-    <p class="equipo__rol">Fisioterapeuta</p>
-    <blockquote><p>«{{ oferta.objetivo }}»</p></blockquote>
-    <p>Fisioterapia deportiva, traumatológica y laboral, fisioterapia invasiva ecoguiada, ecografía musculoesquelética, INDIBA®, osteopatía y tratamiento de la ATM.</p>
-    <p class="equipo__acciones"><a class="boton boton--marino boton--peq" href="{{ site.citas_url }}" target="_blank" rel="noopener" data-evento="cita-equipo">Reservar con Ignacio</a> <a class="enlace" href="{{ site.instagram }}" target="_blank" rel="noopener">Síguenos en Instagram</a></p>
+  <div class="equipo__in">
+    <div class="equipo__foto">
+      <div class="equipo__bloque" aria-hidden="true"></div>
+      {{ foto("ignacio", "Ignacio Gallardo, fisioterapeuta de Fisioterapia Margel, en la sala de tratamiento", "(min-width: 900px) 34vw, 80vw") }}
+    </div>
+    <div class="equipo__texto">
+      <h2 id="t-equipo"><span class="h-sans">Ignacio</span> <em>Gallardo</em></h2>
+      <p class="equipo__rol">Fisioterapeuta · Quién te atiende</p>
+      <blockquote><p>«{{ oferta.objetivo }}»</p></blockquote>
+      <p>Fisioterapia deportiva, traumatológica y laboral, fisioterapia invasiva ecoguiada, ecografía musculoesquelética, INDIBA®, osteopatía y tratamiento de la ATM.</p>
+      <p class="equipo__acciones"><a class="boton boton--marino boton--peq" href="{{ site.citas_url }}" target="_blank" rel="noopener" data-evento="cita-equipo">Reservar con Ignacio</a> <a class="enlace" href="{{ site.instagram }}" target="_blank" rel="noopener">Síguenos en Instagram</a></p>
+    </div>
   </div>
 </section>
 
-<!-- FAQ -->
+{# PREGUNTAS: solo las confirmadas; las marcadas «pendiente» esperan a Ignacio #}
 <section class="faq" id="preguntas" aria-labelledby="t-faq">
   <div class="seccion-cab">
-    <p class="antetitulo">Preguntas frecuentes</p>
-    <h2 id="t-faq"><span class="h-sans">Antes de</span> <em>tu primera cita</em></h2>
+    <h2 id="t-faq" class="h-sans">Antes de tu primera cita</h2>
   </div>
   <div class="faq__lista">
-    {% for f in oferta.faq %}
+    {% for f in oferta.faq if not f.pendiente %}
     <details class="faq__item"{% if loop.first %} open{% endif %}>
       <summary>{{ f.p }}</summary>
       <p>{{ f.r }}</p>
@@ -196,23 +164,27 @@
   </div>
 </section>
 
-<!-- VISÍTANOS -->
+<!-- VISÍTANOS + CIERRE -->
 <section class="visitanos" id="visitanos" aria-labelledby="t-visitanos">
   <div class="visitanos__in">
     <div class="visitanos__datos">
-      <p class="antetitulo antetitulo--claro">Visítanos</p>
       <h2 id="t-visitanos"><span class="h-sans">Te esperamos en</span> <em>Puerto de la Torre</em></h2>
       <address>
         <p class="visitanos__dir">{{ site.direccion.calle }}<br>{{ site.direccion.cp }} {{ site.direccion.ciudad }}</p>
         <p class="estado estado--claro" data-estado><span class="estado__punto" aria-hidden="true"></span><span data-estado-texto>{{ estado_inicial }}</span></p>
         <p class="visitanos__horario" data-horario>{{ horario_texto }}</p>
-        <p><a href="tel:{{ site.telefono_e164 }}">{{ site.telefono }}</a> · <a href="{{ wa_url }}" target="_blank" rel="noopener">WhatsApp</a> · <a href="{{ site.instagram }}" target="_blank" rel="noopener">Instagram</a></p>
+        <p><a href="tel:{{ site.telefono_e164 }}">Llamar al {{ site.telefono }}</a> · <a href="{{ wa_url }}" target="_blank" rel="noopener">WhatsApp</a> · <a href="{{ site.instagram }}" target="_blank" rel="noopener">Instagram</a></p>
       </address>
       <div class="visitanos__acciones">
         <a class="boton boton--crema" href="{{ site.citas_url }}" target="_blank" rel="noopener" data-evento="cita-visitanos">Pedir cita online</a>
         <a class="boton boton--linea-claro" href="{{ site.maps_url }}" target="_blank" rel="noopener" data-evento="como-llegar">Cómo llegar</a>
       </div>
     </div>
+    <div class="visitanos__lado">
+      <figure class="visitanos__foto">
+        {{ foto("sala-mueble", "Sala 1 de Fisioterapia Margel: mueble blanco de cajones, ventana y suelo de madera", "(min-width: 900px) 46vw, 100vw") }}
+        <figcaption>Sala 1</figcaption>
+      </figure>
     <div class="mapa" data-mapa>
       <div class="mapa__aviso">
         <span class="mapa__simbolo" aria-hidden="true">{{ logo_svg | safe }}</span>
@@ -221,11 +193,7 @@
         <p class="mapa__nota">Al cargarlo, Google recibe tu visita. <a href="{{ site.maps_url }}" target="_blank" rel="noopener">Abrir en Google Maps</a></p>
       </div>
     </div>
+    </div>
   </div>
-</section>
-
-<section class="cierre" aria-label="Pedir cita">
-  <p class="cierre__texto"><span class="h-sans">Ya puedes pedir</span> <em>tu cita previa</em></p>
-  <a class="boton boton--marino" href="{{ site.citas_url }}" target="_blank" rel="noopener" data-evento="cita-cierre">Pedir cita online</a>
 </section>
 {% endblock %}

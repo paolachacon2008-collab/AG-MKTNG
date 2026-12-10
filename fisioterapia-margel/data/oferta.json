@@ -14,8 +14,8 @@
   "servicios": [
     {
       "id": "general",
-      "titulo": "Fisioterapia general y",
-      "cursiva": "musculoesquelética",
+      "titulo": "Fisioterapia general",
+      "cursiva": "y musculoesquelética",
       "resumen": "Para el dolor de espalda, cuello y articulaciones, y para recuperarte después de una operación.",
       "grupos": [
         {
@@ -135,8 +135,8 @@
     },
     {
       "id": "atm",
-      "titulo": "ATM y",
-      "cursiva": "bruxismo",
+      "titulo": "ATM",
+      "cursiva": "y bruxismo",
       "resumen": "Tratamiento de la articulación temporomandibular: la mandíbula, la musculatura que la mueve y la tensión que se acumula al apretar los dientes.",
       "grupos": [
         {

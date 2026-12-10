@@ -235,6 +235,13 @@
   /* ---------- Aparición suave al hacer scroll ---------- */
   if (!menosMovimiento && "IntersectionObserver" in window) {
     var obs = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("visible"); obs.unobserve(e.target); } }); }, { rootMargin: "0px 0px -8% 0px" });
-    $$(".seccion-cab, .pilares__texto, .pilares__lista, .quiz__intro, .equipo__foto, .equipo__texto, .visitanos__datos, .cierre").forEach(function (el) { el.classList.add("revelar"); obs.observe(el); });
+    $$(".seccion-cab, .duele__intro, .equipo__foto, .equipo__texto, .visitanos__datos").forEach(function (el) { el.classList.add("revelar"); obs.observe(el); });
   }
+
+  /* Los botones flotantes aparecen al pasar la portada: en ella ya están «Pedir cita» y WhatsApp */
+  (function () {
+    var hero = $(".hero");
+    if (!hero || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function (e) { document.documentElement.classList.toggle("flotantes-ocultos", e[0].isIntersecting); }, { threshold: 0.35 }).observe(hero);
+  })();
 })();

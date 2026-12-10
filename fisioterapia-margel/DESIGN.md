@@ -31,5 +31,11 @@
 - Portada de entrada: el símbolo se «dibuja» de izquierda a derecha (1,3 s), una vez por visita. Se puede saltar y no aparece con «reducir movimiento».
 - Aparición suave al hacer scroll, que también se desactiva con «reducir movimiento».
 
+## Estructura (tras la crítica del 10/12/26, aprobada por Paola)
+7 bloques: portada → franja de pilares → servicios → «¿Qué te duele?» (test + lesiones) → Ignacio (fondo kraft) → preguntas → visítanos (con la foto de la Sala 1 y el mapa).
+- Sin etiquetas pequeñas en mayúsculas sobre los títulos. El titular de dos pesos queda para la portada, Ignacio y Visítanos.
+- Portada: en móvil la foto va primero. Solo dos acciones (cita y WhatsApp); los botones flotantes aparecen al pasar la portada.
+- Las preguntas marcadas «pendiente» en oferta.json no se muestran ni van al JSON-LD hasta que Ignacio las confirme.
+
 ## Logo
 `img/logo-simbolo.svg` está vectorizado con potrace desde una captura (`herramientas/vectorizar_logo.py`). Es provisional hasta tener el SVG oficial.

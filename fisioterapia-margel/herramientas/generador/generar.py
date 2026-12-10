@@ -95,7 +95,7 @@ def jsonld():
             {"@type": "OpeningHoursSpecification", "dayOfWeek": SCHEMA_DIAS[dia], "opens": a, "closes": b}
             for dia in DIAS for a, b in (site["horario"].get(dia) or [])
         ]
-    faq = {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["p"], "acceptedAnswer": {"@type": "Answer", "text": f["r"]}} for f in oferta["faq"]]}
+    faq = {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["p"], "acceptedAnswer": {"@type": "Answer", "text": f["r"]}} for f in oferta["faq"] if not f.get("pendiente")]}
     return json.dumps({"@context": "https://schema.org", "@graph": [negocio, faq]}, ensure_ascii=False, indent=1).replace("</", "<\\/")
 
 
